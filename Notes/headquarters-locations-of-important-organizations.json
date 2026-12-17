@@ -12,297 +12,142 @@
     {
       "id": "fc-1",
       "front": "New York, USA",
-      "back": "United Nations Organization (UNO / UN) — 📍 Headquarters"
+      "back": "Where is the headquarters of the United Nations (UN)?"
     },
     {
       "id": "fc-2",
-      "front": "New York, USA",
-      "back": "United Nations Children's Fund (UNICEF) — 📍 Headquarters"
+      "front": "Geneva, Switzerland",
+      "back": "Where is the headquarters of the World Health Organization (WHO)?"
     },
     {
       "id": "fc-3",
-      "front": "New York, USA",
-      "back": "United Nations Development Programme (UNDP) — 📍 Headquarters"
+      "front": "Geneva, Switzerland",
+      "back": "Where is the headquarters of the International Labour Organization (ILO)?"
     },
     {
       "id": "fc-4",
-      "front": "New York, USA",
-      "back": "United Nations Population Fund (UNFPA) — 📍 Headquarters"
+      "front": "Geneva, Switzerland",
+      "back": "Where is the headquarters of the World Trade Organization (WTO)?"
     },
     {
       "id": "fc-5",
       "front": "Geneva, Switzerland",
-      "back": "World Health Organization (WHO) — 📍 Headquarters"
+      "back": "Where is the headquarters of the World Meteorological Organization (WMO)?"
     },
     {
       "id": "fc-6",
-      "front": "Geneva, Switzerland",
-      "back": "International Labour Organization (ILO) — 📍 Headquarters"
+      "front": "Washington, D.C., USA",
+      "back": "Where is the headquarters of the International Monetary Fund (IMF)?"
     },
     {
       "id": "fc-7",
-      "front": "Geneva, Switzerland",
-      "back": "World Trade Organization (WTO) — 📍 Headquarters"
+      "front": "Washington, D.C., USA",
+      "back": "Where is the headquarters of the World Bank?"
     },
     {
       "id": "fc-8",
-      "front": "Geneva, Switzerland",
-      "back": "World Meteorological Organization (WMO) — 📍 Headquarters"
+      "front": "Paris, France",
+      "back": "Where is the headquarters of UNESCO?"
     },
     {
       "id": "fc-9",
-      "front": "Geneva, Switzerland",
-      "back": "World Intellectual Property Organization (WIPO) — 📍 Headquarters"
+      "front": "New York, USA",
+      "back": "Where is the headquarters of UNICEF?"
     },
     {
       "id": "fc-10",
-      "front": "Geneva, Switzerland",
-      "back": "International Committee of the Red Cross (ICRC) — 📍 Headquarters"
+      "front": "The Hague, Netherlands",
+      "back": "Where is the headquarters of the International Court of Justice (ICJ)?"
     },
     {
       "id": "fc-11",
-      "front": "Geneva, Switzerland",
-      "back": "United Nations High Commissioner for Refugees (UNHCR) — 📍 Headquarters"
+      "front": "Brussels, Belgium",
+      "back": "Where is the headquarters of NATO?"
     },
     {
       "id": "fc-12",
-      "front": "Cologny (Geneva), Switzerland",
-      "back": "World Economic Forum (WEF) — 📍 Headquarters"
+      "front": "Brussels, Belgium",
+      "back": "Where is the headquarters of the European Union (EU)?"
     },
     {
       "id": "fc-13",
-      "front": "Washington, D.C., USA",
-      "back": "International Monetary Fund (IMF) — 📍 Headquarters"
+      "front": "Manila, Philippines",
+      "back": "Where is the headquarters of the Asian Development Bank (ADB)?"
     },
     {
       "id": "fc-14",
-      "front": "Washington, D.C., USA",
-      "back": "World Bank Group (WBG) — 📍 Headquarters"
+      "front": "Kathmandu, Nepal",
+      "back": "Where is the headquarters of SAARC?"
     },
     {
       "id": "fc-15",
-      "front": "Paris, France",
-      "back": "UN Educational, Scientific and Cultural Organization (UNESCO) — 📍 Headquarters"
+      "front": "Jakarta, Indonesia",
+      "back": "Where is the headquarters of ASEAN?"
     },
     {
       "id": "fc-16",
-      "front": "Paris, France",
-      "back": "Organisation for Economic Co-operation and Development (OECD) — 📍 Headquarters"
+      "front": "Vienna, Austria",
+      "back": "Where is the headquarters of OPEC?"
     },
     {
       "id": "fc-17",
-      "front": "Paris, France",
-      "back": "Financial Action Task Force (FATF) — 📍 Headquarters"
+      "front": "Vienna, Austria",
+      "back": "Where is the headquarters of the International Atomic Energy Agency (IAEA)?"
     },
     {
       "id": "fc-18",
-      "front": "Vienna, Austria",
-      "back": "International Atomic Energy Agency (IAEA) — 📍 Headquarters"
+      "front": "Lyon, France",
+      "back": "Where is the headquarters of INTERPOL?"
     },
     {
       "id": "fc-19",
-      "front": "Vienna, Austria",
-      "back": "Organization of the Petroleum Exporting Countries (OPEC) — 📍 Headquarters"
+      "front": "Rome, Italy",
+      "back": "Where is the headquarters of the Food and Agriculture Organization (FAO)?"
     },
     {
       "id": "fc-20",
-      "front": "Vienna, Austria",
-      "back": "United Nations Industrial Development Organization (UNIDO) — 📍 Headquarters"
+      "front": "Lausanne, Switzerland",
+      "back": "Where is the headquarters of the International Olympic Committee (IOC)?"
     },
     {
       "id": "fc-21",
-      "front": "Rome, Italy",
-      "back": "Food and Agriculture Organization (FAO) — 📍 Headquarters"
+      "front": "Zurich, Switzerland",
+      "back": "Where is the headquarters of FIFA?"
     },
     {
       "id": "fc-22",
-      "front": "Rome, Italy",
-      "back": "World Food Programme (WFP) — 📍 Headquarters"
+      "front": "Dubai, UAE",
+      "back": "Where is the headquarters of the International Cricket Council (ICC)?"
     },
     {
       "id": "fc-23",
-      "front": "The Hague, Netherlands",
-      "back": "International Court of Justice (ICJ) — 📍 Headquarters"
+      "front": "London, UK",
+      "back": "Where is the headquarters of Amnesty International?"
     },
     {
       "id": "fc-24",
-      "front": "The Hague, Netherlands",
-      "back": "Organisation for the Prohibition of Chemical Weapons (OPCW) — 📍 Headquarters"
+      "front": "Shanghai, China",
+      "back": "Where is the headquarters of the New Development Bank (BRICS Bank)?"
     },
     {
       "id": "fc-25",
-      "front": "London, United Kingdom",
-      "back": "International Maritime Organization (IMO) — 📍 Headquarters"
+      "front": "Bengaluru, India",
+      "back": "Where is the headquarters of ISRO?"
     },
     {
       "id": "fc-26",
-      "front": "London, United Kingdom",
-      "back": "Amnesty International (AI) — 📍 Headquarters"
+      "front": "New Delhi, India",
+      "back": "Where is the headquarters of DRDO?"
     },
     {
       "id": "fc-27",
-      "front": "London, United Kingdom",
-      "back": "Commonwealth of Nations — 📍 Headquarters"
+      "front": "Mumbai, India",
+      "back": "Where is the headquarters of the Reserve Bank of India (RBI)?"
     },
     {
       "id": "fc-28",
-      "front": "Brussels, Belgium",
-      "back": "North Atlantic Treaty Organization (NATO) — 📍 Headquarters"
-    },
-    {
-      "id": "fc-29",
-      "front": "Brussels, Belgium",
-      "back": "European Union (EU) — 📍 Headquarters"
-    },
-    {
-      "id": "fc-30",
-      "front": "Lyon, France",
-      "back": "International Criminal Police Organization (INTERPOL) — 📍 Headquarters"
-    },
-    {
-      "id": "fc-31",
-      "front": "Nairobi, Kenya",
-      "back": "United Nations Environment Programme (UNEP) — 📍 Headquarters"
-    },
-    {
-      "id": "fc-32",
-      "front": "Mandaluyong (Metro Manila), Philippines",
-      "back": "Asian Development Bank (ADB) — 📍 Headquarters"
-    },
-    {
-      "id": "fc-33",
-      "front": "Jakarta, Indonesia",
-      "back": "Association of Southeast Asian Nations (ASEAN) — 📍 Headquarters"
-    },
-    {
-      "id": "fc-34",
-      "front": "Kathmandu, Nepal",
-      "back": "South Asian Association for Regional Cooperation (SAARC) — 📍 Headquarters"
-    },
-    {
-      "id": "fc-35",
-      "front": "Dhaka, Bangladesh",
-      "back": "Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation (BIMSTEC) — 📍 Headquarters"
-    },
-    {
-      "id": "fc-36",
-      "front": "Beijing, China",
-      "back": "Shanghai Cooperation Organisation (SCO) — 📍 Headquarters"
-    },
-    {
-      "id": "fc-37",
-      "front": "Beijing, China",
-      "back": "Asian Infrastructure Investment Bank (AIIB) — 📍 Headquarters"
-    },
-    {
-      "id": "fc-38",
-      "front": "Shanghai, China",
-      "back": "New Development Bank (BRICS Bank) (NDB) — 📍 Headquarters"
-    },
-    {
-      "id": "fc-39",
-      "front": "Gurugram, India",
-      "back": "International Solar Alliance (ISA) — 📍 Headquarters"
-    },
-    {
-      "id": "fc-40",
-      "front": "Lausanne, Switzerland",
-      "back": "International Olympic Committee (IOC) — 📍 Headquarters"
-    },
-    {
-      "id": "fc-41",
-      "front": "Zurich, Switzerland",
-      "back": "Fédération Internationale de Football Association (FIFA) — 📍 Headquarters"
-    },
-    {
-      "id": "fc-42",
-      "front": "Dubai, UAE",
-      "back": "International Cricket Council (ICC) — 📍 Headquarters"
-    },
-    {
-      "id": "fc-43",
-      "front": "Mumbai, Maharashtra",
-      "back": "Reserve Bank of India (RBI) — 📍 Headquarters"
-    },
-    {
-      "id": "fc-44",
-      "front": "Mumbai, Maharashtra",
-      "back": "Securities and Exchange Board of India (SEBI) — 📍 Headquarters"
-    },
-    {
-      "id": "fc-45",
-      "front": "Mumbai, Maharashtra",
-      "back": "National Bank for Agriculture and Rural Development (NABARD) — 📍 Headquarters"
-    },
-    {
-      "id": "fc-46",
-      "front": "Mumbai, Maharashtra",
-      "back": "State Bank of India (SBI) — 📍 Headquarters"
-    },
-    {
-      "id": "fc-47",
-      "front": "Mumbai, Maharashtra",
-      "back": "Life Insurance Corporation of India (LIC) — 📍 Headquarters"
-    },
-    {
-      "id": "fc-48",
-      "front": "Trombay (Mumbai), Maharashtra",
-      "back": "Bhabha Atomic Research Centre (BARC) — 📍 Headquarters"
-    },
-    {
-      "id": "fc-49",
-      "front": "Bengaluru, Karnataka",
-      "back": "Indian Space Research Organisation (ISRO) — 📍 Headquarters"
-    },
-    {
-      "id": "fc-50",
-      "front": "New Delhi",
-      "back": "Defence Research and Development Organisation (DRDO) — 📍 Headquarters"
-    },
-    {
-      "id": "fc-51",
-      "front": "New Delhi",
-      "back": "NITI Aayog — 📍 Headquarters"
-    },
-    {
-      "id": "fc-52",
-      "front": "New Delhi",
-      "back": "Council of Scientific and Industrial Research (CSIR) — 📍 Headquarters"
-    },
-    {
-      "id": "fc-53",
-      "front": "New Delhi",
-      "back": "Telecom Regulatory Authority of India (TRAI) — 📍 Headquarters"
-    },
-    {
-      "id": "fc-54",
-      "front": "New Delhi",
-      "back": "Food Safety and Standards Authority of India (FSSAI) — 📍 Headquarters"
-    },
-    {
-      "id": "fc-55",
-      "front": "Hyderabad, Telangana",
-      "back": "Insurance Regulatory and Development Authority of India (IRDAI) — 📍 Headquarters"
-    },
-    {
-      "id": "fc-56",
-      "front": "Lucknow, Uttar Pradesh",
-      "back": "Small Industries Development Bank of India (SIDBI) — 📍 Headquarters"
-    },
-    {
-      "id": "fc-57",
-      "front": "Kolkata, West Bengal",
-      "back": "Geological Survey of India (GSI) — 📍 Headquarters"
-    },
-    {
-      "id": "fc-58",
-      "front": "Kolkata, West Bengal",
-      "back": "Botanical Survey of India (BSI) — 📍 Headquarters"
-    },
-    {
-      "id": "fc-59",
-      "front": "Kolkata, West Bengal",
-      "back": "Zoological Survey of India (ZSI) — 📍 Headquarters"
+      "front": "Mumbai, India",
+      "back": "Where is the headquarters of SEBI?"
     }
   ],
   "body": "<main class='study-content'><section class='note-section'><header class='note-section-header'><span class='section-icon'>🏛️</span><div><h2>Headquarters Overview</h2><p>Quick breakdown of major international bodies and Indian national institutions.</p></div></header><div class='fact-grid'><article class='fact-card'><span class='fact-label'>Total Organizations</span><strong>59</strong><small>Global &amp; India</small></article><article class='fact-card'><span class='fact-label'>International</span><strong>42</strong><small>UN, Finance, Regional</small></article><article class='fact-card'><span class='fact-label'>National (India)</span><strong>17</strong><small>Regulators &amp; R&amp;D</small></article><article class='fact-card'><span class='fact-label'>Geneva Hub</span><strong>8 Orgs</strong><small>WHO, ILO, WTO, WEF</small></article><article class='fact-card'><span class='fact-label'>Mumbai Hub</span><strong>6 Orgs</strong><small>RBI, SEBI, NABARD</small></article><article class='fact-card'><span class='fact-label'>Kolkata Hub</span><strong>3 Orgs</strong><small>GSI, BSI, ZSI</small></article></div></section><section class='note-section'><header class='note-section-header'><span class='section-icon'>🌐</span><div><h2>1. Major International Organizations</h2><p>Global bodies, UN agencies, financial institutions, regional groupings, and sports federations.</p></div></header><div style='display:flex;flex-direction:column;gap:0.65rem;'><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>United Nations Organization <span style='color:#94a3b8;font-weight:500;'>(UNO / UN)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>UN &amp; New York</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>New York, USA</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>United Nations Children&apos;s Fund <span style='color:#94a3b8;font-weight:500;'>(UNICEF)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>UN &amp; New York</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>New York, USA</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>United Nations Development Programme <span style='color:#94a3b8;font-weight:500;'>(UNDP)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>UN &amp; New York</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>New York, USA</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>United Nations Population Fund <span style='color:#94a3b8;font-weight:500;'>(UNFPA)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>UN &amp; New York</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>New York, USA</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>World Health Organization <span style='color:#94a3b8;font-weight:500;'>(WHO)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Geneva Hub</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Geneva, Switzerland</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>International Labour Organization <span style='color:#94a3b8;font-weight:500;'>(ILO)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Geneva Hub</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Geneva, Switzerland</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>World Trade Organization <span style='color:#94a3b8;font-weight:500;'>(WTO)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Geneva Hub</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Geneva, Switzerland</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>World Meteorological Organization <span style='color:#94a3b8;font-weight:500;'>(WMO)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Geneva Hub</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Geneva, Switzerland</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>World Intellectual Property Organization <span style='color:#94a3b8;font-weight:500;'>(WIPO)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Geneva Hub</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Geneva, Switzerland</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>International Committee of the Red Cross <span style='color:#94a3b8;font-weight:500;'>(ICRC)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Geneva Hub</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Geneva, Switzerland</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>United Nations High Commissioner for Refugees <span style='color:#94a3b8;font-weight:500;'>(UNHCR)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Geneva Hub</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Geneva, Switzerland</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>World Economic Forum <span style='color:#94a3b8;font-weight:500;'>(WEF)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Geneva Hub</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Cologny (Geneva), Switzerland</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>International Monetary Fund <span style='color:#94a3b8;font-weight:500;'>(IMF)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Global Finance</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Washington, D.C., USA</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>World Bank Group <span style='color:#94a3b8;font-weight:500;'>(WBG)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Global Finance</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Washington, D.C., USA</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>UN Educational, Scientific and Cultural Organization <span style='color:#94a3b8;font-weight:500;'>(UNESCO)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Paris Hub</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Paris, France</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>Organisation for Economic Co-operation and Development <span style='color:#94a3b8;font-weight:500;'>(OECD)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Paris Hub</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Paris, France</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>Financial Action Task Force <span style='color:#94a3b8;font-weight:500;'>(FATF)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Paris Hub</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Paris, France</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>International Atomic Energy Agency <span style='color:#94a3b8;font-weight:500;'>(IAEA)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Vienna Hub</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Vienna, Austria</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>Organization of the Petroleum Exporting Countries <span style='color:#94a3b8;font-weight:500;'>(OPEC)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Vienna Hub</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Vienna, Austria</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>United Nations Industrial Development Organization <span style='color:#94a3b8;font-weight:500;'>(UNIDO)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Vienna Hub</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Vienna, Austria</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>Food and Agriculture Organization <span style='color:#94a3b8;font-weight:500;'>(FAO)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Rome Hub</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Rome, Italy</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>World Food Programme <span style='color:#94a3b8;font-weight:500;'>(WFP)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Rome Hub</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Rome, Italy</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>International Court of Justice <span style='color:#94a3b8;font-weight:500;'>(ICJ)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>The Hague</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>The Hague, Netherlands</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>Organisation for the Prohibition of Chemical Weapons <span style='color:#94a3b8;font-weight:500;'>(OPCW)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>The Hague</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>The Hague, Netherlands</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>International Maritime Organization <span style='color:#94a3b8;font-weight:500;'>(IMO)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>London Hub</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>London, United Kingdom</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>Amnesty International <span style='color:#94a3b8;font-weight:500;'>(AI)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>London Hub</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>London, United Kingdom</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>Commonwealth of Nations</span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>London Hub</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>London, United Kingdom</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>North Atlantic Treaty Organization <span style='color:#94a3b8;font-weight:500;'>(NATO)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Brussels Hub</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Brussels, Belgium</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>European Union <span style='color:#94a3b8;font-weight:500;'>(EU)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Brussels Hub</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Brussels, Belgium</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>International Criminal Police Organization <span style='color:#94a3b8;font-weight:500;'>(INTERPOL)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Security</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Lyon, France</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>United Nations Environment Programme <span style='color:#94a3b8;font-weight:500;'>(UNEP)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Environment</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Nairobi, Kenya</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>Asian Development Bank <span style='color:#94a3b8;font-weight:500;'>(ADB)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Regional / Asia</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Mandaluyong (Metro Manila), Philippines</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>Association of Southeast Asian Nations <span style='color:#94a3b8;font-weight:500;'>(ASEAN)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Regional / Asia</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Jakarta, Indonesia</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>South Asian Association for Regional Cooperation <span style='color:#94a3b8;font-weight:500;'>(SAARC)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Regional / Asia</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Kathmandu, Nepal</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation <span style='color:#94a3b8;font-weight:500;'>(BIMSTEC)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Regional / Asia</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Dhaka, Bangladesh</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>Shanghai Cooperation Organisation <span style='color:#94a3b8;font-weight:500;'>(SCO)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Regional / Asia</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Beijing, China</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>Asian Infrastructure Investment Bank <span style='color:#94a3b8;font-weight:500;'>(AIIB)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Multilateral Bank</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Beijing, China</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>New Development Bank (BRICS Bank) <span style='color:#94a3b8;font-weight:500;'>(NDB)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Multilateral Bank</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Shanghai, China</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>International Solar Alliance <span style='color:#94a3b8;font-weight:500;'>(ISA)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Clean Energy</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Gurugram, India</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>International Olympic Committee <span style='color:#94a3b8;font-weight:500;'>(IOC)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Sports</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Lausanne, Switzerland</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>Fédération Internationale de Football Association <span style='color:#94a3b8;font-weight:500;'>(FIFA)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Sports</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Zurich, Switzerland</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>International Cricket Council <span style='color:#94a3b8;font-weight:500;'>(ICC)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Sports</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Dubai, UAE</span></div></article></div></section><section class='note-section'><header class='note-section-header'><span class='section-icon'>🇮🇳</span><div><h2>2. Important National Organizations (India)</h2><p>Key Indian regulatory, scientific, financial, and policy institutions.</p></div></header><div style='display:flex;flex-direction:column;gap:0.65rem;'><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>Reserve Bank of India <span style='color:#94a3b8;font-weight:500;'>(RBI)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Banking &amp; Finance</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Mumbai, Maharashtra</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>Securities and Exchange Board of India <span style='color:#94a3b8;font-weight:500;'>(SEBI)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Market Regulator</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Mumbai, Maharashtra</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>National Bank for Agriculture and Rural Development <span style='color:#94a3b8;font-weight:500;'>(NABARD)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Rural Finance</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Mumbai, Maharashtra</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>State Bank of India <span style='color:#94a3b8;font-weight:500;'>(SBI)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Banking &amp; Finance</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Mumbai, Maharashtra</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>Life Insurance Corporation of India <span style='color:#94a3b8;font-weight:500;'>(LIC)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Insurance</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Mumbai, Maharashtra</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>Bhabha Atomic Research Centre <span style='color:#94a3b8;font-weight:500;'>(BARC)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Nuclear Science</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Trombay (Mumbai), Maharashtra</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>Indian Space Research Organisation <span style='color:#94a3b8;font-weight:500;'>(ISRO)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Space Research</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Bengaluru, Karnataka</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>Defence Research and Development Organisation <span style='color:#94a3b8;font-weight:500;'>(DRDO)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Defence R&amp;D</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>New Delhi</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>NITI Aayog</span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Policy Think Tank</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>New Delhi</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>Council of Scientific and Industrial Research <span style='color:#94a3b8;font-weight:500;'>(CSIR)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Science &amp; R&amp;D</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>New Delhi</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>Telecom Regulatory Authority of India <span style='color:#94a3b8;font-weight:500;'>(TRAI)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Telecom Regulator</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>New Delhi</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>Food Safety and Standards Authority of India <span style='color:#94a3b8;font-weight:500;'>(FSSAI)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Food Safety</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>New Delhi</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>Insurance Regulatory and Development Authority of India <span style='color:#94a3b8;font-weight:500;'>(IRDAI)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Insurance Regulator</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Hyderabad, Telangana</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>Small Industries Development Bank of India <span style='color:#94a3b8;font-weight:500;'>(SIDBI)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>MSME Finance</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Lucknow, Uttar Pradesh</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>Geological Survey of India <span style='color:#94a3b8;font-weight:500;'>(GSI)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Scientific Survey</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Kolkata, West Bengal</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>Botanical Survey of India <span style='color:#94a3b8;font-weight:500;'>(BSI)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Scientific Survey</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Kolkata, West Bengal</span></div></article><article class='result-card' style='padding:0.75rem 0.95rem;'><div class='result-card-top' style='margin-bottom:0.45rem;align-items:flex-start;gap:0.5rem;'><span class='result-label' style='font-size:0.95rem;line-height:1.35;'>Zoological Survey of India <span style='color:#94a3b8;font-weight:500;'>(ZSI)</span></span><span class='winner-badge ans-pill' tabindex='0' role='button' style='white-space:nowrap;flex-shrink:0;'>Scientific Survey</span></div><div style='display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;'><span class='qa-q' style='font-size:0.82rem;'>📍 Headquarters</span><span class='ans-pill' tabindex='0' role='button'>Kolkata, West Bengal</span></div></article></div></section><footer class='notes-footer'><span>📚</span><p>End of Headquarters Locations of Important Organizations Notes</p></footer></main>"

@@ -11,183 +11,113 @@
   "flashcards": [
     {
       "id": "fc-1",
-      "front": "ভূমি সংস্কার আইন বিচারিক পর্যালোচনার বাইরে",
-      "back": "১ম সংশোধনী (১৯৫১): ৯ম তফসিল ও ৩১ক/৩১খ"
+      "front": "১ম সংশোধনী (১৯৫১)",
+      "back": "কোন সংবিধান সংশোধনীর মাধ্যমে ৯ম তফসিল (9th Schedule) যুক্ত করা হয়?"
     },
     {
       "id": "fc-2",
-      "front": "জনশৃঙ্খলা, বিদেশি রাষ্ট্রের সম্পর্ক ও অপরাধে প্ররোচনা",
-      "back": "১ম সংশোধনী (১৯৫১): ১৯(২) যুক্তিযুক্ত সীমা"
+      "front": "১৯৫১ সালে",
+      "back": "ভারতীয় সংবিধানের ১ম সংশোধনী কত সালে হয়েছিল?"
     },
     {
       "id": "fc-3",
-      "front": "ভাষাভিত্তিক রাজ্য ও কেন্দ্রশাসিত অঞ্চল গঠন",
-      "back": "৭ম সংশোধনী (১৯৫৬): ক, খ, গ, ঘ বিলুপ্ত"
+      "front": "৭ম সংশোধনী (১৯৫৬)",
+      "back": "কোন সংশোধনীর মাধ্যমে 'ভাষাভিত্তিক রাজ্য পুনর্গঠন' করা হয়?"
     },
     {
       "id": "fc-4",
-      "front": "একাধিক রাজ্য/UT-এর জন্য এক হাইকোর্ট ও ৭ম তফসিল হালনাগাদ",
-      "back": "৭ম সংশোধনী (১৯৫৬): অভিন্ন হাইকোর্ট"
+      "front": "১২তম সংশোধনী (১৯৬২)",
+      "back": "গোয়া, দমন ও দিউ কোন সংশোধনীর মাধ্যমে ভারতের কেন্দ্রশাসিত অঞ্চলে পরিণত হয়?"
     },
     {
       "id": "fc-5",
-      "front": "গোয়া, দমন ও দিউ ভারতের কেন্দ্রশাসিত অঞ্চল হয়",
-      "back": "১২তম সংশোধনী (১৯৬২): ১ম তফসিল সংযোজন"
+      "front": "২১তম সংশোধনী (১৯৬৭)",
+      "back": "সিন্ধি ভাষাকে ৮ম তফসিলে কোন সংশোধনীর মাধ্যমে যুক্ত করা হয়?"
     },
     {
       "id": "fc-6",
-      "front": "পুদুচেরি UT হয়; পুদুচেরি, হিমাচল, মণিপুর, ত্রিপুরা, গোয়ায় বিধানসভা/মন্ত্রীপরিষদ",
-      "back": "১৪তম সংশোধনী (১৯৬২): ফরাসি উপনিবেশ যুক্ত"
+      "front": "২৪তম সংশোধনী (১৯৭১)",
+      "back": "সংসদের মৌলিক অধিকার সংশোধনের ক্ষমতা কোন সংশোধনীতে নিশ্চিত করা হয়?"
     },
     {
       "id": "fc-7",
-      "front": "৮ম তফসিলে সিন্ধি যুক্ত (ভাষা হয় ১৫টি)",
-      "back": "২১তম ও ২৪তম সংশোধনী (১৯৬৭ ও ১৯৭১): ২১তম (১৯৬৭)"
+      "front": "৩৬তম সংশোধনী (১৯৭৫)",
+      "back": "সিকিমকে ভারতের পূর্ণরাজ্যের মর্যাদা কোন সংশোধনীতে দেওয়া হয়?"
     },
     {
       "id": "fc-8",
-      "front": "অনুচ্ছেদ ৩৬৮-তে সংশোধনের ক্ষমতা স্পষ্ট; রাষ্ট্রপতির সম্মতি বাধ্যতামূলক",
-      "back": "২১তম ও ২৪তম সংশোধনী (১৯৬৭ ও ১৯৭১): ২৪তম (১৯৭১)"
+      "front": "৪২তম সংশোধনী (১৯৭৬)",
+      "back": "কোন সংশোধনীকে 'ক্ষুদ্র সংবিধান' (Mini Constitution) বলা হয়?"
     },
     {
       "id": "fc-9",
-      "front": "রাজন্য ভাতা (Privy Purses) ও বিশেষাধিকার বিলোপ",
-      "back": "২৬তম ও ৩৫তম/৩৬তম সংশোধনী (১৯৭১–১৯৭৫): ২৬তম (১৯৭১)"
+      "front": "৪২তম সংশোধনী (১৯৭৬)",
+      "back": "প্রস্তাবনায় 'সমাজতান্ত্রিক', 'ধর্মনিরপেক্ষ' ও 'অখণ্ডতা' শব্দগুলো কোন সংশোধনীতে যুক্ত হয়?"
     },
     {
       "id": "fc-10",
-      "front": "সিকিম সহযোগী রাজ্য (৩৫তম) -> ২২তম পূর্ণাঙ্গ রাজ্য (৩৬তম, ১৯৭৫)",
-      "back": "২৬তম ও ৩৫তম/৩৬তম সংশোধনী (১৯৭১–১৯৭৫): ৩৫তম ও ৩৬তম (১৯৭৪–৭৫)"
+      "front": "৪২তম সংশোধনী (১৯৭৬)",
+      "back": "মৌলিক কর্তব্য (Fundamental Duties) কোন সংশোধনীর মাধ্যমে সংবিধানে যুক্ত হয়?"
     },
     {
       "id": "fc-11",
-      "front": "'সমাজতান্ত্রিক', 'ধর্মনিরপেক্ষ', 'সংহতি' যুক্ত",
-      "back": "৪২তম সংশোধনী (১৯৭৬): প্রস্তাবনায় ৩ শব্দ"
+      "front": "৪৪তম সংশোধনী (১৯৭৮)",
+      "back": "সম্পত্তির অধিকারকে মৌলিক অধিকার থেকে বাদ দিয়ে আইনি অধিকার করা হয় কোন সংশোধনীতে?"
     },
     {
       "id": "fc-12",
-      "front": "অংশ IV-ক (অনুচ্ছেদ ৫১ক, ১০ কর্তব্য); ৫টি বিষয় যুগ্ম তালিকায় (শিক্ষা, বন ইত্যাদি)",
-      "back": "৪২তম সংশোধনী (১৯৭৬): মৌলিক কর্তব্য ও তালিকা"
+      "front": "৫২তম সংশোধনী (১৯৮৫)",
+      "back": "দলত্যাগ বিরোধী আইন (Anti-Defection Law) কোন সংশোধনীতে যুক্ত হয়?"
     },
     {
       "id": "fc-13",
-      "front": "মৌলিক অধিকার থেকে বাদ -> অনুচ্ছেদ ৩০০ক (আইনগত অধিকার)",
-      "back": "৪৪তম সংশোধনী (১৯৭৮): সম্পত্তির অধিকার"
+      "front": "৬১তম সংশোধনী (১৯৮৯)",
+      "back": "ভোটদানের ন্যূনতম বয়স ২১ থেকে কমিয়ে ১৮ বছর করা হয় কোন সংশোধনীতে?"
     },
     {
       "id": "fc-14",
-      "front": "'অভ্যন্তরীণ গোলযোগ'-এর বদলে 'সশস্ত্র বিদ্রোহ'; অনুচ্ছেদ ২০ ও ২১ স্থগিত করা যায় না",
-      "back": "৪৪তম সংশোধনী (১৯৭৮): সশস্ত্র বিদ্রোহ ও ২০/২১"
+      "front": "৬৯তম সংশোধনী (১৯৯১)",
+      "back": "দিল্লিকে জাতীয় রাজধানী অঞ্চল (NCT) ঘোষণা করা হয় কোন সংশোধনীতে?"
     },
     {
       "id": "fc-15",
-      "front": "দলবদল করলে সাংসদ/বিধায়কের অযোগ্যতা; অনুচ্ছেদ ১০১, ১০২, ১৯০, ১৯১ সংশোধন",
-      "back": "৫২তম সংশোধনী (১৯৮৫): ১০ম তফসিল যুক্ত"
+      "front": "৭১তম সংশোধনী (১৯৯২)",
+      "back": "কোঙ্কনি, মণিপুরি ও নেপালি ভাষা ৮ম তফসিলে যুক্ত হয় কোন সংশোধনীতে?"
     },
     {
       "id": "fc-16",
-      "front": "লোকসভা ও বিধানসভা ভোটে ভোট দেওয়ার বয়স ২১ থেকে ১৮ বছর",
-      "back": "৬১তম সংশোধনী (১৯৮৮): অনুচ্ছেদ ৩২৬ সংশোধন"
+      "front": "৭৩তম সংশোধনী (১৯৯২)",
+      "back": "পঞ্চায়েতি রাজ ব্যবস্থা সাংবিধানিক মর্যাদা পায় কোন সংশোধনীতে?"
     },
     {
       "id": "fc-17",
-      "front": "SC ও ST জাতীয় কমিশনকে সাংবিধানিক মর্যাদা (অনুচ্ছেদ ৩৩৮)",
-      "back": "৬৫তম ও ৬৯তম সংশোধনী (১৯৯০–১৯৯১): ৬৫তম (১৯৯০)"
+      "front": "৭৪তম সংশোধনী (১৯৯২)",
+      "back": "পৌরসভা (Municipality) সাংবিধানিক মর্যাদা পায় কোন সংশোধনীতে?"
     },
     {
       "id": "fc-18",
-      "front": "দিল্লি NCT-তে বিধানসভা ও মন্ত্রীপরিষদ (অনুচ্ছেদ ২৩৯AA, ২৩৯AB)",
-      "back": "৬৫তম ও ৬৯তম সংশোধনী (১৯৯০–১৯৯১): ৬৯তম (১৯৯১)"
+      "front": "৮৬তম সংশোধনী (২০০২)",
+      "back": "৬ থেকে ১৪ বছর বয়সী শিশুদের অবৈতনিক ও বাধ্যতামূলক শিক্ষা কোন সংশোধনীতে যুক্ত হয়?"
     },
     {
       "id": "fc-19",
-      "front": "কোঙ্কণী, মণিপুরী ও নেপালি যুক্ত -> মোট ১৮টি ভাষা",
-      "back": "৭১তম সংশোধনী (১৯৯২): ৩টি নতুন ভাষা"
+      "front": "৯২তম সংশোধনী (২০০৩)",
+      "back": "বোড়ো, ডোগরি, মৈথিলি ও সাঁওতালি ভাষা ৮ম তফসিলে যুক্ত হয় কোন সংশোধনীতে?"
     },
     {
       "id": "fc-20",
-      "front": "পঞ্চায়েতি রাজ; ১১শ তফসিল (২৯ বিষয়), অনুচ্ছেদ ২৪৩–২৪৩ণ",
-      "back": "৭৩তম ও ৭৪তম সংশোধনী (১৯৯২): ৭৩তম (অংশ IX)"
+      "front": "১০১তম সংশোধনী (২০১৬)",
+      "back": "পণ্য ও পরিষেবা কর (GST) কোন সংবিধান সংশোধনীর মাধ্যমে চালু হয়?"
     },
     {
       "id": "fc-21",
-      "front": "পৌরসভা; ১২শ তফসিল (১৮ বিষয়), অনুচ্ছেদ ২৪৩ত–২৪৩জগ",
-      "back": "৭৩তম ও ৭৪তম সংশোধনী (১৯৯২): ৭৪তম (অংশ IX-ক)"
+      "front": "১০৩তম সংশোধনী (২০১৯)",
+      "back": "অর্থনৈতিকভাবে দুর্বল শ্রেণির (EWS) জন্য ১০% সংরক্ষণ কোন সংশোধনীতে চালু হয়?"
     },
     {
       "id": "fc-22",
-      "front": "২০২৬-পরবর্তী প্রথম আদমশুমারি পর্যন্ত লোকসভা/বিধানসভার আসন সংখ্যা স্থগিত",
-      "back": "৮৪তম ও ৮৬তম সংশোধনী (২০০১–২০০২): ৮৪তম (২০০১)"
-    },
-    {
-      "id": "fc-23",
-      "front": "অনুচ্ছেদ ২১ক (৬–১৪ বছর বিনামূল্যে শিক্ষা) ও ৫১ক(ট) ১১তম কর্তব্য",
-      "back": "৮৪তম ও ৮৬তম সংশোধনী (২০০১–২০০২): ৮৬তম (২০০২)"
-    },
-    {
-      "id": "fc-24",
-      "front": "পরিষেবা কর সংক্রান্ত অনুচ্ছেদ ২৬৮ক ও ৭ম তফসিল হালনাগাদ",
-      "back": "৮৮তম ও ৯১তম সংশোধনী (২০০৩): ৮৮তম (২০০৩)"
-    },
-    {
-      "id": "fc-25",
-      "front": "মন্ত্রীপরিষদ সর্বোচ্চ ১৫% (ছোট রাজ্যে ন্যূনতম ১২); দলত্যাগ বিধি কড়াকড়ি",
-      "back": "৮৮তম ও ৯১তম সংশোধনী (২০০৩): ৯১তম (২০০৩)"
-    },
-    {
-      "id": "fc-26",
-      "front": "বোড়ো, ডোগরি, মৈথিলি, সাঁওতালি যুক্ত -> মোট ২২টি ভাষা",
-      "back": "৯২তম ও ৯৭তম সংশোধনী (২০০৩ ও ২০১১): ৯২তম (২০০৩)"
-    },
-    {
-      "id": "fc-27",
-      "front": "সমবায় সমিতি; অনুচ্ছেদ ৪৩খ ও অংশ IX-খ (২০২১-এ রাজ্য অংশ আংশিক বাতিল)",
-      "back": "৯২তম ও ৯৭তম সংশোধনী (২০০৩ ও ২০১১): ৯৭তম (২০১১)"
-    },
-    {
-      "id": "fc-28",
-      "front": "NJAC আইন (সুপ্রিম কোর্ট ২০১৫ সালে অসাংবিধানিক ঘোষণা করে)",
-      "back": "৯৯তম ও ১০০তম সংশোধনী (২০১৪–২০১৫): ৯৯তম (২০১৪)"
-    },
-    {
-      "id": "fc-29",
-      "front": "ভারত-বাংলাদেশ স্থল সীমান্ত চুক্তি ও ছিটমহল বিনিময়",
-      "back": "৯৯তম ও ১০০তম সংশোধনী (২০১৪–২০১৫): ১০০তম (২০১৫)"
-    },
-    {
-      "id": "fc-30",
-      "front": "GST চালু; অনুচ্ছেদ ২৪৬ক, ২৬৯ক, ২৭৯ক ও GST কাউন্সিল",
-      "back": "১০১তম ও ১০২তম সংশোধনী (২০১৬ ও ২০১৮): ১০১তম (২০১৬)"
-    },
-    {
-      "id": "fc-31",
-      "front": "জাতীয় অনগ্রসর শ্রেণি কমিশন (NCBC) সাংবিধানিক হয় (অনুচ্ছেদ ৩৩৮খ)",
-      "back": "১০১তম ও ১০২তম সংশোধনী (২০১৬ ও ২০১৮): ১০২তম (২০১৮)"
-    },
-    {
-      "id": "fc-32",
-      "front": "EWS-এর জন্য ১০% সংরক্ষণ; অনুচ্ছেদ ১৫(৬) ও ১৬(৬)",
-      "back": "১০৩তম ও ১০৪তম সংশোধনী (২০১৯): ১০৩তম (২০১৯)"
-    },
-    {
-      "id": "fc-33",
-      "front": "SC/ST আসন সংরক্ষণ ২০৩০ পর্যন্ত বৃদ্ধি; অ্যাংলো-ইন্ডিয়ান মনোনয়ন সমাপ্ত",
-      "back": "১০৩তম ও ১০৪তম সংশোধনী (২০১৯): ১০৪তম (২০১৯)"
-    },
-    {
-      "id": "fc-34",
-      "front": "রাজ্য/UT-দের নিজস্ব SEBC তালিকা তৈরির ক্ষমতা পুনর্বহাল",
-      "back": "১০৫তম, ১০৬তম ও ১০৭তম সংশোধনী (২০২১–২০২৬): ১০৫তম (২০২১)"
-    },
-    {
-      "id": "fc-35",
-      "front": "লোকসভা, বিধানসভা ও দিল্লিতে মহিলাদের ১/৩ আসন সংরক্ষণ (১৫ বছর)",
-      "back": "১০৫তম, ১০৬তম ও ১০৭তম সংশোধনী (২০২১–২০২৬): ১০৬তম (২০২৩)"
-    },
-    {
-      "id": "fc-36",
-      "front": "লোকসভা সর্বোচ্চ আসন ৫৫০ -> ৮৫০ ও বিধানসভা ৫০০ -> ৬৫০; সীমানা পুনর্নির্ধারণ সংযুক্ত",
-      "back": "১০৫তম, ১০৬তম ও ১০৭তম সংশোধনী (২০২১–২০২৬): ১০৭তম (ডিসেম্বর ২০২৬)"
+      "front": "১০৬তম সংশোধনী (২০২৩)",
+      "back": "লোকসভা ও রাজ্যসভায় মহিলাদের জন্য ৩৩% সংরক্ষণ বিলটি কোন সংশোধনী?"
     }
   ],
   "body": "<main class='study-content'><section class='note-section'><header class='note-section-header'><span class='section-icon'>⚖️</span><div><h2>ভারতীয় সংবিধানের গুরুত্বপূর্ণ সংশোধনীসমূহ (সংক্ষিপ্ত ও স্মরণযোগ্য)</h2><p>দ্রুত রিভিশনের জন্য সংক্ষিপ্ত পয়েন্টে সাজানো গুরুত্বপূর্ণ সাংবিধানিক সংশোধনীসমূহ (১৯৫১–২০২৬)।</p></div></header><div class='fact-grid'><article class='fact-card'><span class='fact-label'>টপিক কার্ড</span><strong>20</strong><small>৪টি বিভাগ</small></article><article class='fact-card'><span class='fact-label'>১ম ও ৭ম</span><strong>১৯৫১ ও ১৯৫৬</strong><small>৯ম তফসিল ও রাজ্য</small></article><article class='fact-card'><span class='fact-label'>৪২তম ও ৪৪তম</span><strong>১৯৭৬ ও ১৯৭৮</strong><small>কর্তব্য ও ৩০০ক</small></article><article class='fact-card'><span class='fact-label'>৭৩তম ও ৭৪তম</span><strong>১৯৯২</strong><small>পঞ্চায়েত ও পৌরসভা</small></article><article class='fact-card'><span class='fact-label'>১০০তম ও ১০১তম</span><strong>২০১৫ ও ২০১৬</strong><small>সীমান্ত ও GST</small></article><article class='fact-card'><span class='fact-label'>১০৬তম ও ১০৭তম</span><strong>২০২৩ ও ২০২৬</strong><small>নারী কোটা ও আসন</small></article></div></section><section class='note-section'><header class='note-section-header'><span class='section-icon'>📜</span><div><h2>১. প্রারম্ভিক, রাজ্য ও ভূখণ্ড সংশোধনী (১৯৫১–১৯৭৫)</h2><p>ভূমি সংস্কার, রাজ্য পুনর্গঠন, সিন্ধি ভাষা, রাজন্য ভাতা ও সিকিম।</p></div></header><div class='result-grid'><article class='result-card'><div class='result-card-top'><span class='result-label'>১ম সংশোধনী (১৯৫১)</span><span class='winner-badge'>৯ম তফসিল ও ভূমি সংস্কার</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>৯ম তফসিল ও ৩১ক/৩১খ</span> <span class='ans-pill' tabindex='0' role='button'>ভূমি সংস্কার আইন বিচারিক পর্যালোচনার বাইরে</span></li><li><span class='qa-q'>১৯(২) যুক্তিযুক্ত সীমা</span> <span class='ans-pill' tabindex='0' role='button'>জনশৃঙ্খলা, বিদেশি রাষ্ট্রের সম্পর্ক ও অপরাধে প্ররোচনা</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>৭ম সংশোধনী (১৯৫৬)</span><span class='winner-badge'>রাজ্য পুনর্গঠন</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>ক, খ, গ, ঘ বিলুপ্ত</span> <span class='ans-pill' tabindex='0' role='button'>ভাষাভিত্তিক রাজ্য ও কেন্দ্রশাসিত অঞ্চল গঠন</span></li><li><span class='qa-q'>অভিন্ন হাইকোর্ট</span> <span class='ans-pill' tabindex='0' role='button'>একাধিক রাজ্য/UT-এর জন্য এক হাইকোর্ট ও ৭ম তফসিল হালনাগাদ</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>১২তম সংশোধনী (১৯৬২)</span><span class='winner-badge'>গোয়া, দমন ও দিউ</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>১ম তফসিল সংযোজন</span> <span class='ans-pill' tabindex='0' role='button'>গোয়া, দমন ও দিউ ভারতের কেন্দ্রশাসিত অঞ্চল হয়</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>১৪তম সংশোধনী (১৯৬২)</span><span class='winner-badge'>পুদুচেরি সংযোজন</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>ফরাসি উপনিবেশ যুক্ত</span> <span class='ans-pill' tabindex='0' role='button'>পুদুচেরি UT হয়; পুদুচেরি, হিমাচল, মণিপুর, ত্রিপুরা, গোয়ায় বিধানসভা/মন্ত্রীপরিষদ</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>২১তম ও ২৪তম সংশোধনী (১৯৬৭ ও ১৯৭১)</span><span class='winner-badge'>সিন্ধি ভাষা ও অনুচ্ছেদ ৩৬৮</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>২১তম (১৯৬৭)</span> <span class='ans-pill' tabindex='0' role='button'>৮ম তফসিলে সিন্ধি যুক্ত (ভাষা হয় ১৫টি)</span></li><li><span class='qa-q'>২৪তম (১৯৭১)</span> <span class='ans-pill' tabindex='0' role='button'>অনুচ্ছেদ ৩৬৮-তে সংশোধনের ক্ষমতা স্পষ্ট; রাষ্ট্রপতির সম্মতি বাধ্যতামূলক</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>২৬তম ও ৩৫তম/৩৬তম সংশোধনী (১৯৭১–১৯৭৫)</span><span class='winner-badge'>রাজন্য ভাতা ও সিকিম</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>২৬তম (১৯৭১)</span> <span class='ans-pill' tabindex='0' role='button'>রাজন্য ভাতা (Privy Purses) ও বিশেষাধিকার বিলোপ</span></li><li><span class='qa-q'>৩৫তম ও ৩৬তম (১৯৭৪–৭৫)</span> <span class='ans-pill' tabindex='0' role='button'>সিকিম সহযোগী রাজ্য (৩৫তম) -&gt; ২২তম পূর্ণাঙ্গ রাজ্য (৩৬তম, ১৯৭৫)</span></li></ul></div></article></div></section><section class='note-section'><header class='note-section-header'><span class='section-icon'>🏛️</span><div><h2>২. জরুরি অবস্থা, দলত্যাগ, ভোটাধিকার ও ভাষা (১৯৭৬–১৯৯২)</h2><p>৪২তম বনাম ৪৪তম, দলত্যাগ বিরোধী আইন, ১৮ বছর ভোটাধিকার, দিল্লি ও ৮ম তফসিল।</p></div></header><div class='result-grid'><article class='result-card'><div class='result-card-top'><span class='result-label'>৪২তম সংশোধনী (১৯৭৬)</span><span class='winner-badge'>ক্ষুদ্র সংবিধান (Mini-Constitution)</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>প্রস্তাবনায় ৩ শব্দ</span> <span class='ans-pill' tabindex='0' role='button'>&apos;সমাজতান্ত্রিক&apos;, &apos;ধর্মনিরপেক্ষ&apos;, &apos;সংহতি&apos; যুক্ত</span></li><li><span class='qa-q'>মৌলিক কর্তব্য ও তালিকা</span> <span class='ans-pill' tabindex='0' role='button'>অংশ IV-ক (অনুচ্ছেদ ৫১ক, ১০ কর্তব্য); ৫টি বিষয় যুগ্ম তালিকায় (শিক্ষা, বন ইত্যাদি)</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>৪৪তম সংশোধনী (১৯৭৮)</span><span class='winner-badge'>সম্পত্তি ও জরুরি সুরক্ষা</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>সম্পত্তির অধিকার</span> <span class='ans-pill' tabindex='0' role='button'>মৌলিক অধিকার থেকে বাদ -&gt; অনুচ্ছেদ ৩০০ক (আইনগত অধিকার)</span></li><li><span class='qa-q'>সশস্ত্র বিদ্রোহ ও ২০/২১</span> <span class='ans-pill' tabindex='0' role='button'>&apos;অভ্যন্তরীণ গোলযোগ&apos;-এর বদলে &apos;সশস্ত্র বিদ্রোহ&apos;; অনুচ্ছেদ ২০ ও ২১ স্থগিত করা যায় না</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>৫২তম সংশোধনী (১৯৮৫)</span><span class='winner-badge'>দলত্যাগ বিরোধী আইন</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>১০ম তফসিল যুক্ত</span> <span class='ans-pill' tabindex='0' role='button'>দলবদল করলে সাংসদ/বিধায়কের অযোগ্যতা; অনুচ্ছেদ ১০১, ১০২, ১৯০, ১৯১ সংশোধন</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>৬১তম সংশোধনী (১৯৮৮)</span><span class='winner-badge'>ভোটাধিকার ২১ -&gt; ১৮</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>অনুচ্ছেদ ৩২৬ সংশোধন</span> <span class='ans-pill' tabindex='0' role='button'>লোকসভা ও বিধানসভা ভোটে ভোট দেওয়ার বয়স ২১ থেকে ১৮ বছর</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>৬৫তম ও ৬৯তম সংশোধনী (১৯৯০–১৯৯১)</span><span class='winner-badge'>SC/ST কমিশন ও দিল্লি</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>৬৫তম (১৯৯০)</span> <span class='ans-pill' tabindex='0' role='button'>SC ও ST জাতীয় কমিশনকে সাংবিধানিক মর্যাদা (অনুচ্ছেদ ৩৩৮)</span></li><li><span class='qa-q'>৬৯তম (১৯৯১)</span> <span class='ans-pill' tabindex='0' role='button'>দিল্লি NCT-তে বিধানসভা ও মন্ত্রীপরিষদ (অনুচ্ছেদ ২৩৯AA, ২৩৯AB)</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>৭১তম সংশোধনী (১৯৯২)</span><span class='winner-badge'>৮ম তফসিল (ক, ম, নে)</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>৩টি নতুন ভাষা</span> <span class='ans-pill' tabindex='0' role='button'>কোঙ্কণী, মণিপুরী ও নেপালি যুক্ত -&gt; মোট ১৮টি ভাষা</span></li></ul></div></article></div></section><section class='note-section'><header class='note-section-header'><span class='section-icon'>🏘️</span><div><h2>৩. স্থানীয় সরকার, শিক্ষা ও শাসনসীমা (১৯৯২–২০১১)</h2><p>পঞ্চায়েত, পৌরসভা, শিক্ষার অধিকার, মন্ত্রীপরিষদের ১৫% সীমা ও সমবায় সমিতি।</p></div></header><div class='result-grid'><article class='result-card'><div class='result-card-top'><span class='result-label'>৭৩তম ও ৭৪তম সংশোধনী (১৯৯২)</span><span class='winner-badge'>পঞ্চায়েত ও পৌরসভা</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>৭৩তম (অংশ IX)</span> <span class='ans-pill' tabindex='0' role='button'>পঞ্চায়েতি রাজ; ১১শ তফসিল (২৯ বিষয়), অনুচ্ছেদ ২৪৩–২৪৩ণ</span></li><li><span class='qa-q'>৭৪তম (অংশ IX-ক)</span> <span class='ans-pill' tabindex='0' role='button'>পৌরসভা; ১২শ তফসিল (১৮ বিষয়), অনুচ্ছেদ ২৪৩ত–২৪৩জগ</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>৮৪তম ও ৮৬তম সংশোধনী (২০০১–২০০২)</span><span class='winner-badge'>আসন স্থগিত ও শিক্ষার অধিকার</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>৮৪তম (২০০১)</span> <span class='ans-pill' tabindex='0' role='button'>২০২৬-পরবর্তী প্রথম আদমশুমারি পর্যন্ত লোকসভা/বিধানসভার আসন সংখ্যা স্থগিত</span></li><li><span class='qa-q'>৮৬তম (২০০২)</span> <span class='ans-pill' tabindex='0' role='button'>অনুচ্ছেদ ২১ক (৬–১৪ বছর বিনামূল্যে শিক্ষা) ও ৫১ক(ট) ১১তম কর্তব্য</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>৮৮তম ও ৯১তম সংশোধনী (২০০৩)</span><span class='winner-badge'>পরিষেবা কর ও মন্ত্রীসীমা</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>৮৮তম (২০০৩)</span> <span class='ans-pill' tabindex='0' role='button'>পরিষেবা কর সংক্রান্ত অনুচ্ছেদ ২৬৮ক ও ৭ম তফসিল হালনাগাদ</span></li><li><span class='qa-q'>৯১তম (২০০৩)</span> <span class='ans-pill' tabindex='0' role='button'>মন্ত্রীপরিষদ সর্বোচ্চ ১৫% (ছোট রাজ্যে ন্যূনতম ১২); দলত্যাগ বিধি কড়াকড়ি</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>৯২তম ও ৯৭তম সংশোধনী (২০০৩ ও ২০১১)</span><span class='winner-badge'>৮ম তফসিল ও সমবায়</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>৯২তম (২০০৩)</span> <span class='ans-pill' tabindex='0' role='button'>বোড়ো, ডোগরি, মৈথিলি, সাঁওতালি যুক্ত -&gt; মোট ২২টি ভাষা</span></li><li><span class='qa-q'>৯৭তম (২০১১)</span> <span class='ans-pill' tabindex='0' role='button'>সমবায় সমিতি; অনুচ্ছেদ ৪৩খ ও অংশ IX-খ (২০২১-এ রাজ্য অংশ আংশিক বাতিল)</span></li></ul></div></article></div></section><section class='note-section'><header class='note-section-header'><span class='section-icon'>🆕</span><div><h2>৪. সাম্প্রতিক সংশোধনীসমূহ (৯৯তম থেকে ১০৭তম)</h2><p>সীমান্ত চুক্তি, GST, NCBC, EWS, SC/ST, SEBC, নারী সংরক্ষণ ও আসন সীমা।</p></div></header><div class='result-grid'><article class='result-card'><div class='result-card-top'><span class='result-label'>৯৯তম ও ১০০তম সংশোধনী (২০১৪–২০১৫)</span><span class='winner-badge'>NJAC ও ভারত-বাংলাদেশ সীমান্ত</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>৯৯তম (২০১৪)</span> <span class='ans-pill' tabindex='0' role='button'>NJAC আইন (সুপ্রিম কোর্ট ২০১৫ সালে অসাংবিধানিক ঘোষণা করে)</span></li><li><span class='qa-q'>১০০তম (২০১৫)</span> <span class='ans-pill' tabindex='0' role='button'>ভারত-বাংলাদেশ স্থল সীমান্ত চুক্তি ও ছিটমহল বিনিময়</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>১০১তম ও ১০২তম সংশোধনী (২০১৬ ও ২০১৮)</span><span class='winner-badge'>GST ও NCBC</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>১০১তম (২০১৬)</span> <span class='ans-pill' tabindex='0' role='button'>GST চালু; অনুচ্ছেদ ২৪৬ক, ২৬৯ক, ২৭৯ক ও GST কাউন্সিল</span></li><li><span class='qa-q'>১০২তম (২০১৮)</span> <span class='ans-pill' tabindex='0' role='button'>জাতীয় অনগ্রসর শ্রেণি কমিশন (NCBC) সাংবিধানিক হয় (অনুচ্ছেদ ৩৩৮খ)</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>১০৩তম ও ১০৪তম সংশোধনী (২০১৯)</span><span class='winner-badge'>EWS কোটা ও SC/ST মেয়াদ</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>১০৩তম (২০১৯)</span> <span class='ans-pill' tabindex='0' role='button'>EWS-এর জন্য ১০% সংরক্ষণ; অনুচ্ছেদ ১৫(৬) ও ১৬(৬)</span></li><li><span class='qa-q'>১০৪তম (২০১৯)</span> <span class='ans-pill' tabindex='0' role='button'>SC/ST আসন সংরক্ষণ ২০৩০ পর্যন্ত বৃদ্ধি; অ্যাংলো-ইন্ডিয়ান মনোনয়ন সমাপ্ত</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>১০৫তম, ১০৬তম ও ১০৭তম সংশোধনী (২০২১–২০২৬)</span><span class='winner-badge'>SEBC, নারী কোটা ও আসন সীমা</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>১০৫তম (২০২১)</span> <span class='ans-pill' tabindex='0' role='button'>রাজ্য/UT-দের নিজস্ব SEBC তালিকা তৈরির ক্ষমতা পুনর্বহাল</span></li><li><span class='qa-q'>১০৬তম (২০২৩)</span> <span class='ans-pill' tabindex='0' role='button'>লোকসভা, বিধানসভা ও দিল্লিতে মহিলাদের ১/৩ আসন সংরক্ষণ (১৫ বছর)</span></li><li><span class='qa-q'>১০৭তম (ডিসেম্বর ২০২৬)</span> <span class='ans-pill' tabindex='0' role='button'>লোকসভা সর্বোচ্চ আসন ৫৫০ -&gt; ৮৫০ ও বিধানসভা ৫০০ -&gt; ৬৫০; সীমানা পুনর্নির্ধারণ সংযুক্ত</span></li></ul></div></article></div></section><footer class='notes-footer'><span>📚</span><p>ভারতীয় সংবিধানের গুরুত্বপূর্ণ সংশোধনী (সংক্ষিপ্ত সংস্করণ) সমাপ্ত</p></footer></main>"

@@ -12,1392 +12,192 @@
     {
       "id": "fc-1",
       "front": "New Delhi",
-      "back": "India: Capital"
+      "back": "What is the capital of India?"
     },
     {
       "id": "fc-2",
-      "front": "Indian Rupee",
-      "back": "India: Currency"
+      "front": "Indian Rupee (INR)",
+      "back": "What is the currency of India?"
     },
     {
       "id": "fc-3",
-      "front": "Parliament",
-      "back": "India: Parliament"
+      "front": "Tokyo",
+      "back": "What is the capital of Japan?"
     },
     {
       "id": "fc-4",
-      "front": "Dhaka",
-      "back": "Bangladesh: Capital"
+      "front": "Yen",
+      "back": "What is the currency of Japan?"
     },
     {
       "id": "fc-5",
-      "front": "Taka",
-      "back": "Bangladesh: Currency"
+      "front": "Diet",
+      "back": "What is the name of the Parliament of Japan?"
     },
     {
       "id": "fc-6",
-      "front": "Jatiya Sangsad",
-      "back": "Bangladesh: Parliament"
+      "front": "Dhaka",
+      "back": "What is the capital of Bangladesh?"
     },
     {
       "id": "fc-7",
-      "front": "Islamabad",
-      "back": "Pakistan: Capital"
+      "front": "Taka",
+      "back": "What is the currency of Bangladesh?"
     },
     {
       "id": "fc-8",
-      "front": "Pakistani Rupee",
-      "back": "Pakistan: Currency"
+      "front": "Jatiya Sangsad",
+      "back": "What is the name of the Parliament of Bangladesh?"
     },
     {
       "id": "fc-9",
-      "front": "Majlis-e-Shoora",
-      "back": "Pakistan: Parliament"
+      "front": "Washington, D.C.",
+      "back": "What is the capital of the United States?"
     },
     {
       "id": "fc-10",
-      "front": "Kathmandu",
-      "back": "Nepal: Capital"
+      "front": "Congress",
+      "back": "What is the name of the Parliament of the United States?"
     },
     {
       "id": "fc-11",
-      "front": "Nepalese Rupee",
-      "back": "Nepal: Currency"
+      "front": "London",
+      "back": "What is the capital of the United Kingdom?"
     },
     {
       "id": "fc-12",
-      "front": "Federal Parliament",
-      "back": "Nepal: Parliament"
+      "front": "Pound Sterling",
+      "back": "What is the currency of the United Kingdom?"
     },
     {
       "id": "fc-13",
-      "front": "Thimphu",
-      "back": "Bhutan: Capital"
+      "front": "Moscow",
+      "back": "What is the capital of Russia?"
     },
     {
       "id": "fc-14",
-      "front": "Ngultrum",
-      "back": "Bhutan: Currency"
+      "front": "Ruble",
+      "back": "What is the currency of Russia?"
     },
     {
       "id": "fc-15",
-      "front": "Parliament",
-      "back": "Bhutan: Parliament"
+      "front": "Duma",
+      "back": "What is the name of the Parliament of Russia?"
     },
     {
       "id": "fc-16",
-      "front": "Sri Jayawardhanepura Kotte",
-      "back": "Sri Lanka: Capital"
+      "front": "Beijing",
+      "back": "What is the capital of China?"
     },
     {
       "id": "fc-17",
-      "front": "Sri Lankan Rupee",
-      "back": "Sri Lanka: Currency"
+      "front": "Renminbi (Yuan)",
+      "back": "What is the currency of China?"
     },
     {
       "id": "fc-18",
-      "front": "Parliament",
-      "back": "Sri Lanka: Parliament"
+      "front": "Paris",
+      "back": "What is the capital of France?"
     },
     {
       "id": "fc-19",
-      "front": "Malé",
-      "back": "Maldives: Capital"
+      "front": "Euro",
+      "back": "What is the currency of France?"
     },
     {
       "id": "fc-20",
-      "front": "Rufiyaa",
-      "back": "Maldives: Currency"
+      "front": "Berlin",
+      "back": "What is the capital of Germany?"
     },
     {
       "id": "fc-21",
-      "front": "People's Majlis",
-      "back": "Maldives: Parliament"
+      "front": "Bundestag",
+      "back": "What is the name of the Parliament of Germany?"
     },
     {
       "id": "fc-22",
-      "front": "Kabul",
-      "back": "Afghanistan: Capital"
+      "front": "Canberra",
+      "back": "What is the capital of Australia?"
     },
     {
       "id": "fc-23",
-      "front": "Afghani",
-      "back": "Afghanistan: Currency"
+      "front": "Ottawa",
+      "back": "What is the capital of Canada?"
     },
     {
       "id": "fc-24",
-      "front": "No functioning national parliament",
-      "back": "Afghanistan: Parliament"
+      "front": "Kathmandu",
+      "back": "What is the capital of Nepal?"
     },
     {
       "id": "fc-25",
-      "front": "Beijing",
-      "back": "China: Capital"
+      "front": "Rashtriya Panchayat / Federal Parliament",
+      "back": "What is the name of the Parliament of Nepal?"
     },
     {
       "id": "fc-26",
-      "front": "Yuan",
-      "back": "China: Currency"
+      "front": "Thimphu",
+      "back": "What is the capital of Bhutan?"
     },
     {
       "id": "fc-27",
-      "front": "National People's Congress",
-      "back": "China: Parliament"
+      "front": "Ngultrum",
+      "back": "What is the currency of Bhutan?"
     },
     {
       "id": "fc-28",
-      "front": "Tokyo",
-      "back": "Japan: Capital"
+      "front": "Sri Jayawardenepura Kotte / Colombo",
+      "back": "What is the capital of Sri Lanka?"
     },
     {
       "id": "fc-29",
-      "front": "Yen",
-      "back": "Japan: Currency"
+      "front": "Jerusalem",
+      "back": "What is the capital of Israel?"
     },
     {
       "id": "fc-30",
-      "front": "National Diet",
-      "back": "Japan: Parliament"
+      "front": "Knesset",
+      "back": "What is the name of the Parliament of Israel?"
     },
     {
       "id": "fc-31",
-      "front": "Seoul",
-      "back": "South Korea: Capital"
+      "front": "Tehran",
+      "back": "What is the capital of Iran?"
     },
     {
       "id": "fc-32",
-      "front": "Won",
-      "back": "South Korea: Currency"
+      "front": "Majlis",
+      "back": "What is the name of the Parliament of Iran?"
     },
     {
       "id": "fc-33",
-      "front": "National Assembly",
-      "back": "South Korea: Parliament"
+      "front": "Seoul",
+      "back": "What is the capital of South Korea?"
     },
     {
       "id": "fc-34",
-      "front": "Pyongyang",
-      "back": "North Korea: Capital"
+      "front": "Won",
+      "back": "What is the currency of South Korea?"
     },
     {
       "id": "fc-35",
-      "front": "Won",
-      "back": "North Korea: Currency"
+      "front": "Brasília",
+      "back": "What is the capital of Brazil?"
     },
     {
       "id": "fc-36",
-      "front": "Supreme People's Assembly",
-      "back": "North Korea: Parliament"
+      "front": "Real",
+      "back": "What is the currency of Brazil?"
     },
     {
       "id": "fc-37",
-      "front": "Naypyidaw",
-      "back": "Myanmar: Capital"
+      "front": "Pretoria (Executive) / Cape Town (Legislative) / Bloemfontein (Judicial)",
+      "back": "What is the capital of South Africa?"
     },
     {
       "id": "fc-38",
-      "front": "Kyat",
-      "back": "Myanmar: Currency"
-    },
-    {
-      "id": "fc-39",
-      "front": "Union Assembly",
-      "back": "Myanmar: Parliament"
-    },
-    {
-      "id": "fc-40",
-      "front": "Bangkok",
-      "back": "Thailand: Capital"
-    },
-    {
-      "id": "fc-41",
-      "front": "Baht",
-      "back": "Thailand: Currency"
-    },
-    {
-      "id": "fc-42",
-      "front": "National Assembly",
-      "back": "Thailand: Parliament"
-    },
-    {
-      "id": "fc-43",
-      "front": "Kuala Lumpur",
-      "back": "Malaysia: Capital"
-    },
-    {
-      "id": "fc-44",
-      "front": "Ringgit",
-      "back": "Malaysia: Currency"
-    },
-    {
-      "id": "fc-45",
-      "front": "Parliament",
-      "back": "Malaysia: Parliament"
-    },
-    {
-      "id": "fc-46",
-      "front": "Singapore",
-      "back": "Singapore: Capital"
-    },
-    {
-      "id": "fc-47",
-      "front": "Singapore Dollar",
-      "back": "Singapore: Currency"
-    },
-    {
-      "id": "fc-48",
-      "front": "Parliament",
-      "back": "Singapore: Parliament"
-    },
-    {
-      "id": "fc-49",
-      "front": "Jakarta",
-      "back": "Indonesia: Capital"
-    },
-    {
-      "id": "fc-50",
-      "front": "Rupiah",
-      "back": "Indonesia: Currency"
-    },
-    {
-      "id": "fc-51",
-      "front": "People's Consultative Assembly",
-      "back": "Indonesia: Parliament"
-    },
-    {
-      "id": "fc-52",
-      "front": "Hanoi",
-      "back": "Vietnam: Capital"
-    },
-    {
-      "id": "fc-53",
-      "front": "Dong",
-      "back": "Vietnam: Currency"
-    },
-    {
-      "id": "fc-54",
-      "front": "National Assembly",
-      "back": "Vietnam: Parliament"
-    },
-    {
-      "id": "fc-55",
-      "front": "Phnom Penh",
-      "back": "Cambodia: Capital"
-    },
-    {
-      "id": "fc-56",
-      "front": "Riel",
-      "back": "Cambodia: Currency"
-    },
-    {
-      "id": "fc-57",
-      "front": "Parliament",
-      "back": "Cambodia: Parliament"
-    },
-    {
-      "id": "fc-58",
-      "front": "Vientiane",
-      "back": "Laos: Capital"
-    },
-    {
-      "id": "fc-59",
-      "front": "Kip",
-      "back": "Laos: Currency"
-    },
-    {
-      "id": "fc-60",
-      "front": "National Assembly",
-      "back": "Laos: Parliament"
-    },
-    {
-      "id": "fc-61",
-      "front": "Riyadh",
-      "back": "Saudi Arabia: Capital"
-    },
-    {
-      "id": "fc-62",
-      "front": "Saudi Riyal",
-      "back": "Saudi Arabia: Currency"
-    },
-    {
-      "id": "fc-63",
-      "front": "Consultative Assembly (Shura Council)",
-      "back": "Saudi Arabia: Parliament"
-    },
-    {
-      "id": "fc-64",
-      "front": "Abu Dhabi",
-      "back": "UAE: Capital"
-    },
-    {
-      "id": "fc-65",
-      "front": "UAE Dirham",
-      "back": "UAE: Currency"
-    },
-    {
-      "id": "fc-66",
-      "front": "Federal National Council",
-      "back": "UAE: Parliament"
-    },
-    {
-      "id": "fc-67",
-      "front": "Tehran",
-      "back": "Iran: Capital"
-    },
-    {
-      "id": "fc-68",
-      "front": "Iranian Rial",
-      "back": "Iran: Currency"
-    },
-    {
-      "id": "fc-69",
-      "front": "Islamic Consultative Assembly",
-      "back": "Iran: Parliament"
-    },
-    {
-      "id": "fc-70",
-      "front": "Baghdad",
-      "back": "Iraq: Capital"
-    },
-    {
-      "id": "fc-71",
-      "front": "Iraqi Dinar",
-      "back": "Iraq: Currency"
-    },
-    {
-      "id": "fc-72",
-      "front": "Council of Representatives",
-      "back": "Iraq: Parliament"
-    },
-    {
-      "id": "fc-73",
-      "front": "Ankara",
-      "back": "Turkey: Capital"
-    },
-    {
-      "id": "fc-74",
-      "front": "Turkish Lira",
-      "back": "Turkey: Currency"
-    },
-    {
-      "id": "fc-75",
-      "front": "Grand National Assembly",
-      "back": "Turkey: Parliament"
-    },
-    {
-      "id": "fc-76",
-      "front": "Doha",
-      "back": "Qatar: Capital"
-    },
-    {
-      "id": "fc-77",
-      "front": "Qatari Riyal",
-      "back": "Qatar: Currency"
-    },
-    {
-      "id": "fc-78",
-      "front": "Shura Council",
-      "back": "Qatar: Parliament"
-    },
-    {
-      "id": "fc-79",
-      "front": "Jerusalem",
-      "back": "Israel: Capital"
-    },
-    {
-      "id": "fc-80",
-      "front": "New Shekel",
-      "back": "Israel: Currency"
-    },
-    {
-      "id": "fc-81",
-      "front": "Knesset",
-      "back": "Israel: Parliament"
-    },
-    {
-      "id": "fc-82",
-      "front": "London",
-      "back": "United Kingdom: Capital"
-    },
-    {
-      "id": "fc-83",
-      "front": "Pound Sterling",
-      "back": "United Kingdom: Currency"
-    },
-    {
-      "id": "fc-84",
-      "front": "Parliament",
-      "back": "United Kingdom: Parliament"
-    },
-    {
-      "id": "fc-85",
-      "front": "Paris",
-      "back": "France: Capital"
-    },
-    {
-      "id": "fc-86",
-      "front": "Euro",
-      "back": "France: Currency"
-    },
-    {
-      "id": "fc-87",
-      "front": "French Parliament",
-      "back": "France: Parliament"
-    },
-    {
-      "id": "fc-88",
-      "front": "Berlin",
-      "back": "Germany: Capital"
-    },
-    {
-      "id": "fc-89",
-      "front": "Euro",
-      "back": "Germany: Currency"
-    },
-    {
-      "id": "fc-90",
-      "front": "Bundestag and Bundesrat",
-      "back": "Germany: Parliament"
-    },
-    {
-      "id": "fc-91",
-      "front": "Rome",
-      "back": "Italy: Capital"
-    },
-    {
-      "id": "fc-92",
-      "front": "Euro",
-      "back": "Italy: Currency"
-    },
-    {
-      "id": "fc-93",
-      "front": "Italian Parliament",
-      "back": "Italy: Parliament"
-    },
-    {
-      "id": "fc-94",
-      "front": "Moscow",
-      "back": "Russia: Capital"
-    },
-    {
-      "id": "fc-95",
-      "front": "Russian Ruble",
-      "back": "Russia: Currency"
-    },
-    {
-      "id": "fc-96",
-      "front": "Federal Assembly",
-      "back": "Russia: Parliament"
-    },
-    {
-      "id": "fc-97",
-      "front": "Madrid",
-      "back": "Spain: Capital"
-    },
-    {
-      "id": "fc-98",
-      "front": "Euro",
-      "back": "Spain: Currency"
-    },
-    {
-      "id": "fc-99",
-      "front": "Cortes Generales",
-      "back": "Spain: Parliament"
-    },
-    {
-      "id": "fc-100",
-      "front": "Lisbon",
-      "back": "Portugal: Capital"
-    },
-    {
-      "id": "fc-101",
-      "front": "Euro",
-      "back": "Portugal: Currency"
-    },
-    {
-      "id": "fc-102",
-      "front": "Assembly of the Republic",
-      "back": "Portugal: Parliament"
-    },
-    {
-      "id": "fc-103",
-      "front": "Bern",
-      "back": "Switzerland: Capital"
-    },
-    {
-      "id": "fc-104",
-      "front": "Swiss Franc",
-      "back": "Switzerland: Currency"
-    },
-    {
-      "id": "fc-105",
-      "front": "Federal Assembly",
-      "back": "Switzerland: Parliament"
-    },
-    {
-      "id": "fc-106",
-      "front": "Amsterdam",
-      "back": "Netherlands: Capital"
-    },
-    {
-      "id": "fc-107",
-      "front": "Euro",
-      "back": "Netherlands: Currency"
-    },
-    {
-      "id": "fc-108",
-      "front": "States-General",
-      "back": "Netherlands: Parliament"
-    },
-    {
-      "id": "fc-109",
-      "front": "Brussels",
-      "back": "Belgium: Capital"
-    },
-    {
-      "id": "fc-110",
-      "front": "Euro",
-      "back": "Belgium: Currency"
-    },
-    {
-      "id": "fc-111",
-      "front": "Federal Parliament",
-      "back": "Belgium: Parliament"
-    },
-    {
-      "id": "fc-112",
-      "front": "Vienna",
-      "back": "Austria: Capital"
-    },
-    {
-      "id": "fc-113",
-      "front": "Euro",
-      "back": "Austria: Currency"
-    },
-    {
-      "id": "fc-114",
-      "front": "Parliament",
-      "back": "Austria: Parliament"
-    },
-    {
-      "id": "fc-115",
-      "front": "Oslo",
-      "back": "Norway: Capital"
-    },
-    {
-      "id": "fc-116",
-      "front": "Norwegian Krone",
-      "back": "Norway: Currency"
-    },
-    {
-      "id": "fc-117",
-      "front": "Storting",
-      "back": "Norway: Parliament"
-    },
-    {
-      "id": "fc-118",
-      "front": "Stockholm",
-      "back": "Sweden: Capital"
-    },
-    {
-      "id": "fc-119",
-      "front": "Swedish Krona",
-      "back": "Sweden: Currency"
-    },
-    {
-      "id": "fc-120",
-      "front": "Riksdag",
-      "back": "Sweden: Parliament"
-    },
-    {
-      "id": "fc-121",
-      "front": "Copenhagen",
-      "back": "Denmark: Capital"
-    },
-    {
-      "id": "fc-122",
-      "front": "Danish Krone",
-      "back": "Denmark: Currency"
-    },
-    {
-      "id": "fc-123",
-      "front": "Folketing",
-      "back": "Denmark: Parliament"
-    },
-    {
-      "id": "fc-124",
-      "front": "Helsinki",
-      "back": "Finland: Capital"
-    },
-    {
-      "id": "fc-125",
-      "front": "Euro",
-      "back": "Finland: Currency"
-    },
-    {
-      "id": "fc-126",
-      "front": "Eduskunta",
-      "back": "Finland: Parliament"
-    },
-    {
-      "id": "fc-127",
-      "front": "Reykjavík",
-      "back": "Iceland: Capital"
-    },
-    {
-      "id": "fc-128",
-      "front": "Icelandic Krona",
-      "back": "Iceland: Currency"
-    },
-    {
-      "id": "fc-129",
-      "front": "Althing",
-      "back": "Iceland: Parliament"
-    },
-    {
-      "id": "fc-130",
-      "front": "Warsaw",
-      "back": "Poland: Capital"
-    },
-    {
-      "id": "fc-131",
-      "front": "Zloty",
-      "back": "Poland: Currency"
-    },
-    {
-      "id": "fc-132",
-      "front": "National Assembly (Sejm and Senate)",
-      "back": "Poland: Parliament"
-    },
-    {
-      "id": "fc-133",
-      "front": "Kyiv",
-      "back": "Ukraine: Capital"
-    },
-    {
-      "id": "fc-134",
-      "front": "Hryvnia",
-      "back": "Ukraine: Currency"
-    },
-    {
-      "id": "fc-135",
-      "front": "Verkhovna Rada",
-      "back": "Ukraine: Parliament"
-    },
-    {
-      "id": "fc-136",
-      "front": "Athens",
-      "back": "Greece: Capital"
-    },
-    {
-      "id": "fc-137",
-      "front": "Euro",
-      "back": "Greece: Currency"
-    },
-    {
-      "id": "fc-138",
-      "front": "Hellenic Parliament",
-      "back": "Greece: Parliament"
-    },
-    {
-      "id": "fc-139",
-      "front": "Dublin",
-      "back": "Ireland: Capital"
-    },
-    {
-      "id": "fc-140",
-      "front": "Euro",
-      "back": "Ireland: Currency"
-    },
-    {
-      "id": "fc-141",
-      "front": "Oireachtas",
-      "back": "Ireland: Parliament"
-    },
-    {
-      "id": "fc-142",
-      "front": "Budapest",
-      "back": "Hungary: Capital"
-    },
-    {
-      "id": "fc-143",
-      "front": "Forint",
-      "back": "Hungary: Currency"
-    },
-    {
-      "id": "fc-144",
-      "front": "National Assembly",
-      "back": "Hungary: Parliament"
-    },
-    {
-      "id": "fc-145",
-      "front": "Prague",
-      "back": "Czech Republic: Capital"
-    },
-    {
-      "id": "fc-146",
-      "front": "Czech Koruna",
-      "back": "Czech Republic: Currency"
-    },
-    {
-      "id": "fc-147",
-      "front": "Parliament",
-      "back": "Czech Republic: Parliament"
-    },
-    {
-      "id": "fc-148",
-      "front": "Bucharest",
-      "back": "Romania: Capital"
-    },
-    {
-      "id": "fc-149",
-      "front": "Romanian Leu",
-      "back": "Romania: Currency"
-    },
-    {
-      "id": "fc-150",
-      "front": "Parliament",
-      "back": "Romania: Parliament"
-    },
-    {
-      "id": "fc-151",
-      "front": "Sofia",
-      "back": "Bulgaria: Capital"
-    },
-    {
-      "id": "fc-152",
-      "front": "Euro",
-      "back": "Bulgaria: Currency"
-    },
-    {
-      "id": "fc-153",
-      "front": "National Assembly",
-      "back": "Bulgaria: Parliament"
-    },
-    {
-      "id": "fc-154",
-      "front": "Belgrade",
-      "back": "Serbia: Capital"
-    },
-    {
-      "id": "fc-155",
-      "front": "Serbian Dinar",
-      "back": "Serbia: Currency"
-    },
-    {
-      "id": "fc-156",
-      "front": "National Assembly",
-      "back": "Serbia: Parliament"
-    },
-    {
-      "id": "fc-157",
-      "front": "Cairo",
-      "back": "Egypt: Capital"
-    },
-    {
-      "id": "fc-158",
-      "front": "Egyptian Pound",
-      "back": "Egypt: Currency"
-    },
-    {
-      "id": "fc-159",
-      "front": "House of Representatives & Senate",
-      "back": "Egypt: Parliament"
-    },
-    {
-      "id": "fc-160",
-      "front": "Pretoria",
-      "back": "South Africa: Capital"
-    },
-    {
-      "id": "fc-161",
       "front": "Rand",
-      "back": "South Africa: Currency"
-    },
-    {
-      "id": "fc-162",
-      "front": "Parliament",
-      "back": "South Africa: Parliament"
-    },
-    {
-      "id": "fc-163",
-      "front": "Abuja",
-      "back": "Nigeria: Capital"
-    },
-    {
-      "id": "fc-164",
-      "front": "Naira",
-      "back": "Nigeria: Currency"
-    },
-    {
-      "id": "fc-165",
-      "front": "National Assembly",
-      "back": "Nigeria: Parliament"
-    },
-    {
-      "id": "fc-166",
-      "front": "Nairobi",
-      "back": "Kenya: Capital"
-    },
-    {
-      "id": "fc-167",
-      "front": "Kenyan Shilling",
-      "back": "Kenya: Currency"
-    },
-    {
-      "id": "fc-168",
-      "front": "Parliament",
-      "back": "Kenya: Parliament"
-    },
-    {
-      "id": "fc-169",
-      "front": "Addis Ababa",
-      "back": "Ethiopia: Capital"
-    },
-    {
-      "id": "fc-170",
-      "front": "Birr",
-      "back": "Ethiopia: Currency"
-    },
-    {
-      "id": "fc-171",
-      "front": "Federal Parliamentary Assembly",
-      "back": "Ethiopia: Parliament"
-    },
-    {
-      "id": "fc-172",
-      "front": "Accra",
-      "back": "Ghana: Capital"
-    },
-    {
-      "id": "fc-173",
-      "front": "Cedi",
-      "back": "Ghana: Currency"
-    },
-    {
-      "id": "fc-174",
-      "front": "Parliament",
-      "back": "Ghana: Parliament"
-    },
-    {
-      "id": "fc-175",
-      "front": "Harare",
-      "back": "Zimbabwe: Capital"
-    },
-    {
-      "id": "fc-176",
-      "front": "Zimbabwe Gold",
-      "back": "Zimbabwe: Currency"
-    },
-    {
-      "id": "fc-177",
-      "front": "Parliament",
-      "back": "Zimbabwe: Parliament"
-    },
-    {
-      "id": "fc-178",
-      "front": "Kampala",
-      "back": "Uganda: Capital"
-    },
-    {
-      "id": "fc-179",
-      "front": "Ugandan Shilling",
-      "back": "Uganda: Currency"
-    },
-    {
-      "id": "fc-180",
-      "front": "Parliament",
-      "back": "Uganda: Parliament"
-    },
-    {
-      "id": "fc-181",
-      "front": "Dodoma",
-      "back": "Tanzania: Capital"
-    },
-    {
-      "id": "fc-182",
-      "front": "Tanzanian Shilling",
-      "back": "Tanzania: Currency"
-    },
-    {
-      "id": "fc-183",
-      "front": "National Assembly",
-      "back": "Tanzania: Parliament"
-    },
-    {
-      "id": "fc-184",
-      "front": "Khartoum",
-      "back": "Sudan: Capital"
-    },
-    {
-      "id": "fc-185",
-      "front": "Sudanese Pound",
-      "back": "Sudan: Currency"
-    },
-    {
-      "id": "fc-186",
-      "front": "Transitional Legislature",
-      "back": "Sudan: Parliament"
-    },
-    {
-      "id": "fc-187",
-      "front": "Rabat",
-      "back": "Morocco: Capital"
-    },
-    {
-      "id": "fc-188",
-      "front": "Moroccan Dirham",
-      "back": "Morocco: Currency"
-    },
-    {
-      "id": "fc-189",
-      "front": "Parliament",
-      "back": "Morocco: Parliament"
-    },
-    {
-      "id": "fc-190",
-      "front": "Algiers",
-      "back": "Algeria: Capital"
-    },
-    {
-      "id": "fc-191",
-      "front": "Algerian Dinar",
-      "back": "Algeria: Currency"
-    },
-    {
-      "id": "fc-192",
-      "front": "Parliament",
-      "back": "Algeria: Parliament"
-    },
-    {
-      "id": "fc-193",
-      "front": "Tunis",
-      "back": "Tunisia: Capital"
-    },
-    {
-      "id": "fc-194",
-      "front": "Tunisian Dinar",
-      "back": "Tunisia: Currency"
-    },
-    {
-      "id": "fc-195",
-      "front": "Assembly of the Representatives of the People",
-      "back": "Tunisia: Parliament"
-    },
-    {
-      "id": "fc-196",
-      "front": "Tripoli",
-      "back": "Libya: Capital"
-    },
-    {
-      "id": "fc-197",
-      "front": "Libyan Dinar",
-      "back": "Libya: Currency"
-    },
-    {
-      "id": "fc-198",
-      "front": "House of Representatives & High Council of State",
-      "back": "Libya: Parliament"
-    },
-    {
-      "id": "fc-199",
-      "front": "Mogadishu",
-      "back": "Somalia: Capital"
-    },
-    {
-      "id": "fc-200",
-      "front": "Somali Shilling",
-      "back": "Somalia: Currency"
-    },
-    {
-      "id": "fc-201",
-      "front": "Federal Parliament",
-      "back": "Somalia: Parliament"
-    },
-    {
-      "id": "fc-202",
-      "front": "Port Louis",
-      "back": "Mauritius: Capital"
-    },
-    {
-      "id": "fc-203",
-      "front": "Mauritian Rupee",
-      "back": "Mauritius: Currency"
-    },
-    {
-      "id": "fc-204",
-      "front": "National Assembly",
-      "back": "Mauritius: Parliament"
-    },
-    {
-      "id": "fc-205",
-      "front": "Washington, D.C.",
-      "back": "USA: Capital"
-    },
-    {
-      "id": "fc-206",
-      "front": "US Dollar",
-      "back": "USA: Currency"
-    },
-    {
-      "id": "fc-207",
-      "front": "Congress",
-      "back": "USA: Parliament"
-    },
-    {
-      "id": "fc-208",
-      "front": "Ottawa",
-      "back": "Canada: Capital"
-    },
-    {
-      "id": "fc-209",
-      "front": "Canadian Dollar",
-      "back": "Canada: Currency"
-    },
-    {
-      "id": "fc-210",
-      "front": "Parliament",
-      "back": "Canada: Parliament"
-    },
-    {
-      "id": "fc-211",
-      "front": "Brasília",
-      "back": "Brazil: Capital"
-    },
-    {
-      "id": "fc-212",
-      "front": "Brazilian Real",
-      "back": "Brazil: Currency"
-    },
-    {
-      "id": "fc-213",
-      "front": "National Congress",
-      "back": "Brazil: Parliament"
-    },
-    {
-      "id": "fc-214",
-      "front": "Mexico City",
-      "back": "Mexico: Capital"
-    },
-    {
-      "id": "fc-215",
-      "front": "Mexican Peso",
-      "back": "Mexico: Currency"
-    },
-    {
-      "id": "fc-216",
-      "front": "Congress of the Union",
-      "back": "Mexico: Parliament"
-    },
-    {
-      "id": "fc-217",
-      "front": "Buenos Aires",
-      "back": "Argentina: Capital"
-    },
-    {
-      "id": "fc-218",
-      "front": "Argentine Peso",
-      "back": "Argentina: Currency"
-    },
-    {
-      "id": "fc-219",
-      "front": "National Congress",
-      "back": "Argentina: Parliament"
-    },
-    {
-      "id": "fc-220",
-      "front": "Santiago",
-      "back": "Chile: Capital"
-    },
-    {
-      "id": "fc-221",
-      "front": "Chilean Peso",
-      "back": "Chile: Currency"
-    },
-    {
-      "id": "fc-222",
-      "front": "National Congress",
-      "back": "Chile: Parliament"
-    },
-    {
-      "id": "fc-223",
-      "front": "Lima",
-      "back": "Peru: Capital"
-    },
-    {
-      "id": "fc-224",
-      "front": "Sol",
-      "back": "Peru: Currency"
-    },
-    {
-      "id": "fc-225",
-      "front": "Congress of the Republic",
-      "back": "Peru: Parliament"
-    },
-    {
-      "id": "fc-226",
-      "front": "Bogotá",
-      "back": "Colombia: Capital"
-    },
-    {
-      "id": "fc-227",
-      "front": "Colombian Peso",
-      "back": "Colombia: Currency"
-    },
-    {
-      "id": "fc-228",
-      "front": "Congress",
-      "back": "Colombia: Parliament"
-    },
-    {
-      "id": "fc-229",
-      "front": "Caracas",
-      "back": "Venezuela: Capital"
-    },
-    {
-      "id": "fc-230",
-      "front": "Bolívar",
-      "back": "Venezuela: Currency"
-    },
-    {
-      "id": "fc-231",
-      "front": "National Assembly",
-      "back": "Venezuela: Parliament"
-    },
-    {
-      "id": "fc-232",
-      "front": "Havana",
-      "back": "Cuba: Capital"
-    },
-    {
-      "id": "fc-233",
-      "front": "Cuban Peso",
-      "back": "Cuba: Currency"
-    },
-    {
-      "id": "fc-234",
-      "front": "National Assembly of People's Power",
-      "back": "Cuba: Parliament"
-    },
-    {
-      "id": "fc-235",
-      "front": "Kingston",
-      "back": "Jamaica: Capital"
-    },
-    {
-      "id": "fc-236",
-      "front": "Jamaican Dollar",
-      "back": "Jamaica: Currency"
-    },
-    {
-      "id": "fc-237",
-      "front": "Parliament",
-      "back": "Jamaica: Parliament"
-    },
-    {
-      "id": "fc-238",
-      "front": "Asunción",
-      "back": "Paraguay: Capital"
-    },
-    {
-      "id": "fc-239",
-      "front": "Guaraní",
-      "back": "Paraguay: Currency"
-    },
-    {
-      "id": "fc-240",
-      "front": "National Congress",
-      "back": "Paraguay: Parliament"
-    },
-    {
-      "id": "fc-241",
-      "front": "Montevideo",
-      "back": "Uruguay: Capital"
-    },
-    {
-      "id": "fc-242",
-      "front": "Uruguayan Peso",
-      "back": "Uruguay: Currency"
-    },
-    {
-      "id": "fc-243",
-      "front": "General Assembly",
-      "back": "Uruguay: Parliament"
-    },
-    {
-      "id": "fc-244",
-      "front": "Canberra",
-      "back": "Australia: Capital"
-    },
-    {
-      "id": "fc-245",
-      "front": "Australian Dollar",
-      "back": "Australia: Currency"
-    },
-    {
-      "id": "fc-246",
-      "front": "Parliament",
-      "back": "Australia: Parliament"
-    },
-    {
-      "id": "fc-247",
-      "front": "Wellington",
-      "back": "New Zealand: Capital"
-    },
-    {
-      "id": "fc-248",
-      "front": "New Zealand Dollar",
-      "back": "New Zealand: Currency"
-    },
-    {
-      "id": "fc-249",
-      "front": "Parliament",
-      "back": "New Zealand: Parliament"
-    },
-    {
-      "id": "fc-250",
-      "front": "Port Moresby",
-      "back": "Papua New Guinea: Capital"
-    },
-    {
-      "id": "fc-251",
-      "front": "Kina",
-      "back": "Papua New Guinea: Currency"
-    },
-    {
-      "id": "fc-252",
-      "front": "National Parliament",
-      "back": "Papua New Guinea: Parliament"
-    },
-    {
-      "id": "fc-253",
-      "front": "Suva",
-      "back": "Fiji: Capital"
-    },
-    {
-      "id": "fc-254",
-      "front": "Fijian Dollar",
-      "back": "Fiji: Currency"
-    },
-    {
-      "id": "fc-255",
-      "front": "Parliament",
-      "back": "Fiji: Parliament"
-    },
-    {
-      "id": "fc-256",
-      "front": "Apia",
-      "back": "Samoa: Capital"
-    },
-    {
-      "id": "fc-257",
-      "front": "Tala",
-      "back": "Samoa: Currency"
-    },
-    {
-      "id": "fc-258",
-      "front": "Legislative Assembly (Fono)",
-      "back": "Samoa: Parliament"
-    },
-    {
-      "id": "fc-259",
-      "front": "Knesset",
-      "back": "Israel: Parliament"
-    },
-    {
-      "id": "fc-260",
-      "front": "Diet (National Diet)",
-      "back": "Japan: Parliament"
-    },
-    {
-      "id": "fc-261",
-      "front": "National People's Congress",
-      "back": "China: Parliament"
-    },
-    {
-      "id": "fc-262",
-      "front": "Majlis (Islamic Consultative Assembly)",
-      "back": "Iran: Parliament"
-    },
-    {
-      "id": "fc-263",
-      "front": "Jatiya Sangsad",
-      "back": "Bangladesh: Parliament"
-    },
-    {
-      "id": "fc-264",
-      "front": "Majlis-e-Shoora",
-      "back": "Pakistan: Parliament"
-    },
-    {
-      "id": "fc-265",
-      "front": "Bundestag & Bundesrat",
-      "back": "Germany: Parliament"
-    },
-    {
-      "id": "fc-266",
-      "front": "Federal Assembly",
-      "back": "Russia: Parliament"
-    },
-    {
-      "id": "fc-267",
-      "front": "Storting",
-      "back": "Norway: Parliament"
-    },
-    {
-      "id": "fc-268",
-      "front": "Riksdag",
-      "back": "Sweden: Parliament"
-    },
-    {
-      "id": "fc-269",
-      "front": "Folketing",
-      "back": "Denmark: Parliament"
-    },
-    {
-      "id": "fc-270",
-      "front": "Althing",
-      "back": "Iceland: Parliament"
-    },
-    {
-      "id": "fc-271",
-      "front": "Sejm (National Assembly)",
-      "back": "Poland: Parliament"
-    },
-    {
-      "id": "fc-272",
-      "front": "Grand National Assembly",
-      "back": "Turkey: Parliament"
-    },
-    {
-      "id": "fc-273",
-      "front": "Congress",
-      "back": "USA: Parliament"
-    },
-    {
-      "id": "fc-274",
-      "front": "Parliament",
-      "back": "UK: Parliament"
-    },
-    {
-      "id": "fc-275",
-      "front": "French Parliament",
-      "back": "France: Parliament"
-    },
-    {
-      "id": "fc-276",
-      "front": "No functioning national parliament",
-      "back": "Afghanistan: Parliament"
-    },
-    {
-      "id": "fc-277",
-      "front": "Federal Parliament",
-      "back": "Nepal: Parliament"
-    },
-    {
-      "id": "fc-278",
-      "front": "People's Majlis",
-      "back": "Maldives: Parliament"
+      "back": "What is the currency of South Africa?"
     }
   ],
   "body": "<main class='study-content'><section class='note-section'><header class='note-section-header'><span class='section-icon'>🌍</span><div><h2>Countries, Capitals, Currencies &amp; Parliaments</h2><p>Complete static GK reference with interactive answer-hiding practice mode (typos fixed &amp; missing parliaments completed).</p></div></header><div class='fact-grid'><article class='fact-card'><span class='fact-label'>Countries</span><strong>86</strong><small>7 Regions</small></article><article class='fact-card'><span class='fact-label'>Asia</span><strong>27</strong><small>South, East, West</small></article><article class='fact-card'><span class='fact-label'>Europe</span><strong>25</strong><small>European Nations</small></article><article class='fact-card'><span class='fact-label'>Africa</span><strong>16</strong><small>African Nations</small></article><article class='fact-card'><span class='fact-label'>Americas</span><strong>13</strong><small>North &amp; South</small></article><article class='fact-card'><span class='fact-label'>Oceania</span><strong>5</strong><small>Pacific Nations</small></article></div></section><section class='note-section'><header class='note-section-header'><span class='section-icon'>🌏</span><div><h2>Asia (South, East, Southeast &amp; West Asia)</h2><p>Neighbourhood, Indo-Pacific, and Middle Eastern countries.</p></div></header><div class='result-grid'><article class='result-card'><div class='result-card-top'><span class='result-label'>India</span><span class='winner-badge'>South Asia</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>New Delhi</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Indian Rupee</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Bangladesh</span><span class='winner-badge'>South Asia</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Dhaka</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Taka</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Jatiya Sangsad</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Pakistan</span><span class='winner-badge'>South Asia</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Islamabad</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Pakistani Rupee</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Majlis-e-Shoora</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Nepal</span><span class='winner-badge'>South Asia</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Kathmandu</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Nepalese Rupee</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Federal Parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Bhutan</span><span class='winner-badge'>South Asia</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Thimphu</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Ngultrum</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Sri Lanka</span><span class='winner-badge'>South Asia</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Sri Jayawardhanepura Kotte</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Sri Lankan Rupee</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Maldives</span><span class='winner-badge'>South Asia</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Malé</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Rufiyaa</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>People&apos;s Majlis</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Afghanistan</span><span class='winner-badge'>South Asia</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Kabul</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Afghani</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>No functioning national parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>China</span><span class='winner-badge'>East / SE Asia</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Beijing</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Yuan</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>National People&apos;s Congress</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Japan</span><span class='winner-badge'>East / SE Asia</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Tokyo</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Yen</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>National Diet</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>South Korea</span><span class='winner-badge'>East / SE Asia</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Seoul</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Won</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>National Assembly</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>North Korea</span><span class='winner-badge'>East / SE Asia</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Pyongyang</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Won</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Supreme People&apos;s Assembly</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Myanmar</span><span class='winner-badge'>East / SE Asia</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Naypyidaw</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Kyat</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Union Assembly</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Thailand</span><span class='winner-badge'>East / SE Asia</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Bangkok</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Baht</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>National Assembly</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Malaysia</span><span class='winner-badge'>East / SE Asia</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Kuala Lumpur</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Ringgit</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Singapore</span><span class='winner-badge'>East / SE Asia</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Singapore</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Singapore Dollar</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Indonesia</span><span class='winner-badge'>East / SE Asia</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Jakarta</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Rupiah</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>People&apos;s Consultative Assembly</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Vietnam</span><span class='winner-badge'>East / SE Asia</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Hanoi</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Dong</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>National Assembly</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Cambodia</span><span class='winner-badge'>East / SE Asia</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Phnom Penh</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Riel</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Laos</span><span class='winner-badge'>East / SE Asia</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Vientiane</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Kip</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>National Assembly</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Saudi Arabia</span><span class='winner-badge'>West Asia</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Riyadh</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Saudi Riyal</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Consultative Assembly (Shura Council)</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>UAE</span><span class='winner-badge'>West Asia</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Abu Dhabi</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>UAE Dirham</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Federal National Council</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Iran</span><span class='winner-badge'>West Asia</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Tehran</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Iranian Rial</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Islamic Consultative Assembly</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Iraq</span><span class='winner-badge'>West Asia</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Baghdad</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Iraqi Dinar</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Council of Representatives</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Turkey</span><span class='winner-badge'>West Asia</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Ankara</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Turkish Lira</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Grand National Assembly</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Qatar</span><span class='winner-badge'>West Asia</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Doha</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Qatari Riyal</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Shura Council</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Israel</span><span class='winner-badge'>West Asia</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Jerusalem</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>New Shekel</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Knesset</span></li></ul></div></article></div></section><section class='note-section'><header class='note-section-header'><span class='section-icon'>🇪🇺</span><div><h2>Europe</h2><p>European capitals, currencies (Euro &amp; national currencies), and legislatures.</p></div></header><div class='result-grid'><article class='result-card'><div class='result-card-top'><span class='result-label'>United Kingdom</span><span class='winner-badge'>Europe</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>London</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Pound Sterling</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>France</span><span class='winner-badge'>Europe</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Paris</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Euro</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>French Parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Germany</span><span class='winner-badge'>Europe</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Berlin</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Euro</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Bundestag and Bundesrat</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Italy</span><span class='winner-badge'>Europe</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Rome</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Euro</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Italian Parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Russia</span><span class='winner-badge'>Europe</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Moscow</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Russian Ruble</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Federal Assembly</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Spain</span><span class='winner-badge'>Europe</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Madrid</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Euro</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Cortes Generales</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Portugal</span><span class='winner-badge'>Europe</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Lisbon</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Euro</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Assembly of the Republic</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Switzerland</span><span class='winner-badge'>Europe</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Bern</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Swiss Franc</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Federal Assembly</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Netherlands</span><span class='winner-badge'>Europe</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Amsterdam</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Euro</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>States-General</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Belgium</span><span class='winner-badge'>Europe</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Brussels</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Euro</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Federal Parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Austria</span><span class='winner-badge'>Europe</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Vienna</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Euro</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Norway</span><span class='winner-badge'>Europe</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Oslo</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Norwegian Krone</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Storting</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Sweden</span><span class='winner-badge'>Europe</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Stockholm</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Swedish Krona</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Riksdag</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Denmark</span><span class='winner-badge'>Europe</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Copenhagen</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Danish Krone</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Folketing</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Finland</span><span class='winner-badge'>Europe</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Helsinki</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Euro</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Eduskunta</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Iceland</span><span class='winner-badge'>Europe</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Reykjavík</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Icelandic Krona</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Althing</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Poland</span><span class='winner-badge'>Europe</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Warsaw</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Zloty</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>National Assembly (Sejm and Senate)</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Ukraine</span><span class='winner-badge'>Europe</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Kyiv</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Hryvnia</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Verkhovna Rada</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Greece</span><span class='winner-badge'>Europe</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Athens</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Euro</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Hellenic Parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Ireland</span><span class='winner-badge'>Europe</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Dublin</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Euro</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Oireachtas</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Hungary</span><span class='winner-badge'>Europe</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Budapest</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Forint</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>National Assembly</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Czech Republic</span><span class='winner-badge'>Europe</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Prague</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Czech Koruna</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Romania</span><span class='winner-badge'>Europe</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Bucharest</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Romanian Leu</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Bulgaria</span><span class='winner-badge'>Europe</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Sofia</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Euro</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>National Assembly</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Serbia</span><span class='winner-badge'>Europe</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Belgrade</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Serbian Dinar</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>National Assembly</span></li></ul></div></article></div></section><section class='note-section'><header class='note-section-header'><span class='section-icon'>🌍</span><div><h2>Africa</h2><p>African capitals, currencies, and parliamentary bodies.</p></div></header><div class='result-grid'><article class='result-card'><div class='result-card-top'><span class='result-label'>Egypt</span><span class='winner-badge'>Africa</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Cairo</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Egyptian Pound</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>House of Representatives &amp; Senate</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>South Africa</span><span class='winner-badge'>Africa</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Pretoria</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Rand</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Nigeria</span><span class='winner-badge'>Africa</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Abuja</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Naira</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>National Assembly</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Kenya</span><span class='winner-badge'>Africa</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Nairobi</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Kenyan Shilling</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Ethiopia</span><span class='winner-badge'>Africa</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Addis Ababa</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Birr</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Federal Parliamentary Assembly</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Ghana</span><span class='winner-badge'>Africa</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Accra</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Cedi</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Zimbabwe</span><span class='winner-badge'>Africa</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Harare</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Zimbabwe Gold</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Uganda</span><span class='winner-badge'>Africa</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Kampala</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Ugandan Shilling</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Tanzania</span><span class='winner-badge'>Africa</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Dodoma</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Tanzanian Shilling</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>National Assembly</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Sudan</span><span class='winner-badge'>Africa</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Khartoum</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Sudanese Pound</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Transitional Legislature</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Morocco</span><span class='winner-badge'>Africa</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Rabat</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Moroccan Dirham</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Algeria</span><span class='winner-badge'>Africa</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Algiers</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Algerian Dinar</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Tunisia</span><span class='winner-badge'>Africa</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Tunis</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Tunisian Dinar</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Assembly of the Representatives of the People</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Libya</span><span class='winner-badge'>Africa</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Tripoli</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Libyan Dinar</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>House of Representatives &amp; High Council of State</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Somalia</span><span class='winner-badge'>Africa</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Mogadishu</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Somali Shilling</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Federal Parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Mauritius</span><span class='winner-badge'>Africa</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Port Louis</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Mauritian Rupee</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>National Assembly</span></li></ul></div></article></div></section><section class='note-section'><header class='note-section-header'><span class='section-icon'>🌎</span><div><h2>Americas &amp; Oceania</h2><p>North America, South America, Caribbean, and Oceania countries.</p></div></header><div class='result-grid'><article class='result-card'><div class='result-card-top'><span class='result-label'>USA</span><span class='winner-badge'>Americas</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Washington, D.C.</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>US Dollar</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Congress</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Canada</span><span class='winner-badge'>Americas</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Ottawa</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Canadian Dollar</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Brazil</span><span class='winner-badge'>Americas</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Brasília</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Brazilian Real</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>National Congress</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Mexico</span><span class='winner-badge'>Americas</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Mexico City</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Mexican Peso</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Congress of the Union</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Argentina</span><span class='winner-badge'>Americas</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Buenos Aires</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Argentine Peso</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>National Congress</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Chile</span><span class='winner-badge'>Americas</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Santiago</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Chilean Peso</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>National Congress</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Peru</span><span class='winner-badge'>Americas</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Lima</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Sol</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Congress of the Republic</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Colombia</span><span class='winner-badge'>Americas</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Bogotá</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Colombian Peso</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Congress</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Venezuela</span><span class='winner-badge'>Americas</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Caracas</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Bolívar</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>National Assembly</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Cuba</span><span class='winner-badge'>Americas</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Havana</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Cuban Peso</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>National Assembly of People&apos;s Power</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Jamaica</span><span class='winner-badge'>Americas</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Kingston</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Jamaican Dollar</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Paraguay</span><span class='winner-badge'>Americas</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Asunción</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Guaraní</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>National Congress</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Uruguay</span><span class='winner-badge'>Americas</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Montevideo</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Uruguayan Peso</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>General Assembly</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Australia</span><span class='winner-badge'>Oceania</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Canberra</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Australian Dollar</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>New Zealand</span><span class='winner-badge'>Oceania</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Wellington</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>New Zealand Dollar</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Papua New Guinea</span><span class='winner-badge'>Oceania</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Port Moresby</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Kina</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>National Parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Fiji</span><span class='winner-badge'>Oceania</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Suva</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Fijian Dollar</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Samoa</span><span class='winner-badge'>Oceania</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Capital</span> <span class='ans-pill' tabindex='0' role='button'>Apia</span></li><li><span class='qa-q'>Currency</span> <span class='ans-pill' tabindex='0' role='button'>Tala</span></li><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Legislative Assembly (Fono)</span></li></ul></div></article></div></section><section class='note-section'><header class='note-section-header'><span class='section-icon'>🏛️</span><div><h2>Most Important Parliament Names – Must Memorise</h2><p>High-frequency legislative body names for rapid exam drill.</p></div></header><div class='result-grid'><article class='result-card'><div class='result-card-top'><span class='result-label'>Israel</span><span class='winner-badge'>Must Memorise</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Knesset</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Japan</span><span class='winner-badge'>Must Memorise</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Diet (National Diet)</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>China</span><span class='winner-badge'>Must Memorise</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>National People&apos;s Congress</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Iran</span><span class='winner-badge'>Must Memorise</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Majlis (Islamic Consultative Assembly)</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Bangladesh</span><span class='winner-badge'>Must Memorise</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Jatiya Sangsad</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Pakistan</span><span class='winner-badge'>Must Memorise</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Majlis-e-Shoora</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Germany</span><span class='winner-badge'>Must Memorise</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Bundestag &amp; Bundesrat</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Russia</span><span class='winner-badge'>Must Memorise</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Federal Assembly</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Norway</span><span class='winner-badge'>Must Memorise</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Storting</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Sweden</span><span class='winner-badge'>Must Memorise</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Riksdag</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Denmark</span><span class='winner-badge'>Must Memorise</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Folketing</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Iceland</span><span class='winner-badge'>Must Memorise</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Althing</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Poland</span><span class='winner-badge'>Must Memorise</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Sejm (National Assembly)</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Turkey</span><span class='winner-badge'>Must Memorise</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Grand National Assembly</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>USA</span><span class='winner-badge'>Must Memorise</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Congress</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>UK</span><span class='winner-badge'>Must Memorise</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>France</span><span class='winner-badge'>Must Memorise</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>French Parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Afghanistan</span><span class='winner-badge'>Must Memorise</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>No functioning national parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Nepal</span><span class='winner-badge'>Must Memorise</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>Federal Parliament</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Maldives</span><span class='winner-badge'>Must Memorise</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Parliament</span> <span class='ans-pill' tabindex='0' role='button'>People&apos;s Majlis</span></li></ul></div></article></div></section><footer class='notes-footer'><span>📚</span><p>End of Countries, Capitals, Currencies &amp; Parliaments Notes</p></footer></main>"
