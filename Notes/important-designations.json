@@ -11,228 +11,228 @@
   "flashcards": [
     {
       "id": "fc-1",
-      "front": "President of India (Constitutional / Statutory Basis)",
-      "back": "Article 52 — Elected by Electoral College; First Citizen & Supreme Commander of Armed Forces"
+      "front": "Article 52 — Elected by Electoral College; First Citizen & Supreme Commander of Armed Forces",
+      "back": "President of India (Constitutional / Statutory Basis)"
     },
     {
       "id": "fc-2",
-      "front": "Vice-President of India (Constitutional / Statutory Basis)",
-      "back": "Article 63 — Ex-officio Chairman of the Rajya Sabha (Article 64)"
+      "front": "Article 63 — Ex-officio Chairman of the Rajya Sabha (Article 64)",
+      "back": "Vice-President of India (Constitutional / Statutory Basis)"
     },
     {
       "id": "fc-3",
-      "front": "Prime Minister of India (Constitutional / Statutory Basis)",
-      "back": "Article 75 — Appointed by the President; Head of Government & Chairman of NITI Aayog"
+      "front": "Article 75 — Appointed by the President; Head of Government & Chairman of NITI Aayog",
+      "back": "Prime Minister of India (Constitutional / Statutory Basis)"
     },
     {
       "id": "fc-4",
-      "front": "Chief Justice of India (CJI) (Constitutional / Statutory Basis)",
-      "back": "Article 124 — Appointed by the President; Head of the Supreme Court of India"
+      "front": "Article 124 — Appointed by the President; Head of the Supreme Court of India",
+      "back": "Chief Justice of India (CJI) (Constitutional / Statutory Basis)"
     },
     {
       "id": "fc-5",
-      "front": "Speaker of the Lok Sabha (Constitutional / Statutory Basis)",
-      "back": "Article 93 — Elected by Lok Sabha members; presides over Joint Sitting (Article 108)"
+      "front": "Article 93 — Elected by Lok Sabha members; presides over Joint Sitting (Article 108)",
+      "back": "Speaker of the Lok Sabha (Constitutional / Statutory Basis)"
     },
     {
       "id": "fc-6",
-      "front": "Deputy Chairman of Rajya Sabha (Constitutional / Statutory Basis)",
-      "back": "Article 89 — Elected by Rajya Sabha from among its members"
+      "front": "Article 89 — Elected by Rajya Sabha from among its members",
+      "back": "Deputy Chairman of Rajya Sabha (Constitutional / Statutory Basis)"
     },
     {
       "id": "fc-7",
-      "front": "Attorney General for India (Constitutional / Statutory Basis)",
-      "back": "Article 76 — Appointed by the President; Highest Law Officer of India"
+      "front": "Article 76 — Appointed by the President; Highest Law Officer of India",
+      "back": "Attorney General for India (Constitutional / Statutory Basis)"
     },
     {
       "id": "fc-8",
-      "front": "Solicitor General of India (Constitutional / Statutory Basis)",
-      "back": "Statutory Post — Second-highest law officer; assists the Attorney General"
+      "front": "Statutory Post — Second-highest law officer; assists the Attorney General",
+      "back": "Solicitor General of India (Constitutional / Statutory Basis)"
     },
     {
       "id": "fc-9",
-      "front": "Comptroller and Auditor General (CAG) (Constitutional / Statutory Basis)",
-      "back": "Article 148 — Appointed by the President; Guardian of the Public Purse"
+      "front": "Article 148 — Appointed by the President; Guardian of the Public Purse",
+      "back": "Comptroller and Auditor General (CAG) (Constitutional / Statutory Basis)"
     },
     {
       "id": "fc-10",
-      "front": "Chief Election Commissioner (CEC) (Constitutional / Statutory Basis)",
-      "back": "Article 324 — Heads the Election Commission of India (6 years or 65 years of age)"
+      "front": "Article 324 — Heads the Election Commission of India (6 years or 65 years of age)",
+      "back": "Chief Election Commissioner (CEC) (Constitutional / Statutory Basis)"
     },
     {
       "id": "fc-11",
-      "front": "Chairman, Union Public Service Commission (UPSC) (Constitutional / Statutory Basis)",
-      "back": "Article 315 — Appointed by the President (6 years or 65 years of age)"
+      "front": "Article 315 — Appointed by the President (6 years or 65 years of age)",
+      "back": "Chairman, Union Public Service Commission (UPSC) (Constitutional / Statutory Basis)"
     },
     {
       "id": "fc-12",
-      "front": "Chairman, Finance Commission (Constitutional / Statutory Basis)",
-      "back": "Article 280 — Constituted by the President every 5 years (16th FC: Dr. Arvind Panagariya)"
+      "front": "Article 280 — Constituted by the President every 5 years (16th FC: Dr. Arvind Panagariya)",
+      "back": "Chairman, Finance Commission (Constitutional / Statutory Basis)"
     },
     {
       "id": "fc-13",
-      "front": "Chairperson, National Commission for Scheduled Castes (NCSC) (Constitutional / Statutory Basis)",
-      "back": "Article 338 — Appointed by the President by warrant under his hand and seal"
+      "front": "Article 338 — Appointed by the President by warrant under his hand and seal",
+      "back": "Chairperson, National Commission for Scheduled Castes (NCSC) (Constitutional / Statutory Basis)"
     },
     {
       "id": "fc-14",
-      "front": "Chairperson, National Commission for Scheduled Tribes (NCST) (Constitutional / Statutory Basis)",
-      "back": "Article 338A — Added by 89th Constitutional Amendment Act, 2003"
+      "front": "Article 338A — Added by 89th Constitutional Amendment Act, 2003",
+      "back": "Chairperson, National Commission for Scheduled Tribes (NCST) (Constitutional / Statutory Basis)"
     },
     {
       "id": "fc-15",
-      "front": "Chairperson, National Commission for Backward Classes (NCBC) (Constitutional / Statutory Basis)",
-      "back": "Article 338B — Granted constitutional status by 102nd Amendment Act, 2018"
+      "front": "Article 338B — Granted constitutional status by 102nd Amendment Act, 2018",
+      "back": "Chairperson, National Commission for Backward Classes (NCBC) (Constitutional / Statutory Basis)"
     },
     {
       "id": "fc-16",
-      "front": "Cabinet Secretary of India (Organization / Ministry)",
-      "back": "Cabinet Secretariat — Top-most executive official & senior-most civil servant of India"
+      "front": "Cabinet Secretariat — Top-most executive official & senior-most civil servant of India",
+      "back": "Cabinet Secretary of India (Organization / Ministry)"
     },
     {
       "id": "fc-17",
-      "front": "National Security Advisor (NSA) (Organization / Ministry)",
-      "back": "National Security Council — Chief advisor to the PM on national security and strategic affairs"
+      "front": "National Security Council — Chief advisor to the PM on national security and strategic affairs",
+      "back": "National Security Advisor (NSA) (Organization / Ministry)"
     },
     {
       "id": "fc-18",
-      "front": "Chief of Defence Staff (CDS) (Organization / Ministry)",
-      "back": "Department of Military Affairs — Four-star officer; Permanent Chairman of Chiefs of Staff Committee"
+      "front": "Department of Military Affairs — Four-star officer; Permanent Chairman of Chiefs of Staff Committee",
+      "back": "Chief of Defence Staff (CDS) (Organization / Ministry)"
     },
     {
       "id": "fc-19",
-      "front": "Chief of the Army Staff (COAS) (Organization / Ministry)",
-      "back": "Indian Army — Professional head of the Indian Army (General rank)"
+      "front": "Indian Army — Professional head of the Indian Army (General rank)",
+      "back": "Chief of the Army Staff (COAS) (Organization / Ministry)"
     },
     {
       "id": "fc-20",
-      "front": "Chief of the Naval Staff (CNS) (Organization / Ministry)",
-      "back": "Indian Navy — Professional head of the Indian Navy (Admiral rank)"
+      "front": "Indian Navy — Professional head of the Indian Navy (Admiral rank)",
+      "back": "Chief of the Naval Staff (CNS) (Organization / Ministry)"
     },
     {
       "id": "fc-21",
-      "front": "Chief of the Air Staff (CAS) (Organization / Ministry)",
-      "back": "Indian Air Force — Professional head of the Indian Air Force (Air Chief Marshal rank)"
+      "front": "Indian Air Force — Professional head of the Indian Air Force (Air Chief Marshal rank)",
+      "back": "Chief of the Air Staff (CAS) (Organization / Ministry)"
     },
     {
       "id": "fc-22",
-      "front": "Director, Intelligence Bureau (IB) (Organization / Ministry)",
-      "back": "Ministry of Home Affairs — Head of India's internal intelligence agency"
+      "front": "Ministry of Home Affairs — Head of India's internal intelligence agency",
+      "back": "Director, Intelligence Bureau (IB) (Organization / Ministry)"
     },
     {
       "id": "fc-23",
-      "front": "Secretary, Research and Analysis Wing (R&AW) (Organization / Ministry)",
-      "back": "Cabinet Secretariat — Head of India's primary foreign intelligence agency"
+      "front": "Cabinet Secretariat — Head of India's primary foreign intelligence agency",
+      "back": "Secretary, Research and Analysis Wing (R&AW) (Organization / Ministry)"
     },
     {
       "id": "fc-24",
-      "front": "Director, Central Bureau of Investigation (CBI) (Organization / Ministry)",
-      "back": "Ministry of Personnel — Appointed by high-powered committee (PM, LoP, CJI)"
+      "front": "Ministry of Personnel — Appointed by high-powered committee (PM, LoP, CJI)",
+      "back": "Director, Central Bureau of Investigation (CBI) (Organization / Ministry)"
     },
     {
       "id": "fc-25",
-      "front": "Central Vigilance Commissioner (CVC) (Organization / Ministry)",
-      "back": "Central Vigilance Commission — Apex anti-corruption vigilance body (4 years or 65 years of age)"
+      "front": "Central Vigilance Commission — Apex anti-corruption vigilance body (4 years or 65 years of age)",
+      "back": "Central Vigilance Commissioner (CVC) (Organization / Ministry)"
     },
     {
       "id": "fc-26",
-      "front": "Chief Information Commissioner (CIC) (Organization / Ministry)",
-      "back": "Central Information Commission — Established under the Right to Information (RTI) Act, 2005"
+      "front": "Central Information Commission — Established under the Right to Information (RTI) Act, 2005",
+      "back": "Chief Information Commissioner (CIC) (Organization / Ministry)"
     },
     {
       "id": "fc-27",
-      "front": "Chairperson, National Human Rights Commission (NHRC) (Organization / Ministry)",
-      "back": "NHRC (Statutory Body) — Retired Chief Justice of India or Judge of the Supreme Court"
+      "front": "NHRC (Statutory Body) — Retired Chief Justice of India or Judge of the Supreme Court",
+      "back": "Chairperson, National Human Rights Commission (NHRC) (Organization / Ministry)"
     },
     {
       "id": "fc-28",
-      "front": "Lokpal of India (Organization / Ministry)",
-      "back": "Lokpal and Lokayuktas Act, 2013 — Anti-corruption ombudsman for public functionaries"
+      "front": "Lokpal and Lokayuktas Act, 2013 — Anti-corruption ombudsman for public functionaries",
+      "back": "Lokpal of India (Organization / Ministry)"
     },
     {
       "id": "fc-29",
-      "front": "Governor, Reserve Bank of India (Institution)",
-      "back": "RBI — Heads India's central bank & chairs the Monetary Policy Committee (MPC)"
+      "front": "RBI — Heads India's central bank & chairs the Monetary Policy Committee (MPC)",
+      "back": "Governor, Reserve Bank of India (Institution)"
     },
     {
       "id": "fc-30",
-      "front": "Chairperson, SEBI (Institution)",
-      "back": "Securities and Exchange Board of India — Regulates securities and commodity markets in India"
+      "front": "Securities and Exchange Board of India — Regulates securities and commodity markets in India",
+      "back": "Chairperson, SEBI (Institution)"
     },
     {
       "id": "fc-31",
-      "front": "Chairperson, IRDAI (Institution)",
-      "back": "Insurance Regulatory and Development Authority — Regulates and promotes the insurance industry in India"
+      "front": "Insurance Regulatory and Development Authority — Regulates and promotes the insurance industry in India",
+      "back": "Chairperson, IRDAI (Institution)"
     },
     {
       "id": "fc-32",
-      "front": "Chairman, NABARD (Institution)",
-      "back": "National Bank for Agriculture and Rural Development — Apex development bank for agriculture and rural credit"
+      "front": "National Bank for Agriculture and Rural Development — Apex development bank for agriculture and rural credit",
+      "back": "Chairman, NABARD (Institution)"
     },
     {
       "id": "fc-33",
-      "front": "Vice-Chairperson & CEO, NITI Aayog (Institution)",
-      "back": "NITI Aayog — Policy think tank of the Government of India (PM is Chairperson)"
+      "front": "NITI Aayog — Policy think tank of the Government of India (PM is Chairperson)",
+      "back": "Vice-Chairperson & CEO, NITI Aayog (Institution)"
     },
     {
       "id": "fc-34",
-      "front": "Chairman, ISRO (Institution)",
-      "back": "Indian Space Research Organisation — Also serves as Secretary, Department of Space"
+      "front": "Indian Space Research Organisation — Also serves as Secretary, Department of Space",
+      "back": "Chairman, ISRO (Institution)"
     },
     {
       "id": "fc-35",
-      "front": "Chairman, DRDO (Institution)",
-      "back": "Defence Research and Development Organisation — Also serves as Secretary, Department of Defence R&D"
+      "front": "Defence Research and Development Organisation — Also serves as Secretary, Department of Defence R&D",
+      "back": "Chairman, DRDO (Institution)"
     },
     {
       "id": "fc-36",
-      "front": "Director General, CSIR (Institution)",
-      "back": "Council of Scientific & Industrial Research — Heads India's largest R&D organisation (PM is President of CSIR)"
+      "front": "Council of Scientific & Industrial Research — Heads India's largest R&D organisation (PM is President of CSIR)",
+      "back": "Director General, CSIR (Institution)"
     },
     {
       "id": "fc-37",
-      "front": "Principal Scientific Adviser (PSA) (Institution)",
-      "back": "Office of PSA to GoI — Chief advisor to PM and Cabinet on science & technology"
+      "front": "Office of PSA to GoI — Chief advisor to PM and Cabinet on science & technology",
+      "back": "Principal Scientific Adviser (PSA) (Institution)"
     },
     {
       "id": "fc-38",
-      "front": "Secretary-General of the United Nations (Organization)",
-      "back": "United Nations (UN) — 5-year renewable term; appointed by UNGA on UNSC recommendation"
+      "front": "United Nations (UN) — 5-year renewable term; appointed by UNGA on UNSC recommendation",
+      "back": "Secretary-General of the United Nations (Organization)"
     },
     {
       "id": "fc-39",
-      "front": "President of the World Bank Group (Organization)",
-      "back": "World Bank — 5-year renewable term; chairs the Board of Executive Directors"
+      "front": "World Bank — 5-year renewable term; chairs the Board of Executive Directors",
+      "back": "President of the World Bank Group (Organization)"
     },
     {
       "id": "fc-40",
-      "front": "Managing Director of the IMF (Organization)",
-      "back": "International Monetary Fund — 5-year term; selected by the IMF Executive Board"
+      "front": "International Monetary Fund — 5-year term; selected by the IMF Executive Board",
+      "back": "Managing Director of the IMF (Organization)"
     },
     {
       "id": "fc-41",
-      "front": "Director-General of WHO (Organization)",
-      "back": "World Health Organization — 5-year term; appointed by the World Health Assembly"
+      "front": "World Health Organization — 5-year term; appointed by the World Health Assembly",
+      "back": "Director-General of WHO (Organization)"
     },
     {
       "id": "fc-42",
-      "front": "Director-General of UNESCO (Organization)",
-      "back": "UNESCO — 4-year term; elected by the General Conference"
+      "front": "UNESCO — 4-year term; elected by the General Conference",
+      "back": "Director-General of UNESCO (Organization)"
     },
     {
       "id": "fc-43",
-      "front": "Director-General of WTO (Organization)",
-      "back": "World Trade Organization — 4-year term; appointed by WTO Members"
+      "front": "World Trade Organization — 4-year term; appointed by WTO Members",
+      "back": "Director-General of WTO (Organization)"
     },
     {
       "id": "fc-44",
-      "front": "Executive Director of UNICEF (Organization)",
-      "back": "UNICEF — Appointed by the UN Secretary-General"
+      "front": "UNICEF — Appointed by the UN Secretary-General",
+      "back": "Executive Director of UNICEF (Organization)"
     },
     {
       "id": "fc-45",
-      "front": "President of the International Court of Justice (Organization)",
-      "back": "ICJ (The Hague) — 3-year term; elected by the 15 ICJ judges"
+      "front": "ICJ (The Hague) — 3-year term; elected by the 15 ICJ judges",
+      "back": "President of the International Court of Justice (Organization)"
     }
   ],
   "body": "<main class='study-content'><section class='note-section'><header class='note-section-header'><span class='section-icon'>🏛️</span><div><h2>Important Designations (India &amp; International)</h2><p>Key constitutional, administrative, defense, judicial, financial, and international designations.</p></div></header><div class='fact-grid'><article class='fact-card'><span class='fact-label'>Total Designations</span><strong>45</strong><small>4 Sections</small></article><article class='fact-card'><span class='fact-label'>Constitutional</span><strong>15</strong><small>India</small></article><article class='fact-card'><span class='fact-label'>Admin &amp; Defense</span><strong>13</strong><small>India</small></article><article class='fact-card'><span class='fact-label'>Finance &amp; Science</span><strong>9</strong><small>India</small></article><article class='fact-card'><span class='fact-label'>International</span><strong>8</strong><small>Global</small></article></div></section><section class='note-section'><header class='note-section-header'><span class='section-icon'>⚖️</span><div><h2>Constitutional & Parliamentary Designations (India)</h2><p>Top constitutional offices, parliamentary heads, and constitutional commission leaders.</p></div></header><div class='result-grid'><article class='result-card'><div class='result-card-top'><span class='result-label'>President of India</span><span class='winner-badge'>Article 52</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Constitutional / Statutory Basis</span> <span class='ans-pill' tabindex='0' role='button'>Article 52</span></li><li><span class='qa-q'>Appointing Authority / Key Note</span> <span class='ans-pill' tabindex='0' role='button'>Elected by Electoral College; First Citizen & Supreme Commander of Armed Forces</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Vice-President of India</span><span class='winner-badge'>Article 63</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Constitutional / Statutory Basis</span> <span class='ans-pill' tabindex='0' role='button'>Article 63</span></li><li><span class='qa-q'>Appointing Authority / Key Note</span> <span class='ans-pill' tabindex='0' role='button'>Ex-officio Chairman of the Rajya Sabha (Article 64)</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Prime Minister of India</span><span class='winner-badge'>Article 75</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Constitutional / Statutory Basis</span> <span class='ans-pill' tabindex='0' role='button'>Article 75</span></li><li><span class='qa-q'>Appointing Authority / Key Note</span> <span class='ans-pill' tabindex='0' role='button'>Appointed by the President; Head of Government & Chairman of NITI Aayog</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Chief Justice of India (CJI)</span><span class='winner-badge'>Article 124</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Constitutional / Statutory Basis</span> <span class='ans-pill' tabindex='0' role='button'>Article 124</span></li><li><span class='qa-q'>Appointing Authority / Key Note</span> <span class='ans-pill' tabindex='0' role='button'>Appointed by the President; Head of the Supreme Court of India</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Speaker of the Lok Sabha</span><span class='winner-badge'>Article 93</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Constitutional / Statutory Basis</span> <span class='ans-pill' tabindex='0' role='button'>Article 93</span></li><li><span class='qa-q'>Appointing Authority / Key Note</span> <span class='ans-pill' tabindex='0' role='button'>Elected by Lok Sabha members; presides over Joint Sitting (Article 108)</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Deputy Chairman of Rajya Sabha</span><span class='winner-badge'>Article 89</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Constitutional / Statutory Basis</span> <span class='ans-pill' tabindex='0' role='button'>Article 89</span></li><li><span class='qa-q'>Appointing Authority / Key Note</span> <span class='ans-pill' tabindex='0' role='button'>Elected by Rajya Sabha from among its members</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Attorney General for India</span><span class='winner-badge'>Article 76</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Constitutional / Statutory Basis</span> <span class='ans-pill' tabindex='0' role='button'>Article 76</span></li><li><span class='qa-q'>Appointing Authority / Key Note</span> <span class='ans-pill' tabindex='0' role='button'>Appointed by the President; Highest Law Officer of India</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Solicitor General of India</span><span class='winner-badge'>Statutory Post</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Constitutional / Statutory Basis</span> <span class='ans-pill' tabindex='0' role='button'>Statutory Post</span></li><li><span class='qa-q'>Appointing Authority / Key Note</span> <span class='ans-pill' tabindex='0' role='button'>Second-highest law officer; assists the Attorney General</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Comptroller and Auditor General (CAG)</span><span class='winner-badge'>Article 148</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Constitutional / Statutory Basis</span> <span class='ans-pill' tabindex='0' role='button'>Article 148</span></li><li><span class='qa-q'>Appointing Authority / Key Note</span> <span class='ans-pill' tabindex='0' role='button'>Appointed by the President; Guardian of the Public Purse</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Chief Election Commissioner (CEC)</span><span class='winner-badge'>Article 324</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Constitutional / Statutory Basis</span> <span class='ans-pill' tabindex='0' role='button'>Article 324</span></li><li><span class='qa-q'>Appointing Authority / Key Note</span> <span class='ans-pill' tabindex='0' role='button'>Heads the Election Commission of India (6 years or 65 years of age)</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Chairman, Union Public Service Commission (UPSC)</span><span class='winner-badge'>Article 315</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Constitutional / Statutory Basis</span> <span class='ans-pill' tabindex='0' role='button'>Article 315</span></li><li><span class='qa-q'>Appointing Authority / Key Note</span> <span class='ans-pill' tabindex='0' role='button'>Appointed by the President (6 years or 65 years of age)</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Chairman, Finance Commission</span><span class='winner-badge'>Article 280</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Constitutional / Statutory Basis</span> <span class='ans-pill' tabindex='0' role='button'>Article 280</span></li><li><span class='qa-q'>Appointing Authority / Key Note</span> <span class='ans-pill' tabindex='0' role='button'>Constituted by the President every 5 years (16th FC: Dr. Arvind Panagariya)</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Chairperson, National Commission for Scheduled Castes (NCSC)</span><span class='winner-badge'>Article 338</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Constitutional / Statutory Basis</span> <span class='ans-pill' tabindex='0' role='button'>Article 338</span></li><li><span class='qa-q'>Appointing Authority / Key Note</span> <span class='ans-pill' tabindex='0' role='button'>Appointed by the President by warrant under his hand and seal</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Chairperson, National Commission for Scheduled Tribes (NCST)</span><span class='winner-badge'>Article 338A</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Constitutional / Statutory Basis</span> <span class='ans-pill' tabindex='0' role='button'>Article 338A</span></li><li><span class='qa-q'>Appointing Authority / Key Note</span> <span class='ans-pill' tabindex='0' role='button'>Added by 89th Constitutional Amendment Act, 2003</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Chairperson, National Commission for Backward Classes (NCBC)</span><span class='winner-badge'>Article 338B</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Constitutional / Statutory Basis</span> <span class='ans-pill' tabindex='0' role='button'>Article 338B</span></li><li><span class='qa-q'>Appointing Authority / Key Note</span> <span class='ans-pill' tabindex='0' role='button'>Granted constitutional status by 102nd Amendment Act, 2018</span></li></ul></div></article></div></section><section class='note-section'><header class='note-section-header'><span class='section-icon'>🛡️</span><div><h2>Administrative, Defense & Security Heads</h2><p>Top bureaucratic, armed forces, intelligence, and paramilitary designations.</p></div></header><div class='result-grid'><article class='result-card'><div class='result-card-top'><span class='result-label'>Cabinet Secretary of India</span><span class='winner-badge'>Cabinet Secretariat</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Organization / Ministry</span> <span class='ans-pill' tabindex='0' role='button'>Cabinet Secretariat</span></li><li><span class='qa-q'>Role / Significance</span> <span class='ans-pill' tabindex='0' role='button'>Top-most executive official & senior-most civil servant of India</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>National Security Advisor (NSA)</span><span class='winner-badge'>National Security Council</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Organization / Ministry</span> <span class='ans-pill' tabindex='0' role='button'>National Security Council</span></li><li><span class='qa-q'>Role / Significance</span> <span class='ans-pill' tabindex='0' role='button'>Chief advisor to the PM on national security and strategic affairs</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Chief of Defence Staff (CDS)</span><span class='winner-badge'>Department of Military Affairs</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Organization / Ministry</span> <span class='ans-pill' tabindex='0' role='button'>Department of Military Affairs</span></li><li><span class='qa-q'>Role / Significance</span> <span class='ans-pill' tabindex='0' role='button'>Four-star officer; Permanent Chairman of Chiefs of Staff Committee</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Chief of the Army Staff (COAS)</span><span class='winner-badge'>Indian Army</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Organization / Ministry</span> <span class='ans-pill' tabindex='0' role='button'>Indian Army</span></li><li><span class='qa-q'>Role / Significance</span> <span class='ans-pill' tabindex='0' role='button'>Professional head of the Indian Army (General rank)</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Chief of the Naval Staff (CNS)</span><span class='winner-badge'>Indian Navy</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Organization / Ministry</span> <span class='ans-pill' tabindex='0' role='button'>Indian Navy</span></li><li><span class='qa-q'>Role / Significance</span> <span class='ans-pill' tabindex='0' role='button'>Professional head of the Indian Navy (Admiral rank)</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Chief of the Air Staff (CAS)</span><span class='winner-badge'>Indian Air Force</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Organization / Ministry</span> <span class='ans-pill' tabindex='0' role='button'>Indian Air Force</span></li><li><span class='qa-q'>Role / Significance</span> <span class='ans-pill' tabindex='0' role='button'>Professional head of the Indian Air Force (Air Chief Marshal rank)</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Director, Intelligence Bureau (IB)</span><span class='winner-badge'>Ministry of Home Affairs</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Organization / Ministry</span> <span class='ans-pill' tabindex='0' role='button'>Ministry of Home Affairs</span></li><li><span class='qa-q'>Role / Significance</span> <span class='ans-pill' tabindex='0' role='button'>Head of India's internal intelligence agency</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Secretary, Research and Analysis Wing (R&AW)</span><span class='winner-badge'>Cabinet Secretariat</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Organization / Ministry</span> <span class='ans-pill' tabindex='0' role='button'>Cabinet Secretariat</span></li><li><span class='qa-q'>Role / Significance</span> <span class='ans-pill' tabindex='0' role='button'>Head of India's primary foreign intelligence agency</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Director, Central Bureau of Investigation (CBI)</span><span class='winner-badge'>Ministry of Personnel</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Organization / Ministry</span> <span class='ans-pill' tabindex='0' role='button'>Ministry of Personnel</span></li><li><span class='qa-q'>Role / Significance</span> <span class='ans-pill' tabindex='0' role='button'>Appointed by high-powered committee (PM, LoP, CJI)</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Central Vigilance Commissioner (CVC)</span><span class='winner-badge'>Central Vigilance Commission</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Organization / Ministry</span> <span class='ans-pill' tabindex='0' role='button'>Central Vigilance Commission</span></li><li><span class='qa-q'>Role / Significance</span> <span class='ans-pill' tabindex='0' role='button'>Apex anti-corruption vigilance body (4 years or 65 years of age)</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Chief Information Commissioner (CIC)</span><span class='winner-badge'>Central Information Commission</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Organization / Ministry</span> <span class='ans-pill' tabindex='0' role='button'>Central Information Commission</span></li><li><span class='qa-q'>Role / Significance</span> <span class='ans-pill' tabindex='0' role='button'>Established under the Right to Information (RTI) Act, 2005</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Chairperson, National Human Rights Commission (NHRC)</span><span class='winner-badge'>NHRC (Statutory Body)</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Organization / Ministry</span> <span class='ans-pill' tabindex='0' role='button'>NHRC (Statutory Body)</span></li><li><span class='qa-q'>Role / Significance</span> <span class='ans-pill' tabindex='0' role='button'>Retired Chief Justice of India or Judge of the Supreme Court</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Lokpal of India</span><span class='winner-badge'>Lokpal and Lokayuktas Act, 2013</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Organization / Ministry</span> <span class='ans-pill' tabindex='0' role='button'>Lokpal and Lokayuktas Act, 2013</span></li><li><span class='qa-q'>Role / Significance</span> <span class='ans-pill' tabindex='0' role='button'>Anti-corruption ombudsman for public functionaries</span></li></ul></div></article></div></section><section class='note-section'><header class='note-section-header'><span class='section-icon'>📊</span><div><h2>Financial, Regulatory & Scientific Designations</h2><p>Heads of apex banks, market regulators, and premier research institutions.</p></div></header><div class='result-grid'><article class='result-card'><div class='result-card-top'><span class='result-label'>Governor, Reserve Bank of India</span><span class='winner-badge'>RBI</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Institution</span> <span class='ans-pill' tabindex='0' role='button'>RBI</span></li><li><span class='qa-q'>Key Function</span> <span class='ans-pill' tabindex='0' role='button'>Heads India's central bank & chairs the Monetary Policy Committee (MPC)</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Chairperson, SEBI</span><span class='winner-badge'>Securities and Exchange Board of India</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Institution</span> <span class='ans-pill' tabindex='0' role='button'>Securities and Exchange Board of India</span></li><li><span class='qa-q'>Key Function</span> <span class='ans-pill' tabindex='0' role='button'>Regulates securities and commodity markets in India</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Chairperson, IRDAI</span><span class='winner-badge'>Insurance Regulatory and Development Authority</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Institution</span> <span class='ans-pill' tabindex='0' role='button'>Insurance Regulatory and Development Authority</span></li><li><span class='qa-q'>Key Function</span> <span class='ans-pill' tabindex='0' role='button'>Regulates and promotes the insurance industry in India</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Chairman, NABARD</span><span class='winner-badge'>National Bank for Agriculture and Rural Development</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Institution</span> <span class='ans-pill' tabindex='0' role='button'>National Bank for Agriculture and Rural Development</span></li><li><span class='qa-q'>Key Function</span> <span class='ans-pill' tabindex='0' role='button'>Apex development bank for agriculture and rural credit</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Vice-Chairperson & CEO, NITI Aayog</span><span class='winner-badge'>NITI Aayog</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Institution</span> <span class='ans-pill' tabindex='0' role='button'>NITI Aayog</span></li><li><span class='qa-q'>Key Function</span> <span class='ans-pill' tabindex='0' role='button'>Policy think tank of the Government of India (PM is Chairperson)</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Chairman, ISRO</span><span class='winner-badge'>Indian Space Research Organisation</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Institution</span> <span class='ans-pill' tabindex='0' role='button'>Indian Space Research Organisation</span></li><li><span class='qa-q'>Key Function</span> <span class='ans-pill' tabindex='0' role='button'>Also serves as Secretary, Department of Space</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Chairman, DRDO</span><span class='winner-badge'>Defence Research and Development Organisation</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Institution</span> <span class='ans-pill' tabindex='0' role='button'>Defence Research and Development Organisation</span></li><li><span class='qa-q'>Key Function</span> <span class='ans-pill' tabindex='0' role='button'>Also serves as Secretary, Department of Defence R&D</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Director General, CSIR</span><span class='winner-badge'>Council of Scientific & Industrial Research</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Institution</span> <span class='ans-pill' tabindex='0' role='button'>Council of Scientific & Industrial Research</span></li><li><span class='qa-q'>Key Function</span> <span class='ans-pill' tabindex='0' role='button'>Heads India's largest R&D organisation (PM is President of CSIR)</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Principal Scientific Adviser (PSA)</span><span class='winner-badge'>Office of PSA to GoI</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Institution</span> <span class='ans-pill' tabindex='0' role='button'>Office of PSA to GoI</span></li><li><span class='qa-q'>Key Function</span> <span class='ans-pill' tabindex='0' role='button'>Chief advisor to PM and Cabinet on science & technology</span></li></ul></div></article></div></section><section class='note-section'><header class='note-section-header'><span class='section-icon'>🌐</span><div><h2>Key International Organization Designations</h2><p>Official titles of the chief executives of major global institutions.</p></div></header><div class='result-grid'><article class='result-card'><div class='result-card-top'><span class='result-label'>Secretary-General of the United Nations</span><span class='winner-badge'>United Nations (UN)</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Organization</span> <span class='ans-pill' tabindex='0' role='button'>United Nations (UN)</span></li><li><span class='qa-q'>Term / Appointment Note</span> <span class='ans-pill' tabindex='0' role='button'>5-year renewable term; appointed by UNGA on UNSC recommendation</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>President of the World Bank Group</span><span class='winner-badge'>World Bank</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Organization</span> <span class='ans-pill' tabindex='0' role='button'>World Bank</span></li><li><span class='qa-q'>Term / Appointment Note</span> <span class='ans-pill' tabindex='0' role='button'>5-year renewable term; chairs the Board of Executive Directors</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Managing Director of the IMF</span><span class='winner-badge'>International Monetary Fund</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Organization</span> <span class='ans-pill' tabindex='0' role='button'>International Monetary Fund</span></li><li><span class='qa-q'>Term / Appointment Note</span> <span class='ans-pill' tabindex='0' role='button'>5-year term; selected by the IMF Executive Board</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Director-General of WHO</span><span class='winner-badge'>World Health Organization</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Organization</span> <span class='ans-pill' tabindex='0' role='button'>World Health Organization</span></li><li><span class='qa-q'>Term / Appointment Note</span> <span class='ans-pill' tabindex='0' role='button'>5-year term; appointed by the World Health Assembly</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Director-General of UNESCO</span><span class='winner-badge'>UNESCO</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Organization</span> <span class='ans-pill' tabindex='0' role='button'>UNESCO</span></li><li><span class='qa-q'>Term / Appointment Note</span> <span class='ans-pill' tabindex='0' role='button'>4-year term; elected by the General Conference</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Director-General of WTO</span><span class='winner-badge'>World Trade Organization</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Organization</span> <span class='ans-pill' tabindex='0' role='button'>World Trade Organization</span></li><li><span class='qa-q'>Term / Appointment Note</span> <span class='ans-pill' tabindex='0' role='button'>4-year term; appointed by WTO Members</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Executive Director of UNICEF</span><span class='winner-badge'>UNICEF</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Organization</span> <span class='ans-pill' tabindex='0' role='button'>UNICEF</span></li><li><span class='qa-q'>Term / Appointment Note</span> <span class='ans-pill' tabindex='0' role='button'>Appointed by the UN Secretary-General</span></li></ul></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>President of the International Court of Justice</span><span class='winner-badge'>ICJ (The Hague)</span></div><div class='result-details'><ul class='qa-list'><li><span class='qa-q'>Organization</span> <span class='ans-pill' tabindex='0' role='button'>ICJ (The Hague)</span></li><li><span class='qa-q'>Term / Appointment Note</span> <span class='ans-pill' tabindex='0' role='button'>3-year term; elected by the 15 ICJ judges</span></li></ul></div></article></div></section><footer class='notes-footer'><span>📚</span><p>End of Important Designations Notes</p></footer></main>"
