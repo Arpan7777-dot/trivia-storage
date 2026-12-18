@@ -1,0 +1,1006 @@
+{
+  "title": "PSC Clerkship Full Mock Test Part 4",
+  "duration": 5400,
+  "questions": [
+    {
+      "question": "সিন্ধু সভ্যতার কোন প্রত্নতাত্ত্বিক ক্ষেত্রটি তিনটি স্তরে (উচ্চ, মধ্য ও নিম্ন নগরী) বিভক্ত ছিল?",
+      "options": [
+        "লোথাল",
+        "ধোলাবিরা",
+        "কালিবঙ্গান",
+        "হরপ্পা"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "বৌদ্ধ ধর্মের 'প্রথম বৌদ্ধ সংগীতি' কার পৃষ্ঠপোষকতায় রাজগৃহে অনুষ্ঠিত হয়েছিল?",
+      "options": [
+        "অজাতশত্রু",
+        "কালাশোক",
+        "সম্রাট অশোক",
+        "কনিষ্ক"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "প্রাচীন ভারতের 'সপ্তম শতাব্দীতে' হর্ষবর্ধনের রাজত্বকালে কোন চীনা পরিব্রাজক ভারতে এসেছিলেন?",
+      "options": [
+        "ফা-হিয়েন",
+        "ইৎ-সিং",
+        "হিউয়েন সাঙ",
+        "সুং-ইউন"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "পল্লব বংশের কোন শাসক 'বাতাপিকোণ্ড' উপাধি ধারণ করেছিলেন?",
+      "options": [
+        "সিংহবিষ্ণু",
+        "প্রথম মহেন্দ্রবর্মণ",
+        "দ্বিতীয় নরসিংহবর্মণ",
+        "প্রথম নরসিংহবর্মণ"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "দিল্লির সুলতানি আমলে 'ইক্তা প্রথা' কে প্রবর্তন করেছিলেন?",
+      "options": [
+        "কুতুবউদ্দিন আইবক",
+        "ইলতুৎমিস",
+        "গিয়াসউদ্দিন বলবন",
+        "আলাউদ্দিন খলজি"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "১৫৪০ খ্রিস্টাব্দে কনৌজ বা বিলগ্রামের যুদ্ধ শের শাহ ও কার মধ্যে সংঘটিত হয়েছিল?",
+      "options": [
+        "হুমায়ুন",
+        "বাবর",
+        "আকবর",
+        "আদিল শাহ"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "কোন মুঘল সম্রাট 'মনসবদারি প্রথা' চালু করেছিলেন?",
+      "options": [
+        "বাবর",
+        "হুমায়ুন",
+        "আকবর",
+        "জাহাঙ্গীর"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "১৭৯৯ সালে চতুর্থ ইঙ্গ-মহীশূর যুদ্ধে কোন শাসক নিহত হয়েছিলেন?",
+      "options": [
+        "হায়দার আলি",
+        "দ্বিতীয় বাজিরাও",
+        "মীর কাসিম",
+        "টিপু সুলতান"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "১৮৫৩ সালে ভারতে প্রথম রেলপথ কোন দুটি স্থানের মধ্যে চালু হয়েছিল?",
+      "options": [
+        "হাওড়া ও হুগলি",
+        "বোম্বে ও থানে",
+        "মাদ্রাজ ও আর্কাট",
+        "কলকাতা ও বর্ধমান"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "১৮৭৬ সালে 'ভারত সভা' (Indian Association) কে প্রতিষ্ঠা করেছিলেন?",
+      "options": [
+        "সুরেন্দ্রনাথ বন্দ্যোপাধ্যায় ও আনন্দমোহন বসু",
+        "রাজা রামমোহন রায়",
+        "দাদাভাই নওরোজি",
+        "মহাগোবিন্দ রানাডে"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "১৯১৬ সালে ঐতিহাসিক 'লখনউ অধিবেশনে' জাতীয় কংগ্রেসের সভাপতি কে ছিলেন?",
+      "options": [
+        "বাল গঙ্গাধর তিলক",
+        "অ্যানি বেসান্ত",
+        "অম্বিকাচরণ মজুমদার",
+        "চিত্তরঞ্জন দাশ"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "১৯২০ সালে 'অসহযোগ আন্দোলন' শুরু হওয়ার দিন কোন জাতীয়তাবাদী নেতার মৃত্যু হয়েছিল?",
+      "options": [
+        "লালা লাজপত রায়",
+        "গোপাল কৃষ্ণ গোখলে",
+        "ফিরোজশাহ মেহতা",
+        "বাল গঙ্গাধর তিলক"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "১৯৩১ সালের 'দ্বিতীয় গোলটেবিল বৈঠকে' জাতীয় কংগ্রেসের একমাত্র প্রতিনিধি হিসেবে কে যোগ দিয়েছিলেন?",
+      "options": [
+        "জওহরলাল নেহরু",
+        "মহাত্মা গান্ধী",
+        "সর্দার বল্লভভাই প্যাটেল",
+        "সুভাষচন্দ্র বসু"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "১৯৪২ সালের 'ভারত ছাড়ো আন্দোলন'-এর সময় কে 'ডু অর ডাই' (করেঙ্গে ইয়া মরেঙ্গে) ডাক দিয়েছিলেন?",
+      "options": [
+        "মহাত্মা গান্ধী",
+        "সুভাষচন্দ্র বসু",
+        "জওহরলাল নেহরু",
+        "ভগৎ সিং"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "১৯৪৬ সালের 'অন্তর্বর্তীকালীন সরকার'-এ (Interim Government) সহ-সভাপতি কে ছিলেন?",
+      "options": [
+        "সর্দার বল্লভভাই প্যাটেল",
+        "রাজেন্দ্র প্রসাদ",
+        "জওহরলাল নেহরু",
+        "সি. রাজাগোপালাচারী"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "পশ্চিমবঙ্গের কোন জেলায় 'গোর্গা বুরু' শৃঙ্গ অবস্থিত?",
+      "options": [
+        "বাঁকুড়া",
+        "পুরুলিয়া",
+        "বীরভূম",
+        "ঝাড়গ্রাম"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "পশ্চিমবঙ্গের কোন জেলায় 'বক্সা ব্যাঘ্র প্রকল্প' অবস্থিত?",
+      "options": [
+        "আলিপুরদুয়ার",
+        "জলপাইগুড়ি",
+        "কোচবিহার",
+        "দার্জিলিং"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "পশ্চিমবঙ্গের 'দিঘা' সমুদ্র সৈকত কোন জেলায় অবস্থিত?",
+      "options": [
+        "দক্ষিণ ২৪ পরগনা",
+        "উত্তর ২৪ পরগনা",
+        "পশ্চিম মেদিনীপুর",
+        "পূর্ব মেদিনীপুর"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "ভারতের বৃহত্তম নোনা জলের হ্রদ (লেগুন) 'চিল্কা হ্রদ' কোন রাজ্যে অবস্থিত?",
+      "options": [
+        "অন্ধ্রপ্রদেশ",
+        "ওড়িশা",
+        "তামিলনাড়ু",
+        "পশ্চিমবঙ্গ"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "ভারতের 'হীরাকুদ বাঁধ' কোন নদীর ওপর নির্মিত হয়েছে?",
+      "options": [
+        "গোদাবরী",
+        "কৃষ্ণা",
+        "মহানদী",
+        "কাবেরী"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "ভারতের 'মালাবার উপকূল' কোন রাজ্যে অবস্থিত?",
+      "options": [
+        "কেরালা",
+        "তামিলনাড়ু",
+        "মহারাষ্ট্র",
+        "ওড়িশা"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "ভারতের 'কর্কটক্রান্তি রেখা' নিচের কোন রাজ্যের ওপর দিয়ে যায়নি?",
+      "options": [
+        "পশ্চিমবঙ্গ",
+        "গুজরাট",
+        "ঝাড়খণ্ড",
+        "বিহার"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "পৃথিবীর বায়ুমণ্ডলে সর্বাধিক পরিমাণে কোন গ্যাস থাকে?",
+      "options": [
+        "অক্সিজেন",
+        "নাইট্রোজেন",
+        "আর্গন",
+        "কার্বন ডাই-অক্সাইড"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "ভারতের প্রাচীনতম পর্বতমালা কোনটি?",
+      "options": [
+        "হিমালয়",
+        "বিন্ধ্য",
+        "আরাবল্লী",
+        "সাতপুরা"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "ভারতীয় সংবিধানের কোন ধারায় 'অর্থ বিল' (Money Bill)-এর সংজ্ঞা দেওয়া হয়েছে?",
+      "options": [
+        "১১০ নং ধারা",
+        "১১২ নং ধারা",
+        "১১৭ নং ধারা",
+        "১২৩ নং ধারা"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "ভারতীয় সংবিধানের কোন সংশোধনীতে 'মৌলিক কর্তব্য' (Fundamental Duties) যুক্ত হয়েছিল?",
+      "options": [
+        "৪৪তম",
+        "৪০তম",
+        "৩৬তম",
+        "৪২তম"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "ভারতের রাষ্ট্রপতি হওয়ার জন্য ন্যূনতম বয়স কত বছর হতে হয়?",
+      "options": [
+        "৩০ বছর",
+        "৩৫ বছর",
+        "২৫ বছর",
+        "৪০ বছর"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "ভারতীয় সংবিধানে 'রাষ্ট্র পরিচালনার নির্দেশমূলক নীতি' (DPSP) কোন দেশ থেকে গৃহীত হয়েছে?",
+      "options": [
+        "আমেরিকা যুক্তরাষ্ট্র",
+        "কানাডা",
+        "আয়ারল্যান্ড",
+        "অস্ট্রেলিয়া"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "রাজ্যসভার পদাধিকারবলে সভাপতি কে হন?",
+      "options": [
+        "উপরাষ্ট্রপতি",
+        "রাষ্ট্রপতি",
+        "প্রধানমন্ত্রী",
+        "লোকসভার স্পিকার"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "নিউটনের দ্বিতীয় গতিসূত্র থেকে নিচের কোনটির ধারণা পাওয়া যায়?",
+      "options": [
+        "জাড্য ধর্ম",
+        "বলের সংজ্ঞা",
+        "ক্রিয়া ও প্রতিক্রিয়া",
+        "বলের পরিমাপ (F = ma)"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "কোন যন্ত্রের সাহায্যে 'বিভব প্রভেদ' (Potential Difference) পরিমাপ করা হয়?",
+      "options": [
+        "অ্যামিটার",
+        "ভোল্টমিটার",
+        "ব্যারোমিটার",
+        "হাইগ্রোমিটার"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "মানবদেহের সবচেয়ে বড় গ্রন্থি কোনটি?",
+      "options": [
+        "অগ্ন্যাশয়",
+        "থাইরয়েড",
+        "যকৃত (Liver)",
+        "পিটুইটারি"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "খাদ্য লবণের রাসায়নিক নাম কী?",
+      "options": [
+        "সোডিয়াম ক্লোরাইড",
+        "সোডিয়াম কার্বনেট",
+        "পটাশিয়াম ক্লোরাইড",
+        "ক্যালসিয়াম ক্লোরাইড"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "ভিটামিন সি-এর অভাবে কোন রোগ হয়?",
+      "options": [
+        "রাতকানা",
+        "রিকেট",
+        "বেরিবেরি",
+        "স্কার্ভি"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "উদ্ভিদের পাতার সবুজ রঙের জন্য কোন রঞ্জক পদার্থ দায়ী?",
+      "options": [
+        "ক্যারোটিন",
+        "ক্লোরোফিল",
+        "জ্যান্থোফিল",
+        "লাইকোপেন"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "ভারতে 'সবুজ বিপ্লব'-এর জনক কাকে বলা হয়?",
+      "options": [
+        "ভার্গিস কুরিয়েন",
+        "হোমি জাহাঙ্গীর ভাবা",
+        "এম. এস. স্বামীনাথন",
+        "সি. রঙ্গরাজন"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "ভারতের শেয়ার বাজার নিয়ন্ত্রক সংস্থা কোনটি?",
+      "options": [
+        "SEBI",
+        "RBI",
+        "NABARD",
+        "SIDBI"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "'ভারতনাট্যম' কোন রাজ্যের ধ্রুপদী নৃত্য?",
+      "options": [
+        "কেরালা",
+        "কর্ণাটক",
+        "অন্ধ্রপ্রদেশ",
+        "তামিলনাড়ু"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "'গীতাঞ্জলি' কাব্যগ্রন্থের জন্য রবীন্দ্রনাথ ঠাকুর কত সালে নোবেল পুরস্কার পান?",
+      "options": [
+        "১৯১১ সালে",
+        "১৯১৩ সালে",
+        "১৯১৫ সালে",
+        "১৯১৯ সালে"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "'ইউনেস্কো' (UNESCO)-এর সদর দপ্তর কোথায় অবস্থিত?",
+      "options": [
+        "জেনেভা",
+        "নিউ ইয়র্ক",
+        "প্যারিস",
+        "রোম"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "দুটি সংখ্যার অনুপাত ২ : ৩ এবং তাদের ল.সা.গু. (LCM) ৯০। সংখ্যা দুটির মধ্যে ক্ষুদ্রতর সংখ্যাটি কত?",
+      "options": [
+        "২০",
+        "৩০",
+        "৪৫",
+        "৬০"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "কোনো সংখ্যাকে ৪৫ দিয়ে ভাগ করলে ১১ ভাগশেষ থাকে। ওই সংখ্যাটিকে ৯ দিয়ে ভাগ করলে কত ভাগশেষ থাকবে?",
+      "options": [
+        "২",
+        "৩",
+        "১",
+        "৪"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "বার্ষিক ১০% সরল সুদের হারে কত বছরে কোনো আসল তার তিনগুণ হবে?",
+      "options": [
+        "১০ বছর",
+        "১৫ বছর",
+        "২০ বছর",
+        "২৫ বছর"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "৮,০০০ টাকার বার্ষিক ৫% হারে ২ বছরের চক্রবৃদ্ধি সুদ ও সরল সুদের পার্থক্য কত?",
+      "options": [
+        "১০ টাকা",
+        "১৫ টাকা",
+        "২৫ টাকা",
+        "২০ টাকা"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "একজন দোকানদার ১২টি পেনসিলের ক্রয়মূল্যে ১০টি পেনসিল বিক্রি করেন। তাঁর শতকরা লাভ কত?",
+      "options": [
+        "১০%",
+        "২০%",
+        "২৫%",
+        "১৫%"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "একটি শার্টের ধার্যমূল্য ৮০০ টাকা। ২৫% ছাড় দিয়ে শার্টটি বিক্রি করলে বিক্রয়মূল্য কত হবে?",
+      "options": [
+        "৬০০ টাকা",
+        "৫৮০ টাকা",
+        "৬২০ টাকা",
+        "৬৫০ টাকা"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "একটি মেশিনের বর্তমান মূল্য ৫০,০০০ টাকা। প্রতি বছর মূল্য ১০% হারে হ্রাস পেলে ২ বছর পর মূল্য কত হবে?",
+      "options": [
+        "৪০,০০০ টাকা",
+        "৪১,০০০ টাকা",
+        "৪০,৫০০ টাকা",
+        "৪২,৫০০ টাকা"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "একটি আয়তক্ষেত্রের দৈর্ঘ্য ২০% বৃদ্ধি ও প্রস্থ ১০% হ্রাস করলে তার ক্ষেত্রফলের শতকরা কী পরিবর্তন হবে?",
+      "options": [
+        "১০% বৃদ্ধি",
+        "৮% হ্রাস",
+        "১০% হ্রাস",
+        "৮% বৃদ্ধি"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "A একটি কাজ ১৫ দিনে এবং B ওই কাজটি ৩০ দিনে করতে পারে। তারা দুজনে একসাথে কাজটি কত দিনে শেষ করবে?",
+      "options": [
+        "৮ দিনে",
+        "১০ দিনে",
+        "১২ দিনে",
+        "১৫ দিনে"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "একটি নল দিয়ে একটি চৌবাচ্চা ২০ ঘণ্টায় পূর্ণ হয় এবং অপর একটি নল দিয়ে ২৫ ঘণ্টায় খালি হয়। দুটি নল একসাথে খুলে দিলে চৌবাচ্চাটি কত ঘণ্টায় পূর্ণ হবে?",
+      "options": [
+        "১০০ ঘণ্টায়",
+        "৫০ ঘণ্টায়",
+        "৭৫ ঘণ্টায়",
+        "৮০ ঘণ্টায়"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "১৫০ মিটার দীর্ঘ একটি ট্রেন ঘণ্টায় ৩৬ কিমি বেগে চললে ২৫০ মিটার দীর্ঘ একটি সেতুকে অতিক্রম করতে কত সময় নেবে?",
+      "options": [
+        "৩০ সেকেন্ড",
+        "৩৫ সেকেন্ড",
+        "৪০ সেকেন্ড",
+        "৪৫ সেকেন্ড"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "একটি নৌকা স্রোতের অনুকূলে ২ ঘণ্টায় ৩০ কিমি এবং স্রোতের প্রতিকূলে ৩ ঘণ্টায় ১৮ কিমি যায়। স্থির জলে নৌকার বেগ কত?",
+      "options": [
+        "৯ কিমি/ঘণ্টা",
+        "১০ কিমি/ঘণ্টা",
+        "১১ কিমি/ঘণ্টা",
+        "১০.৫ কিমি/ঘণ্টা"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "যদি A : B = ২ : ৩ এবং B : C = ৪ : ৫ হয়, তবে A : B : C কত?",
+      "options": [
+        "২ : ৩ : ৫",
+        "৮ : ১২ : ১৫",
+        "৬ : ১২ : ১৫",
+        "৮ : ১০ : ১৫"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "পাঁচটি সংখ্যার গড় ১৮। প্রথম চারটি সংখ্যার গড় ১৫ হলে, পঞ্চম সংখ্যাটি কত?",
+      "options": [
+        "৩০",
+        "২৫",
+        "২৮",
+        "৩২"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "একটি অফিসের ৮ জন কর্মীর গড় বেতন ৫,০০০ টাকা। ম্যানেজারের বেতন যোগ করলে গড় বেতন ৫০০ টাকা বেড়ে যায়। ম্যানেজারের বেতন কত?",
+      "options": [
+        "৯,০০০ টাকা",
+        "৮,৫০০ টাকা",
+        "৯,৫০০ টাকা",
+        "১০,০০০ টাকা"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "কোনো দ্রব্য ৬৩০ টাকায় বিক্রি করলে ১০% ক্ষতি হয়। ১০% লাভ করতে হলে দ্রব্যটি কত টাকায় বিক্রি করতে হবে?",
+      "options": [
+        "৭০০ টাকা",
+        "৭২০ টাকা",
+        "৭৫০ টাকা",
+        "৭৭০ টাকা"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "৯০০ টাকাকে A, B ও C-এর মধ্যে ১ : ২ : ৩ অনুপাতে ভাগ করলে C কত টাকা পাবে?",
+      "options": [
+        "৩০০ টাকা",
+        "৪৫০ টাকা",
+        "৫০০ টাকা",
+        "৬০০ টাকা"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "একটি বর্গক্ষেত্রের পরিসীমা ৬৪ সেমি হলে, বর্গক্ষেত্রটির ক্ষেত্রফল কত?",
+      "options": [
+        "২৫৬ বর্গসেমি",
+        "২২৪ বর্গসেমি",
+        "১৯৬ বর্গসেমি",
+        "২৮৯ বর্গসেমি"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "একটি সমকোণী ত্রিভুজের ভূমি ৮ সেমি এবং লম্ব ১৫ সেমি হলে, অতিভুজের দৈর্ঘ্য কত?",
+      "options": [
+        "১৬ সেমি",
+        "১৮ সেমি",
+        "১৭ সেমি",
+        "১৯ সেমি"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "একটি চোঙের (Cylinder) ভূমির ব্যাসার্ধ ৭ সেমি এবং উচ্চতা ১০ সেমি হলে, তার আয়তন কত? (π = ২২/৭)",
+      "options": [
+        "১৪৪০ ঘনসেমি",
+        "১৫০০ ঘনসেমি",
+        "১৬৪০ ঘনসেমি",
+        "১৫৪০ ঘনসেমি"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "যদি a + b = 7 এবং ab = 12 হয়, তবে a² + b²-এর মান কত?",
+      "options": [
+        "২৪",
+        "২৫",
+        "২৬",
+        "২৮"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "কোনো সংখ্যার ২৫% যদি ৭৫ হয়, তবে ওই সংখ্যাটির ৮০% কত হবে?",
+      "options": [
+        "২৪০",
+        "২০০",
+        "২২০",
+        "২৬০"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "কোন ক্ষুদ্রতম সংখ্যাকে ৮, ১২ ও ১৬ দিয়ে ভাগ করলে প্রতি ক্ষেত্রে ৩ ভাগশেষ থাকে?",
+      "options": [
+        "৪৫",
+        "৪৮",
+        "৫১",
+        "৫৩"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "৪০ লিটার অ্যাসিড ও জলের মিশ্রণে অ্যাসিড ও জলের অনুপাত ৩ : ১। ওই মিশ্রণে কত লিটার জল মেশালে অনুপাত ১ : ১ হবে?",
+      "options": [
+        "১০ লিটার",
+        "১৫ লিটার",
+        "২৫ লিটার",
+        "২০ লিটার"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "একটি আয়তঘনের (Cuboid) দৈর্ঘ্য ৮ সেমি, প্রস্থ ৫ সেমি ও উচ্চতা ৪ সেমি হলে, তার আয়তন কত?",
+      "options": [
+        "১৪০ ঘনসেমি",
+        "১৬০ ঘনসেমি",
+        "১৮০ ঘনসেমি",
+        "১২০ ঘনসেমি"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "যদি ১০ জন শ্রমিক একটি কাজ ২০ দিনে করতে পারে, তবে ২৫ জন শ্রমিক ওই কাজটি কত দিনে শেষ করবে?",
+      "options": [
+        "৮ দিনে",
+        "৬ দিনে",
+        "১০ দিনে",
+        "১২ দিনে"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "একটি ট্রেন ৪ ঘণ্টায় ৩২০ কিমি দূরত্ব অতিক্রম করে। গতিবেগ ঘণ্টায় ২০ কিমি বাড়ালে ওই একই দূরত্ব যেতে কত সময় লাগবে?",
+      "options": [
+        "২ ঘণ্টা ৫০ মিনিট",
+        "৩ ঘণ্টা",
+        "৩ ঘণ্টা ১২ মিনিট",
+        "৩ ঘণ্টা ৩০ মিনিট"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "√০.০২২৫-এর মান কত?",
+      "options": [
+        "১.৫",
+        "০.০১৫",
+        "০.০০১৫",
+        "০.১৫"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "১ থেকে ১০ পর্যন্ত সমস্ত মৌলিক সংখ্যার (Prime Numbers) যোগফল কত?",
+      "options": [
+        "১৫",
+        "১৭",
+        "১৮",
+        "১৯"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "৫/৮ কে শতকরায় (Percentage) প্রকাশ করলে কত হবে?",
+      "options": [
+        "৬২.৫%",
+        "৬০%",
+        "৬৫%",
+        "৬৭.৫%"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Choose the word most similar in meaning (Synonym) to 'ELOQUENT':",
+      "options": [
+        "Silent",
+        "Fluent",
+        "Clumsy",
+        "Dull"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Choose the word most similar in meaning (Synonym) to 'PRUDENT':",
+      "options": [
+        "Wise",
+        "Reckless",
+        "Foolish",
+        "Hasty"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Choose the word most similar in meaning (Synonym) to 'VIGILANT':",
+      "options": [
+        "Sleepy",
+        "Careless",
+        "Watchful",
+        "Absent-minded"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Choose the word opposite in meaning (Antonym) to 'BARREN':",
+      "options": [
+        "Dry",
+        "Empty",
+        "Arid",
+        "Fertile"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Choose the word opposite in meaning (Antonym) to 'EXPAND':",
+      "options": [
+        "Grow",
+        "Contract",
+        "Enlarge",
+        "Extend"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Choose the word opposite in meaning (Antonym) to 'VAGUE':",
+      "options": [
+        "Clear",
+        "Unclear",
+        "Dim",
+        "Fuzzy"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "One-word substitution: A person who eats human flesh is called a:",
+      "options": [
+        "Herbivore",
+        "Carnivore",
+        "Cannibal",
+        "Omnivore"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "One-word substitution: Life history of a person written by himself is called an:",
+      "options": [
+        "Biography",
+        "Memoir",
+        "Manuscript",
+        "Autobiography"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "One-word substitution: One who is present everywhere is called:",
+      "options": [
+        "Omnipotent",
+        "Omnipresent",
+        "Omniscient",
+        "Eternal"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "One-word substitution: A medicine that counteracts the effect of poison is called an:",
+      "options": [
+        "Antidote",
+        "Antiseptic",
+        "Antibiotic",
+        "Analgesic"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "One-word substitution: That which cannot be corrected is called:",
+      "options": [
+        "Illegible",
+        "Inevitable",
+        "Incorrigible",
+        "Invisible"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Choose the correct meaning of the idiom 'COST AN ARM AND A LEG':",
+      "options": [
+        "To be very cheap",
+        "To cause an injury",
+        "To be completely free",
+        "To be very expensive"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Choose the correct meaning of the idiom 'UNDER THE WEATHER':",
+      "options": [
+        "Enjoying the rain",
+        "Feeling slightly sick or unwell",
+        "Working outdoors",
+        "Traveling abroad"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Choose the correct meaning of the idiom 'HIT THE NAIL ON THE HEAD':",
+      "options": [
+        "To describe exactly what is causing a situation",
+        "To hurt oneself accidentally",
+        "To build a house",
+        "To miss an opportunity"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Choose the correct meaning of the idiom 'LET THE CAT OUT OF THE BAG':",
+      "options": [
+        "To free a pet",
+        "To buy a gift",
+        "To accidentally reveal a secret",
+        "To run away quickly"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Fill in the blank with the appropriate preposition: He is afraid _______ dogs.",
+      "options": [
+        "with",
+        "from",
+        "by",
+        "of"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Fill in the blank with the appropriate preposition: Please distribute these sweets _______ the two brothers.",
+      "options": [
+        "among",
+        "between",
+        "within",
+        "along"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Fill in the blank with the appropriate preposition: We must abide _______ the rules of the school.",
+      "options": [
+        "by",
+        "with",
+        "to",
+        "on"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Choose the correct phrasal verb to replace 'cancel': They had to cancel the match due to rain.",
+      "options": [
+        "call on",
+        "call in",
+        "call off",
+        "call up"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Choose the correct phrasal verb to replace 'reject': The committee rejected his proposal.",
+      "options": [
+        "turned on",
+        "turned up",
+        "turned out",
+        "turned down"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Identify the part of the sentence with a grammatical error: 'The news (A) / are very (B) / encouraging today. (C) / No error (D)'",
+      "options": [
+        "The news",
+        "are very",
+        "encouraging today.",
+        "No error"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Identify the part of the sentence with a grammatical error: 'He gave me (A) / many good advices (B) / before the exam. (C) / No error (D)'",
+      "options": [
+        "many good advices",
+        "He gave me",
+        "before the exam.",
+        "No error"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Identify the part of the sentence with a grammatical error: 'She is (A) / more taller (B) / than her sister. (C) / No error (D)'",
+      "options": [
+        "She is",
+        "than her sister.",
+        "more taller",
+        "No error"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Change the voice: 'The police arrested the thief.'",
+      "options": [
+        "The thief is arrested by the police.",
+        "The thief has been arrested by the police.",
+        "The thief had been arrested by the police.",
+        "The thief was arrested by the police."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Change the voice: 'Do it at once.'",
+      "options": [
+        "It is done at once.",
+        "Let it be done at once.",
+        "Let it do at once.",
+        "It should do at once."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Change into indirect speech: She said to me, 'Where do you live?'",
+      "options": [
+        "She asked me where I lived.",
+        "She asked me where do I live.",
+        "She asked me where did I live.",
+        "She told me where I lived."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Choose the correctly spelt word from the following:",
+      "options": [
+        "Comittee",
+        "Commitee",
+        "Committee",
+        "Comitee"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Identify the word with the correct spelling:",
+      "options": [
+        "Occurence",
+        "Ocurence",
+        "Occurrance",
+        "Occurrence"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Fill in the blank: Either Rina or her sisters _______ broken the vase.",
+      "options": [
+        "has",
+        "have",
+        "is",
+        "was"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Fill in the blank: Ten kilometres _______ a long distance to walk.",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "have been"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}
