@@ -61,48 +61,68 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "🇮🇳"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "২০২৬–২৭ সালের কেন্দ্রীয় বাজেট পেশ করেন কে?"
-                              },
-                              {
-                                "ans-pill": "নির্মলা সীতারামন"
-                              }
-                            ]
+                            "winner-caption": "২০২৬–২৭ সালের কেন্দ্রীয় বাজেট পেশ করেন কে?"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "এটি তাঁর কততম ধারাবাহিক বাজেট?"
-                              },
-                              {
-                                "ans-pill": "নবম"
-                              }
-                            ]
+                            "h3": "নির্মলা সীতারামন"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🇮🇳"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "এটি তাঁর কততম ধারাবাহিক বাজেট?"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "২০২৬–২৭ সালের বাজেটে Fiscal Deficit-এর লক্ষ্যমাত্রা কত?"
-                              },
-                              {
-                                "ans-pill": "GDP-র ৪.৩%"
-                              }
-                            ]
+                            "h3": "নবম"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🇮🇳"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "২০২৬–২৭ সালের বাজেটে Fiscal Deficit-এর লক্ষ্যমাত্রা কত?"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "২০২৬–২৭ সালে সরকারি মূলধনী ব্যয়ের (Capital Expenditure) লক্ষ্যমাত্রা কত?"
-                              },
-                              {
-                                "ans-pill": "₹১২.২ লক্ষ কোটি"
-                              }
-                            ]
+                            "h3": "GDP-র ৪.৩%"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🇮🇳"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "২০২৬–২৭ সালে সরকারি মূলধনী ব্যয়ের (Capital Expenditure) লক্ষ্যমাত্রা কত?"
+                          },
+                          {
+                            "h3": "₹১২.২ লক্ষ কোটি"
                           }
                         ]
                       }
@@ -123,68 +143,102 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "🇮🇳"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "২০২৬ সালে ভারতের প্রথম AI Impact Summit কোথায় অনুষ্ঠিত হয়?"
-                              },
-                              {
-                                "ans-pill": "নয়াদিল্লি"
-                              }
-                            ]
+                            "winner-caption": "২০২৬ সালে ভারতের প্রথম AI Impact Summit কোথায় অনুষ্ঠিত হয়?"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "ভারতের প্রথম AI Governance Framework-এর নাম কী?"
-                              },
-                              {
-                                "ans-pill": "India AI Governance Framework"
-                              }
-                            ]
+                            "h3": "নয়াদিল্লি"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🇮🇳"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "ভারতের প্রথম AI Governance Framework-এর নাম কী?"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "PM RAHAT প্রকল্পে দুর্ঘটনায় আহত ব্যক্তির জন্য সর্বোচ্চ কত টাকার ক্যাশলেস চিকিৎসার ব্যবস্থা রয়েছে?"
-                              },
-                              {
-                                "ans-pill": "₹১.৫ লক্ষ"
-                              }
-                            ]
+                            "h3": "India AI Governance Framework"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🇮🇳"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "PM RAHAT প্রকল্পে দুর্ঘটনায় আহত ব্যক্তির জন্য সর্বোচ্চ কত টাকার ক্যাশলেস চিকিৎসার ব্যবস্থা রয়েছে?"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Vibrant Villages Programme-II কোন রাজ্যে উদ্বোধন করা হয়?"
-                              },
-                              {
-                                "ans-pill": "অসম"
-                              }
-                            ]
+                            "h3": "₹১.৫ লক্ষ"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🇮🇳"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Vibrant Villages Programme-II কোন রাজ্যে উদ্বোধন করা হয়?"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Startup India Fund of Funds 2.0-এর বরাদ্দ কত?"
-                              },
-                              {
-                                "ans-pill": "₹১০,০০০ কোটি"
-                              }
-                            ]
+                            "h3": "অসম"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🇮🇳"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Startup India Fund of Funds 2.0-এর বরাদ্দ কত?"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "২০২৬ সালে বাংলাদেশের প্রধানমন্ত্রী হন কে?"
-                              },
-                              {
-                                "ans-pill": "তারেক রহমান"
-                              }
-                            ]
+                            "h3": "₹১০,০০০ কোটি"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🇮🇳"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "২০২৬ সালে বাংলাদেশের প্রধানমন্ত্রী হন কে?"
+                          },
+                          {
+                            "h3": "তারেক রহমান"
                           }
                         ]
                       }
@@ -230,58 +284,85 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "🌐"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "২০২৬ সালের শীতকালীন অলিম্পিক কোথায় অনুষ্ঠিত হয়?"
-                              },
-                              {
-                                "ans-pill": "ইতালিতে"
-                              }
-                            ]
+                            "winner-caption": "২০২৬ সালের শীতকালীন অলিম্পিক কোথায় অনুষ্ঠিত হয়?"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "২০২৬ সালের শীতকালীন অলিম্পিকের আয়োজক শহর কোন দুটি?"
-                              },
-                              {
-                                "ans-pill": "মিলান ও কর্টিনা দ'আম্পেজো"
-                              }
-                            ]
+                            "h3": "ইতালিতে"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🌐"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "২০২৬ সালের শীতকালীন অলিম্পিকের আয়োজক শহর কোন দুটি?"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "২০২৬ সালে ভারতের সঙ্গে কোন দেশের সম্পর্ক Special Global Strategic Partnership-এ উন্নীত হয়?"
-                              },
-                              {
-                                "ans-pill": "ফ্রান্স"
-                              }
-                            ]
+                            "h3": "মিলান ও কর্টিনা দ'আম্পেজো"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🌐"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "২০২৬ সালে ভারতের সঙ্গে কোন দেশের সম্পর্ক Special Global Strategic Partnership-এ উন্নীত হয়?"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "২০২৬ সালে ভারতের AI Impact Summit-এর মূল ভাবনা কী ছিল?"
-                              },
-                              {
-                                "ans-pill": "মানবকেন্দ্রিক AI উন্নয়ন"
-                              }
-                            ]
+                            "h3": "ফ্রান্স"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🌐"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "২০২৬ সালে ভারতের AI Impact Summit-এর মূল ভাবনা কী ছিল?"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "২০২৬ সালে ভারতের প্রধানমন্ত্রী কোন দেশের সংসদে ভাষণ দেন?"
-                              },
-                              {
-                                "ans-pill": "ইজরায়েল"
-                              }
-                            ]
+                            "h3": "মানবকেন্দ্রিক AI উন্নয়ন"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🌐"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "২০২৬ সালে ভারতের প্রধানমন্ত্রী কোন দেশের সংসদে ভাষণ দেন?"
+                          },
+                          {
+                            "h3": "ইজরায়েল"
                           }
                         ]
                       }
@@ -327,48 +408,68 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "🎖️"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "২০২৬ সালের BBC Indian Sportswoman of the Year কে হন?"
-                              },
-                              {
-                                "ans-pill": "স্মৃতি মান্ধানা"
-                              }
-                            ]
+                            "winner-caption": "২০২৬ সালের BBC Indian Sportswoman of the Year কে হন?"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "২০২৬ সালের Crafoord Prize in Geosciences পান কে?"
-                              },
-                              {
-                                "ans-pill": "বীরভদ্রন রামনাথন"
-                              }
-                            ]
+                            "h3": "স্মৃতি মান্ধানা"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🎖️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "২০২৬ সালের Crafoord Prize in Geosciences পান কে?"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "২০২৬ সালের BAFTA-তে Best Children's & Family Film পুরস্কার পায় কোন ভারতীয় ছবি?"
-                              },
-                              {
-                                "ans-pill": "বুং (Boong)"
-                              }
-                            ]
+                            "h3": "বীরভদ্রন রামনাথন"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🎖️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "২০২৬ সালের BAFTA-তে Best Children's & Family Film পুরস্কার পায় কোন ভারতীয় ছবি?"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "২০২৬ সালে Emerging Player Award পান কে?"
-                              },
-                              {
-                                "ans-pill": "দিব্যা দেশমুখ"
-                              }
-                            ]
+                            "h3": "বুং (Boong)"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🎖️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "২০২৬ সালে Emerging Player Award পান কে?"
+                          },
+                          {
+                            "h3": "দিব্যা দেশমুখ"
                           }
                         ]
                       }
@@ -414,38 +515,51 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "🏆"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "২০২৬ সালের ICC অনূর্ধ্ব-১৯ পুরুষ ক্রিকেট বিশ্বকাপ জেতে কোন দেশ?"
-                              },
-                              {
-                                "ans-pill": "ভারত"
-                              }
-                            ]
+                            "winner-caption": "২০২৬ সালের ICC অনূর্ধ্ব-১৯ পুরুষ ক্রিকেট বিশ্বকাপ জেতে কোন দেশ?"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "এটি ভারতের কততম অনূর্ধ্ব-১৯ বিশ্বকাপ জয়?"
-                              },
-                              {
-                                "ans-pill": "ষষ্ঠ"
-                              }
-                            ]
+                            "h3": "ভারত"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🏆"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "এটি ভারতের কততম অনূর্ধ্ব-১৯ বিশ্বকাপ জয়?"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "২০২৬ সালের রঞ্জি ট্রফি জয় করে কোন দল?"
-                              },
-                              {
-                                "ans-pill": "জম্মু ও কাশ্মীর"
-                              }
-                            ]
+                            "h3": "ষষ্ঠ"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🏆"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "২০২৬ সালের রঞ্জি ট্রফি জয় করে কোন দল?"
+                          },
+                          {
+                            "h3": "জম্মু ও কাশ্মীর"
                           }
                         ]
                       }

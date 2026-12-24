@@ -236,28 +236,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "⚖️"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Constitutional / Statutory Basis"
-                              },
-                              {
-                                "ans-pill": "Article 52"
-                              }
-                            ]
+                            "winner-caption": "Constitutional / Statutory Basis"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Appointing Authority / Key Note"
-                              },
-                              {
-                                "ans-pill": "Elected by Electoral College; First Citizen & Supreme Commander of Armed Forces"
-                              }
-                            ]
+                            "h3": "Article 52"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "⚖️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Appointing Authority / Key Note"
+                          },
+                          {
+                            "h3": "Elected by Electoral College; First Citizen & Supreme Commander of Armed Forces"
                           }
                         ]
                       }
@@ -278,28 +284,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "⚖️"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Constitutional / Statutory Basis"
-                              },
-                              {
-                                "ans-pill": "Article 63"
-                              }
-                            ]
+                            "winner-caption": "Constitutional / Statutory Basis"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Appointing Authority / Key Note"
-                              },
-                              {
-                                "ans-pill": "Ex-officio Chairman of the Rajya Sabha (Article 64)"
-                              }
-                            ]
+                            "h3": "Article 63"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "⚖️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Appointing Authority / Key Note"
+                          },
+                          {
+                            "h3": "Ex-officio Chairman of the Rajya Sabha (Article 64)"
                           }
                         ]
                       }
@@ -320,28 +332,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "⚖️"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Constitutional / Statutory Basis"
-                              },
-                              {
-                                "ans-pill": "Article 75"
-                              }
-                            ]
+                            "winner-caption": "Constitutional / Statutory Basis"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Appointing Authority / Key Note"
-                              },
-                              {
-                                "ans-pill": "Appointed by the President; Head of Government & Chairman of NITI Aayog"
-                              }
-                            ]
+                            "h3": "Article 75"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "⚖️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Appointing Authority / Key Note"
+                          },
+                          {
+                            "h3": "Appointed by the President; Head of Government & Chairman of NITI Aayog"
                           }
                         ]
                       }
@@ -362,28 +380,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "⚖️"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Constitutional / Statutory Basis"
-                              },
-                              {
-                                "ans-pill": "Article 124"
-                              }
-                            ]
+                            "winner-caption": "Constitutional / Statutory Basis"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Appointing Authority / Key Note"
-                              },
-                              {
-                                "ans-pill": "Appointed by the President; Head of the Supreme Court of India"
-                              }
-                            ]
+                            "h3": "Article 124"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "⚖️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Appointing Authority / Key Note"
+                          },
+                          {
+                            "h3": "Appointed by the President; Head of the Supreme Court of India"
                           }
                         ]
                       }
@@ -404,28 +428,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "⚖️"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Constitutional / Statutory Basis"
-                              },
-                              {
-                                "ans-pill": "Article 93"
-                              }
-                            ]
+                            "winner-caption": "Constitutional / Statutory Basis"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Appointing Authority / Key Note"
-                              },
-                              {
-                                "ans-pill": "Elected by Lok Sabha members; presides over Joint Sitting (Article 108)"
-                              }
-                            ]
+                            "h3": "Article 93"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "⚖️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Appointing Authority / Key Note"
+                          },
+                          {
+                            "h3": "Elected by Lok Sabha members; presides over Joint Sitting (Article 108)"
                           }
                         ]
                       }
@@ -446,28 +476,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "⚖️"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Constitutional / Statutory Basis"
-                              },
-                              {
-                                "ans-pill": "Article 89"
-                              }
-                            ]
+                            "winner-caption": "Constitutional / Statutory Basis"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Appointing Authority / Key Note"
-                              },
-                              {
-                                "ans-pill": "Elected by Rajya Sabha from among its members"
-                              }
-                            ]
+                            "h3": "Article 89"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "⚖️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Appointing Authority / Key Note"
+                          },
+                          {
+                            "h3": "Elected by Rajya Sabha from among its members"
                           }
                         ]
                       }
@@ -488,28 +524,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "⚖️"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Constitutional / Statutory Basis"
-                              },
-                              {
-                                "ans-pill": "Article 76"
-                              }
-                            ]
+                            "winner-caption": "Constitutional / Statutory Basis"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Appointing Authority / Key Note"
-                              },
-                              {
-                                "ans-pill": "Appointed by the President; Highest Law Officer of India"
-                              }
-                            ]
+                            "h3": "Article 76"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "⚖️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Appointing Authority / Key Note"
+                          },
+                          {
+                            "h3": "Appointed by the President; Highest Law Officer of India"
                           }
                         ]
                       }
@@ -530,28 +572,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "⚖️"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Constitutional / Statutory Basis"
-                              },
-                              {
-                                "ans-pill": "Statutory Post"
-                              }
-                            ]
+                            "winner-caption": "Constitutional / Statutory Basis"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Appointing Authority / Key Note"
-                              },
-                              {
-                                "ans-pill": "Second-highest law officer; assists the Attorney General"
-                              }
-                            ]
+                            "h3": "Statutory Post"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "⚖️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Appointing Authority / Key Note"
+                          },
+                          {
+                            "h3": "Second-highest law officer; assists the Attorney General"
                           }
                         ]
                       }
@@ -572,28 +620,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "⚖️"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Constitutional / Statutory Basis"
-                              },
-                              {
-                                "ans-pill": "Article 148"
-                              }
-                            ]
+                            "winner-caption": "Constitutional / Statutory Basis"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Appointing Authority / Key Note"
-                              },
-                              {
-                                "ans-pill": "Appointed by the President; Guardian of the Public Purse"
-                              }
-                            ]
+                            "h3": "Article 148"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "⚖️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Appointing Authority / Key Note"
+                          },
+                          {
+                            "h3": "Appointed by the President; Guardian of the Public Purse"
                           }
                         ]
                       }
@@ -614,28 +668,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "⚖️"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Constitutional / Statutory Basis"
-                              },
-                              {
-                                "ans-pill": "Article 324"
-                              }
-                            ]
+                            "winner-caption": "Constitutional / Statutory Basis"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Appointing Authority / Key Note"
-                              },
-                              {
-                                "ans-pill": "Heads the Election Commission of India (6 years or 65 years of age)"
-                              }
-                            ]
+                            "h3": "Article 324"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "⚖️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Appointing Authority / Key Note"
+                          },
+                          {
+                            "h3": "Heads the Election Commission of India (6 years or 65 years of age)"
                           }
                         ]
                       }
@@ -656,28 +716,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "⚖️"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Constitutional / Statutory Basis"
-                              },
-                              {
-                                "ans-pill": "Article 315"
-                              }
-                            ]
+                            "winner-caption": "Constitutional / Statutory Basis"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Appointing Authority / Key Note"
-                              },
-                              {
-                                "ans-pill": "Appointed by the President (6 years or 65 years of age)"
-                              }
-                            ]
+                            "h3": "Article 315"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "⚖️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Appointing Authority / Key Note"
+                          },
+                          {
+                            "h3": "Appointed by the President (6 years or 65 years of age)"
                           }
                         ]
                       }
@@ -698,28 +764,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "⚖️"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Constitutional / Statutory Basis"
-                              },
-                              {
-                                "ans-pill": "Article 280"
-                              }
-                            ]
+                            "winner-caption": "Constitutional / Statutory Basis"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Appointing Authority / Key Note"
-                              },
-                              {
-                                "ans-pill": "Constituted by the President every 5 years (16th FC: Dr. Arvind Panagariya)"
-                              }
-                            ]
+                            "h3": "Article 280"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "⚖️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Appointing Authority / Key Note"
+                          },
+                          {
+                            "h3": "Constituted by the President every 5 years (16th FC: Dr. Arvind Panagariya)"
                           }
                         ]
                       }
@@ -740,28 +812,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "⚖️"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Constitutional / Statutory Basis"
-                              },
-                              {
-                                "ans-pill": "Article 338"
-                              }
-                            ]
+                            "winner-caption": "Constitutional / Statutory Basis"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Appointing Authority / Key Note"
-                              },
-                              {
-                                "ans-pill": "Appointed by the President by warrant under his hand and seal"
-                              }
-                            ]
+                            "h3": "Article 338"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "⚖️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Appointing Authority / Key Note"
+                          },
+                          {
+                            "h3": "Appointed by the President by warrant under his hand and seal"
                           }
                         ]
                       }
@@ -782,28 +860,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "⚖️"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Constitutional / Statutory Basis"
-                              },
-                              {
-                                "ans-pill": "Article 338A"
-                              }
-                            ]
+                            "winner-caption": "Constitutional / Statutory Basis"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Appointing Authority / Key Note"
-                              },
-                              {
-                                "ans-pill": "Added by 89th Constitutional Amendment Act, 2003"
-                              }
-                            ]
+                            "h3": "Article 338A"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "⚖️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Appointing Authority / Key Note"
+                          },
+                          {
+                            "h3": "Added by 89th Constitutional Amendment Act, 2003"
                           }
                         ]
                       }
@@ -824,28 +908,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "⚖️"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Constitutional / Statutory Basis"
-                              },
-                              {
-                                "ans-pill": "Article 338B"
-                              }
-                            ]
+                            "winner-caption": "Constitutional / Statutory Basis"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Appointing Authority / Key Note"
-                              },
-                              {
-                                "ans-pill": "Granted constitutional status by 102nd Amendment Act, 2018"
-                              }
-                            ]
+                            "h3": "Article 338B"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "⚖️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Appointing Authority / Key Note"
+                          },
+                          {
+                            "h3": "Granted constitutional status by 102nd Amendment Act, 2018"
                           }
                         ]
                       }
@@ -891,28 +981,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "🛡️"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Organization / Ministry"
-                              },
-                              {
-                                "ans-pill": "Cabinet Secretariat"
-                              }
-                            ]
+                            "winner-caption": "Organization / Ministry"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Role / Significance"
-                              },
-                              {
-                                "ans-pill": "Top-most executive official & senior-most civil servant of India"
-                              }
-                            ]
+                            "h3": "Cabinet Secretariat"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🛡️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Role / Significance"
+                          },
+                          {
+                            "h3": "Top-most executive official & senior-most civil servant of India"
                           }
                         ]
                       }
@@ -933,28 +1029,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "🛡️"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Organization / Ministry"
-                              },
-                              {
-                                "ans-pill": "National Security Council"
-                              }
-                            ]
+                            "winner-caption": "Organization / Ministry"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Role / Significance"
-                              },
-                              {
-                                "ans-pill": "Chief advisor to the PM on national security and strategic affairs"
-                              }
-                            ]
+                            "h3": "National Security Council"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🛡️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Role / Significance"
+                          },
+                          {
+                            "h3": "Chief advisor to the PM on national security and strategic affairs"
                           }
                         ]
                       }
@@ -975,28 +1077,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "🛡️"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Organization / Ministry"
-                              },
-                              {
-                                "ans-pill": "Department of Military Affairs"
-                              }
-                            ]
+                            "winner-caption": "Organization / Ministry"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Role / Significance"
-                              },
-                              {
-                                "ans-pill": "Four-star officer; Permanent Chairman of Chiefs of Staff Committee"
-                              }
-                            ]
+                            "h3": "Department of Military Affairs"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🛡️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Role / Significance"
+                          },
+                          {
+                            "h3": "Four-star officer; Permanent Chairman of Chiefs of Staff Committee"
                           }
                         ]
                       }
@@ -1017,28 +1125,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "🛡️"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Organization / Ministry"
-                              },
-                              {
-                                "ans-pill": "Indian Army"
-                              }
-                            ]
+                            "winner-caption": "Organization / Ministry"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Role / Significance"
-                              },
-                              {
-                                "ans-pill": "Professional head of the Indian Army (General rank)"
-                              }
-                            ]
+                            "h3": "Indian Army"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🛡️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Role / Significance"
+                          },
+                          {
+                            "h3": "Professional head of the Indian Army (General rank)"
                           }
                         ]
                       }
@@ -1059,28 +1173,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "🛡️"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Organization / Ministry"
-                              },
-                              {
-                                "ans-pill": "Indian Navy"
-                              }
-                            ]
+                            "winner-caption": "Organization / Ministry"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Role / Significance"
-                              },
-                              {
-                                "ans-pill": "Professional head of the Indian Navy (Admiral rank)"
-                              }
-                            ]
+                            "h3": "Indian Navy"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🛡️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Role / Significance"
+                          },
+                          {
+                            "h3": "Professional head of the Indian Navy (Admiral rank)"
                           }
                         ]
                       }
@@ -1101,28 +1221,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "🛡️"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Organization / Ministry"
-                              },
-                              {
-                                "ans-pill": "Indian Air Force"
-                              }
-                            ]
+                            "winner-caption": "Organization / Ministry"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Role / Significance"
-                              },
-                              {
-                                "ans-pill": "Professional head of the Indian Air Force (Air Chief Marshal rank)"
-                              }
-                            ]
+                            "h3": "Indian Air Force"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🛡️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Role / Significance"
+                          },
+                          {
+                            "h3": "Professional head of the Indian Air Force (Air Chief Marshal rank)"
                           }
                         ]
                       }
@@ -1143,28 +1269,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "🛡️"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Organization / Ministry"
-                              },
-                              {
-                                "ans-pill": "Ministry of Home Affairs"
-                              }
-                            ]
+                            "winner-caption": "Organization / Ministry"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Role / Significance"
-                              },
-                              {
-                                "ans-pill": "Head of India's internal intelligence agency"
-                              }
-                            ]
+                            "h3": "Ministry of Home Affairs"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🛡️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Role / Significance"
+                          },
+                          {
+                            "h3": "Head of India's internal intelligence agency"
                           }
                         ]
                       }
@@ -1185,28 +1317,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "🛡️"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Organization / Ministry"
-                              },
-                              {
-                                "ans-pill": "Cabinet Secretariat"
-                              }
-                            ]
+                            "winner-caption": "Organization / Ministry"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Role / Significance"
-                              },
-                              {
-                                "ans-pill": "Head of India's primary foreign intelligence agency"
-                              }
-                            ]
+                            "h3": "Cabinet Secretariat"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🛡️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Role / Significance"
+                          },
+                          {
+                            "h3": "Head of India's primary foreign intelligence agency"
                           }
                         ]
                       }
@@ -1227,28 +1365,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "🛡️"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Organization / Ministry"
-                              },
-                              {
-                                "ans-pill": "Ministry of Personnel"
-                              }
-                            ]
+                            "winner-caption": "Organization / Ministry"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Role / Significance"
-                              },
-                              {
-                                "ans-pill": "Appointed by high-powered committee (PM, LoP, CJI)"
-                              }
-                            ]
+                            "h3": "Ministry of Personnel"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🛡️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Role / Significance"
+                          },
+                          {
+                            "h3": "Appointed by high-powered committee (PM, LoP, CJI)"
                           }
                         ]
                       }
@@ -1269,28 +1413,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "🛡️"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Organization / Ministry"
-                              },
-                              {
-                                "ans-pill": "Central Vigilance Commission"
-                              }
-                            ]
+                            "winner-caption": "Organization / Ministry"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Role / Significance"
-                              },
-                              {
-                                "ans-pill": "Apex anti-corruption vigilance body (4 years or 65 years of age)"
-                              }
-                            ]
+                            "h3": "Central Vigilance Commission"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🛡️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Role / Significance"
+                          },
+                          {
+                            "h3": "Apex anti-corruption vigilance body (4 years or 65 years of age)"
                           }
                         ]
                       }
@@ -1311,28 +1461,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "🛡️"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Organization / Ministry"
-                              },
-                              {
-                                "ans-pill": "Central Information Commission"
-                              }
-                            ]
+                            "winner-caption": "Organization / Ministry"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Role / Significance"
-                              },
-                              {
-                                "ans-pill": "Established under the Right to Information (RTI) Act, 2005"
-                              }
-                            ]
+                            "h3": "Central Information Commission"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🛡️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Role / Significance"
+                          },
+                          {
+                            "h3": "Established under the Right to Information (RTI) Act, 2005"
                           }
                         ]
                       }
@@ -1353,28 +1509,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "🛡️"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Organization / Ministry"
-                              },
-                              {
-                                "ans-pill": "NHRC (Statutory Body)"
-                              }
-                            ]
+                            "winner-caption": "Organization / Ministry"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Role / Significance"
-                              },
-                              {
-                                "ans-pill": "Retired Chief Justice of India or Judge of the Supreme Court"
-                              }
-                            ]
+                            "h3": "NHRC (Statutory Body)"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🛡️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Role / Significance"
+                          },
+                          {
+                            "h3": "Retired Chief Justice of India or Judge of the Supreme Court"
                           }
                         ]
                       }
@@ -1395,28 +1557,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "🛡️"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Organization / Ministry"
-                              },
-                              {
-                                "ans-pill": "Lokpal and Lokayuktas Act, 2013"
-                              }
-                            ]
+                            "winner-caption": "Organization / Ministry"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Role / Significance"
-                              },
-                              {
-                                "ans-pill": "Anti-corruption ombudsman for public functionaries"
-                              }
-                            ]
+                            "h3": "Lokpal and Lokayuktas Act, 2013"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🛡️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Role / Significance"
+                          },
+                          {
+                            "h3": "Anti-corruption ombudsman for public functionaries"
                           }
                         ]
                       }
@@ -1462,28 +1630,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "📊"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Institution"
-                              },
-                              {
-                                "ans-pill": "RBI"
-                              }
-                            ]
+                            "winner-caption": "Institution"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Key Function"
-                              },
-                              {
-                                "ans-pill": "Heads India's central bank & chairs the Monetary Policy Committee (MPC)"
-                              }
-                            ]
+                            "h3": "RBI"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "📊"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Key Function"
+                          },
+                          {
+                            "h3": "Heads India's central bank & chairs the Monetary Policy Committee (MPC)"
                           }
                         ]
                       }
@@ -1504,28 +1678,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "📊"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Institution"
-                              },
-                              {
-                                "ans-pill": "Securities and Exchange Board of India"
-                              }
-                            ]
+                            "winner-caption": "Institution"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Key Function"
-                              },
-                              {
-                                "ans-pill": "Regulates securities and commodity markets in India"
-                              }
-                            ]
+                            "h3": "Securities and Exchange Board of India"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "📊"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Key Function"
+                          },
+                          {
+                            "h3": "Regulates securities and commodity markets in India"
                           }
                         ]
                       }
@@ -1546,28 +1726,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "📊"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Institution"
-                              },
-                              {
-                                "ans-pill": "Insurance Regulatory and Development Authority"
-                              }
-                            ]
+                            "winner-caption": "Institution"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Key Function"
-                              },
-                              {
-                                "ans-pill": "Regulates and promotes the insurance industry in India"
-                              }
-                            ]
+                            "h3": "Insurance Regulatory and Development Authority"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "📊"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Key Function"
+                          },
+                          {
+                            "h3": "Regulates and promotes the insurance industry in India"
                           }
                         ]
                       }
@@ -1588,28 +1774,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "📊"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Institution"
-                              },
-                              {
-                                "ans-pill": "National Bank for Agriculture and Rural Development"
-                              }
-                            ]
+                            "winner-caption": "Institution"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Key Function"
-                              },
-                              {
-                                "ans-pill": "Apex development bank for agriculture and rural credit"
-                              }
-                            ]
+                            "h3": "National Bank for Agriculture and Rural Development"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "📊"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Key Function"
+                          },
+                          {
+                            "h3": "Apex development bank for agriculture and rural credit"
                           }
                         ]
                       }
@@ -1630,28 +1822,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "📊"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Institution"
-                              },
-                              {
-                                "ans-pill": "NITI Aayog"
-                              }
-                            ]
+                            "winner-caption": "Institution"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Key Function"
-                              },
-                              {
-                                "ans-pill": "Policy think tank of the Government of India (PM is Chairperson)"
-                              }
-                            ]
+                            "h3": "NITI Aayog"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "📊"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Key Function"
+                          },
+                          {
+                            "h3": "Policy think tank of the Government of India (PM is Chairperson)"
                           }
                         ]
                       }
@@ -1672,28 +1870,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "📊"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Institution"
-                              },
-                              {
-                                "ans-pill": "Indian Space Research Organisation"
-                              }
-                            ]
+                            "winner-caption": "Institution"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Key Function"
-                              },
-                              {
-                                "ans-pill": "Also serves as Secretary, Department of Space"
-                              }
-                            ]
+                            "h3": "Indian Space Research Organisation"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "📊"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Key Function"
+                          },
+                          {
+                            "h3": "Also serves as Secretary, Department of Space"
                           }
                         ]
                       }
@@ -1714,28 +1918,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "📊"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Institution"
-                              },
-                              {
-                                "ans-pill": "Defence Research and Development Organisation"
-                              }
-                            ]
+                            "winner-caption": "Institution"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Key Function"
-                              },
-                              {
-                                "ans-pill": "Also serves as Secretary, Department of Defence R&D"
-                              }
-                            ]
+                            "h3": "Defence Research and Development Organisation"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "📊"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Key Function"
+                          },
+                          {
+                            "h3": "Also serves as Secretary, Department of Defence R&D"
                           }
                         ]
                       }
@@ -1756,28 +1966,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "📊"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Institution"
-                              },
-                              {
-                                "ans-pill": "Council of Scientific & Industrial Research"
-                              }
-                            ]
+                            "winner-caption": "Institution"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Key Function"
-                              },
-                              {
-                                "ans-pill": "Heads India's largest R&D organisation (PM is President of CSIR)"
-                              }
-                            ]
+                            "h3": "Council of Scientific & Industrial Research"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "📊"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Key Function"
+                          },
+                          {
+                            "h3": "Heads India's largest R&D organisation (PM is President of CSIR)"
                           }
                         ]
                       }
@@ -1798,28 +2014,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "📊"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Institution"
-                              },
-                              {
-                                "ans-pill": "Office of PSA to GoI"
-                              }
-                            ]
+                            "winner-caption": "Institution"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Key Function"
-                              },
-                              {
-                                "ans-pill": "Chief advisor to PM and Cabinet on science & technology"
-                              }
-                            ]
+                            "h3": "Office of PSA to GoI"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "📊"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Key Function"
+                          },
+                          {
+                            "h3": "Chief advisor to PM and Cabinet on science & technology"
                           }
                         ]
                       }
@@ -1865,28 +2087,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "🌐"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Organization"
-                              },
-                              {
-                                "ans-pill": "United Nations (UN)"
-                              }
-                            ]
+                            "winner-caption": "Organization"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Term / Appointment Note"
-                              },
-                              {
-                                "ans-pill": "5-year renewable term; appointed by UNGA on UNSC recommendation"
-                              }
-                            ]
+                            "h3": "United Nations (UN)"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🌐"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Term / Appointment Note"
+                          },
+                          {
+                            "h3": "5-year renewable term; appointed by UNGA on UNSC recommendation"
                           }
                         ]
                       }
@@ -1907,28 +2135,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "🌐"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Organization"
-                              },
-                              {
-                                "ans-pill": "World Bank"
-                              }
-                            ]
+                            "winner-caption": "Organization"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Term / Appointment Note"
-                              },
-                              {
-                                "ans-pill": "5-year renewable term; chairs the Board of Executive Directors"
-                              }
-                            ]
+                            "h3": "World Bank"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🌐"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Term / Appointment Note"
+                          },
+                          {
+                            "h3": "5-year renewable term; chairs the Board of Executive Directors"
                           }
                         ]
                       }
@@ -1949,28 +2183,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "🌐"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Organization"
-                              },
-                              {
-                                "ans-pill": "International Monetary Fund"
-                              }
-                            ]
+                            "winner-caption": "Organization"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Term / Appointment Note"
-                              },
-                              {
-                                "ans-pill": "5-year term; selected by the IMF Executive Board"
-                              }
-                            ]
+                            "h3": "International Monetary Fund"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🌐"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Term / Appointment Note"
+                          },
+                          {
+                            "h3": "5-year term; selected by the IMF Executive Board"
                           }
                         ]
                       }
@@ -1991,28 +2231,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "🌐"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Organization"
-                              },
-                              {
-                                "ans-pill": "World Health Organization"
-                              }
-                            ]
+                            "winner-caption": "Organization"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Term / Appointment Note"
-                              },
-                              {
-                                "ans-pill": "5-year term; appointed by the World Health Assembly"
-                              }
-                            ]
+                            "h3": "World Health Organization"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🌐"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Term / Appointment Note"
+                          },
+                          {
+                            "h3": "5-year term; appointed by the World Health Assembly"
                           }
                         ]
                       }
@@ -2033,28 +2279,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "🌐"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Organization"
-                              },
-                              {
-                                "ans-pill": "UNESCO"
-                              }
-                            ]
+                            "winner-caption": "Organization"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Term / Appointment Note"
-                              },
-                              {
-                                "ans-pill": "4-year term; elected by the General Conference"
-                              }
-                            ]
+                            "h3": "UNESCO"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🌐"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Term / Appointment Note"
+                          },
+                          {
+                            "h3": "4-year term; elected by the General Conference"
                           }
                         ]
                       }
@@ -2075,28 +2327,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "🌐"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Organization"
-                              },
-                              {
-                                "ans-pill": "World Trade Organization"
-                              }
-                            ]
+                            "winner-caption": "Organization"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Term / Appointment Note"
-                              },
-                              {
-                                "ans-pill": "4-year term; appointed by WTO Members"
-                              }
-                            ]
+                            "h3": "World Trade Organization"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🌐"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Term / Appointment Note"
+                          },
+                          {
+                            "h3": "4-year term; appointed by WTO Members"
                           }
                         ]
                       }
@@ -2117,28 +2375,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "🌐"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Organization"
-                              },
-                              {
-                                "ans-pill": "UNICEF"
-                              }
-                            ]
+                            "winner-caption": "Organization"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Term / Appointment Note"
-                              },
-                              {
-                                "ans-pill": "Appointed by the UN Secretary-General"
-                              }
-                            ]
+                            "h3": "UNICEF"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🌐"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Term / Appointment Note"
+                          },
+                          {
+                            "h3": "Appointed by the UN Secretary-General"
                           }
                         ]
                       }
@@ -2159,28 +2423,34 @@
                     ]
                   },
                   {
-                    "result-details": [
+                    "winner-info": [
                       {
-                        "qa-list": [
+                        "winner-icon": "🌐"
+                      },
+                      {
+                        "div": [
                           {
-                            "li": [
-                              {
-                                "qa-q": "Organization"
-                              },
-                              {
-                                "ans-pill": "ICJ (The Hague)"
-                              }
-                            ]
+                            "winner-caption": "Organization"
                           },
                           {
-                            "li": [
-                              {
-                                "qa-q": "Term / Appointment Note"
-                              },
-                              {
-                                "ans-pill": "3-year term; elected by the 15 ICJ judges"
-                              }
-                            ]
+                            "h3": "ICJ (The Hague)"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🌐"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Term / Appointment Note"
+                          },
+                          {
+                            "h3": "3-year term; elected by the 15 ICJ judges"
                           }
                         ]
                       }
