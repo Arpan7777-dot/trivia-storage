@@ -1,12 +1,12 @@
 {
-  "id": "books-authors-and-autobiographies",
+  "id": "books-authors-and-autobiographies-bn",
   "data": {
     "category": "static, literature, history, current-affairs, bengali",
     "title": "বই, লেখক, আত্মজীবনী ও ঐতিহাসিক গ্রন্থ",
     "description": "২০২৫–২০২৬ সালের উল্লেখযোগ্য বই, সাহিত্য পুরস্কার, বিখ্যাত ভারতীয় আত্মজীবনী, পবিত্র মহাকাব্য/পুরাণ এবং প্রাচীন, মধ্যযুগীয় ও আধুনিক ঐতিহাসিক গ্রন্থের সম্মিলিত নোটস।",
     "techStack": "Static GK",
-    "pubDate": "2026-12-25T19:58:00.000+05:30",
-    "author": "Arpan"
+    "pubDate": "2026-12-25T20:02:00.000+05:30",
+    "author": "অর্পণ"
   },
   "flashcards": [
     {
@@ -530,7 +530,7 @@
                         "result-label": "Triumph of the Indian Republic"
                       },
                       {
-                        "winner-badge": "Aug 2026"
+                        "winner-badge": "আগস্ট ২০২৬"
                       }
                     ]
                   },
@@ -545,7 +545,7 @@
                             "winner-caption": "আত্মজীবনী"
                           },
                           {
-                            "h3": "Ram Nath Kovind"
+                            "h3": "রামনাথ কোবিন্দ"
                           }
                         ]
                       }
@@ -561,7 +561,7 @@
                         "result-label": "Belonging: A Journey of Love"
                       },
                       {
-                        "winner-badge": "Nov 2026"
+                        "winner-badge": "নভেম্বর ২০২৬"
                       }
                     ]
                   },
@@ -576,7 +576,7 @@
                             "winner-caption": "স্মৃতিকথা"
                           },
                           {
-                            "h3": "Sonia Gandhi"
+                            "h3": "সোনিয়া গান্ধী"
                           }
                         ]
                       }
@@ -592,7 +592,7 @@
                         "result-label": "The Sage who Reimagined Hinduism"
                       },
                       {
-                        "winner-badge": "Feb 2026"
+                        "winner-badge": "ফেব্রুয়ারি ২০২৬"
                       }
                     ]
                   },
@@ -607,7 +607,7 @@
                             "winner-caption": "জীবনী / প্রবন্ধ"
                           },
                           {
-                            "h3": "Dr. Shashi Tharoor"
+                            "h3": "ড. শশী থারুর"
                           }
                         ]
                       }
@@ -623,7 +623,7 @@
                         "result-label": "Tides of Time"
                       },
                       {
-                        "winner-badge": "Apr 2026"
+                        "winner-badge": "এপ্রিল ২০২৬"
                       }
                     ]
                   },
@@ -638,7 +638,7 @@
                             "winner-caption": "সংসদ ভবনের ম্যুরাল"
                           },
                           {
-                            "h3": "Sudha Murty"
+                            "h3": "সুধা মূর্তি"
                           }
                         ]
                       }
@@ -654,7 +654,7 @@
                         "result-label": "Apnapan"
                       },
                       {
-                        "winner-badge": "May 2026"
+                        "winner-badge": "মে ২০২৬"
                       }
                     ]
                   },
@@ -669,7 +669,7 @@
                             "winner-caption": "নন-ফিকশন"
                           },
                           {
-                            "h3": "Shivraj Singh Chouhan"
+                            "h3": "শিবরাজ সিং চৌহান"
                           }
                         ]
                       }
@@ -685,7 +685,7 @@
                         "result-label": "The Second Orbit"
                       },
                       {
-                        "winner-badge": "June 2026"
+                        "winner-badge": "জুন ২০২৬"
                       }
                     ]
                   },
@@ -700,7 +700,7 @@
                             "winner-caption": "স্মৃতিকথা"
                           },
                           {
-                            "h3": "ACM Amar Preet Singh"
+                            "h3": "এসিএম অমর প্রীত সিং"
                           }
                         ]
                       }
@@ -716,7 +716,7 @@
                         "result-label": "Chola Tigers"
                       },
                       {
-                        "winner-badge": "Sept 2025"
+                        "winner-badge": "সেপ্টেম্বর ২০২৫"
                       }
                     ]
                   },
@@ -731,7 +731,7 @@
                             "winner-caption": "ঐতিহাসিক উপন্যাস"
                           },
                           {
-                            "h3": "Amish Tripathi"
+                            "h3": "অমীশ ত্রিপাঠী"
                           }
                         ]
                       }
@@ -747,7 +747,7 @@
                         "result-label": "Mother Mary Comes to Me"
                       },
                       {
-                        "winner-badge": "Sept 2025"
+                        "winner-badge": "সেপ্টেম্বর ২০২৫"
                       }
                     ]
                   },
@@ -762,7 +762,7 @@
                             "winner-caption": "স্মৃতিকথা / গদ্য"
                           },
                           {
-                            "h3": "Arundhati Roy"
+                            "h3": "অরুন্ধতী রায়"
                           }
                         ]
                       }
@@ -778,7 +778,7 @@
                         "result-label": "Operation Sindoor"
                       },
                       {
-                        "winner-badge": "Sept 2025"
+                        "winner-badge": "সেপ্টেম্বর ২০২৫"
                       }
                     ]
                   },
@@ -793,7 +793,7 @@
                             "winner-caption": "সামরিক"
                           },
                           {
-                            "h3": "Lt Gen K.J.S. Dhillon (Retd.)"
+                            "h3": "লে. জেন. কে.জে.এস. ধিলন (অব.)"
                           }
                         ]
                       }
@@ -809,7 +809,7 @@
                         "result-label": "M S Swaminathan: The Man Who Fed India"
                       },
                       {
-                        "winner-badge": "Sept 2025"
+                        "winner-badge": "সেপ্টেম্বর ২০২৫"
                       }
                     ]
                   },
@@ -824,7 +824,7 @@
                             "winner-caption": "জীবনী"
                           },
                           {
-                            "h3": "Priyambada Jayakumar"
+                            "h3": "প্রিয়ম্বদা জয়কুমার"
                           }
                         ]
                       }
@@ -840,7 +840,7 @@
                         "result-label": "How India Scaled Mt G20"
                       },
                       {
-                        "winner-badge": "Jan 2025"
+                        "winner-badge": "জানুয়ারি ২০২৫"
                       }
                     ]
                   },
@@ -855,7 +855,7 @@
                             "winner-caption": "কূটনীতি"
                           },
                           {
-                            "h3": "Amitabh Kant"
+                            "h3": "অমিতাভ কান্ত"
                           }
                         ]
                       }
@@ -871,7 +871,7 @@
                         "result-label": "Wild Fictions"
                       },
                       {
-                        "winner-badge": "Jan 2025"
+                        "winner-badge": "জানুয়ারি ২০২৫"
                       }
                     ]
                   },
@@ -886,7 +886,7 @@
                             "winner-caption": "প্রবন্ধ"
                           },
                           {
-                            "h3": "Amitav Ghosh"
+                            "h3": "অমিতাভ ঘোষ"
                           }
                         ]
                       }
@@ -939,7 +939,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Yáng Shuāng-zǐ (tr. Lin King)"
+                            "winner-caption": "ইয়াং শুয়াং-জি (অনু. লিন কিং)"
                           },
                           {
                             "h3": "Taiwan Travelogue"
@@ -958,7 +958,7 @@
                         "result-label": "International Booker Prize"
                       },
                       {
-                        "winner-badge": "2025"
+                        "winner-badge": "২০২৫"
                       }
                     ]
                   },
@@ -970,7 +970,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Banu Mushtaq (tr. Deepa Bhasthi)"
+                            "winner-caption": "বানু মুশতাক (অনু. দীপা ভাস্তি)"
                           },
                           {
                             "h3": "Heart Lamp"
@@ -989,7 +989,7 @@
                         "result-label": "Booker Prize"
                       },
                       {
-                        "winner-badge": "2025"
+                        "winner-badge": "২০২৫"
                       }
                     ]
                   },
@@ -1001,7 +1001,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "David Szalay"
+                            "winner-caption": "ডেভিড সালায়"
                           },
                           {
                             "h3": "Flesh"
@@ -1032,10 +1032,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Laureate (Canada)"
+                            "winner-caption": "বিজয়ী (কানাডা)"
                           },
                           {
-                            "h3": "Anne Carson"
+                            "h3": "অ্যান কার্সন"
                           }
                         ]
                       }
@@ -1051,7 +1051,7 @@
                         "result-label": "Sahitya Akademi (English)"
                       },
                       {
-                        "winner-badge": "2025"
+                        "winner-badge": "২০২৫"
                       }
                     ]
                   },
@@ -1063,7 +1063,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Navtej Sarna"
+                            "winner-caption": "নবতেজ সারনা"
                           },
                           {
                             "h3": "Crimson Spring"
@@ -1082,7 +1082,7 @@
                         "result-label": "Sahitya Akademi (Hindi)"
                       },
                       {
-                        "winner-badge": "2025"
+                        "winner-badge": "২০২৫"
                       }
                     ]
                   },
@@ -1094,7 +1094,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Mamta Kalia"
+                            "winner-caption": "মমতা কালিয়া"
                           },
                           {
                             "h3": "Jeete Jee Allahabad"
@@ -1113,7 +1113,7 @@
                         "result-label": "60th Jnanpith Award"
                       },
                       {
-                        "winner-badge": "For 2025"
+                        "winner-badge": "২০২৫-এর জন্য"
                       }
                     ]
                   },
@@ -1125,10 +1125,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Tamil Literature"
+                            "winner-caption": "তামিল সাহিত্য"
                           },
                           {
-                            "h3": "R. Vairamuthu"
+                            "h3": "আর. বৈরামুথু"
                           }
                         ]
                       }
@@ -1156,7 +1156,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Daniel Kraus"
+                            "winner-caption": "ড্যানিয়েল ক্রাউস"
                           },
                           {
                             "h3": "Angel Down"
@@ -1197,10 +1197,10 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Mahatma Gandhi"
+                        "result-label": "মহাত্মা গান্ধী"
                       },
                       {
-                        "winner-badge": "Freedom Fighter"
+                        "winner-badge": "মুক্তিসংগ্রামী"
                       }
                     ]
                   },
@@ -1212,7 +1212,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Gujarati Original"
+                            "winner-caption": "মূল গুজরাতি"
                           },
                           {
                             "h3": "The Story of My Experiments with Truth"
@@ -1228,10 +1228,10 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Jawaharlal Nehru"
+                        "result-label": "জওহরলাল নেহরু"
                       },
                       {
-                        "winner-badge": "Freedom Fighter"
+                        "winner-badge": "মুক্তিসংগ্রামী"
                       }
                     ]
                   },
@@ -1243,7 +1243,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "1936"
+                            "winner-caption": "১৯৩৬"
                           },
                           {
                             "h3": "An Autobiography (Toward Freedom)"
@@ -1259,10 +1259,10 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Subhas Chandra Bose"
+                        "result-label": "সুভাষচন্দ্র বসু"
                       },
                       {
-                        "winner-badge": "Freedom Fighter"
+                        "winner-badge": "মুক্তিসংগ্রামী"
                       }
                     ]
                   },
@@ -1274,7 +1274,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Unfinished"
+                            "winner-caption": "অসমাপ্ত"
                           },
                           {
                             "h3": "An Indian Pilgrim"
@@ -1290,10 +1290,10 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Dr. Rajendra Prasad"
+                        "result-label": "ড. রাজেন্দ্র প্রসাদ"
                       },
                       {
-                        "winner-badge": "Freedom Fighter"
+                        "winner-badge": "মুক্তিসংগ্রামী"
                       }
                     ]
                   },
@@ -1321,10 +1321,10 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Dr. B.R. Ambedkar"
+                        "result-label": "ড. বি.আর. আম্বেদকর"
                       },
                       {
-                        "winner-badge": "Freedom Fighter"
+                        "winner-badge": "মুক্তিসংগ্রামী"
                       }
                     ]
                   },
@@ -1336,7 +1336,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Autobiographical Notes"
+                            "winner-caption": "আত্মজীবনীমূলক নোট"
                           },
                           {
                             "h3": "Waiting for a Visa"
@@ -1352,10 +1352,10 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Dr. A.P.J. Abdul Kalam"
+                        "result-label": "ড. এ.পি.জে. আব্দুল কালাম"
                       },
                       {
-                        "winner-badge": "Scientist & President"
+                        "winner-badge": "বিজ্ঞানী ও রাষ্ট্রপতি"
                       }
                     ]
                   },
@@ -1367,7 +1367,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "with Arun Tiwari"
+                            "winner-caption": "অরুণ তিওয়ারির সাথে"
                           },
                           {
                             "h3": "Wings of Fire"
@@ -1383,10 +1383,10 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Verghese Kurien"
+                        "result-label": "ভার্গিস কুরিয়েন"
                       },
                       {
-                        "winner-badge": "White Revolution"
+                        "winner-badge": "শ্বেত বিপ্লব"
                       }
                     ]
                   },
@@ -1414,10 +1414,10 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Sachin Tendulkar"
+                        "result-label": "শচীন তেন্ডুলকর"
                       },
                       {
-                        "winner-badge": "Sports"
+                        "winner-badge": "ক্রীড়া"
                       }
                     ]
                   },
@@ -1429,7 +1429,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Cricket"
+                            "winner-caption": "ক্রিকেট"
                           },
                           {
                             "h3": "Playing It My Way"
@@ -1445,10 +1445,10 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Sourav Ganguly"
+                        "result-label": "সৌরভ গঙ্গোপাধ্যায়"
                       },
                       {
-                        "winner-badge": "Sports"
+                        "winner-badge": "ক্রীড়া"
                       }
                     ]
                   },
@@ -1460,7 +1460,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Cricket"
+                            "winner-caption": "ক্রিকেট"
                           },
                           {
                             "h3": "A Century Is Not Enough"
@@ -1476,10 +1476,10 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Milkha Singh"
+                        "result-label": "মিলখা সিং"
                       },
                       {
-                        "winner-badge": "Sports"
+                        "winner-badge": "ক্রীড়া"
                       }
                     ]
                   },
@@ -1491,7 +1491,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "with Sonia Sanwalka"
+                            "winner-caption": "সোনিয়া সানওয়াল্কার সাথে"
                           },
                           {
                             "h3": "The Race of My Life"
@@ -1507,10 +1507,10 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Mary Kom"
+                        "result-label": "মেরি কম"
                       },
                       {
-                        "winner-badge": "Sports"
+                        "winner-badge": "ক্রীড়া"
                       }
                     ]
                   },
@@ -1522,7 +1522,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Boxing"
+                            "winner-caption": "বক্সিং"
                           },
                           {
                             "h3": "Unbreakable"
@@ -1538,10 +1538,10 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Saina Nehwal & P.V. Sindhu"
+                        "result-label": "সাইনা নেহওয়াল ও পি.ভি. সিন্ধু"
                       },
                       {
-                        "winner-badge": "Sports"
+                        "winner-badge": "ক্রীড়া"
                       }
                     ]
                   },
@@ -1553,7 +1553,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Badminton"
+                            "winner-caption": "ব্যাডমিন্টন"
                           },
                           {
                             "h3": "Playing to Win & Shuttler's Flick"
@@ -1569,10 +1569,10 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Nirad C. Chaudhuri"
+                        "result-label": "নীরদ সি. চৌধুরী"
                       },
                       {
-                        "winner-badge": "Literature"
+                        "winner-badge": "সাহিত্য"
                       }
                     ]
                   },
@@ -1584,7 +1584,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "1951"
+                            "winner-caption": "১৯৫১"
                           },
                           {
                             "h3": "The Autobiography of an Unknown Indian"
@@ -1600,10 +1600,10 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Dev Anand"
+                        "result-label": "দেব আনন্দ"
                       },
                       {
-                        "winner-badge": "Cinema"
+                        "winner-badge": "চলচ্চিত্র"
                       }
                     ]
                   },
@@ -1615,7 +1615,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "2007"
+                            "winner-caption": "২০০৭"
                           },
                           {
                             "h3": "Romancing with Life"
@@ -1659,7 +1659,7 @@
                         "result-label": "Srimad Bhagavad Gita"
                       },
                       {
-                        "winner-badge": "Itihasa / Epic"
+                        "winner-badge": "ইতিহাস / মহাকাব্য"
                       }
                     ]
                   },
@@ -1671,10 +1671,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Part of Mahabharata (Bhishma Parva)"
+                            "winner-caption": "মহাভারতের অংশ (ভীষ্ম পর্ব)"
                           },
                           {
-                            "h3": "Vedavyasa"
+                            "h3": "বেদব্যাস"
                           }
                         ]
                       }
@@ -1690,7 +1690,7 @@
                         "result-label": "Srimad Bhagavatam (Bhagavata Purana)"
                       },
                       {
-                        "winner-badge": "Purana"
+                        "winner-badge": "পুরাণ"
                       }
                     ]
                   },
@@ -1702,10 +1702,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "18,000 Verses, Krishna Bhakti"
+                            "winner-caption": "১৮,০০০ শ্লোক, কৃষ্ণভক্তি"
                           },
                           {
-                            "h3": "Vedavyasa"
+                            "h3": "বেদব্যাস"
                           }
                         ]
                       }
@@ -1721,7 +1721,7 @@
                         "result-label": "Mahabharata"
                       },
                       {
-                        "winner-badge": "Itihasa / Epic"
+                        "winner-badge": "ইতিহাস / মহাকাব্য"
                       }
                     ]
                   },
@@ -1733,10 +1733,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Longest Epic Poem"
+                            "winner-caption": "দীর্ঘতম মহাকাব্য"
                           },
                           {
-                            "h3": "Vedavyasa"
+                            "h3": "বেদব্যাস"
                           }
                         ]
                       }
@@ -1752,7 +1752,7 @@
                         "result-label": "Ramayana (Adi Kavya)"
                       },
                       {
-                        "winner-badge": "Itihasa / Epic"
+                        "winner-badge": "ইতিহাস / মহাকাব্য"
                       }
                     ]
                   },
@@ -1764,10 +1764,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Sanskrit Epic"
+                            "winner-caption": "সংস্কৃত মহাকাব্য"
                           },
                           {
-                            "h3": "Maharshi Valmiki"
+                            "h3": "মহর্ষি বাল্মীকি"
                           }
                         ]
                       }
@@ -1783,7 +1783,7 @@
                         "result-label": "Krittibasi Ramayan"
                       },
                       {
-                        "winner-badge": "Bengali Epic"
+                        "winner-badge": "বাংলা মহাকাব্য"
                       }
                     ]
                   },
@@ -1795,10 +1795,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "15th C. Bengali Adaptation"
+                            "winner-caption": "১৫শ শতকের বাংলা রূপান্তর"
                           },
                           {
-                            "h3": "Krittibas Ojha"
+                            "h3": "কৃত্তিবাস ওঝা"
                           }
                         ]
                       }
@@ -1814,7 +1814,7 @@
                         "result-label": "Bengali Mahabharata"
                       },
                       {
-                        "winner-badge": "Bengali Epic"
+                        "winner-badge": "বাংলা মহাকাব্য"
                       }
                     ]
                   },
@@ -1826,10 +1826,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Medieval Bengali Adaptation"
+                            "winner-caption": "মধ্যযুগীয় বাংলা রূপান্তর"
                           },
                           {
-                            "h3": "Kashiram Das"
+                            "h3": "কাশীরাম দাস"
                           }
                         ]
                       }
@@ -1845,7 +1845,7 @@
                         "result-label": "Chaitanya Charitamrita"
                       },
                       {
-                        "winner-badge": "Bhakti / Bengali"
+                        "winner-badge": "ভক্তি / বাংলা"
                       }
                     ]
                   },
@@ -1857,10 +1857,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Biography of Sri Chaitanya"
+                            "winner-caption": "শ্রীচৈতন্যের জীবনী"
                           },
                           {
-                            "h3": "Krishnadasa Kaviraja"
+                            "h3": "কৃষ্ণদাস কবিরাজ"
                           }
                         ]
                       }
@@ -1876,7 +1876,7 @@
                         "result-label": "Chaitanya Bhagavata"
                       },
                       {
-                        "winner-badge": "Bhakti / Bengali"
+                        "winner-badge": "ভক্তি / বাংলা"
                       }
                     ]
                   },
@@ -1888,10 +1888,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Earliest Bengali Biography"
+                            "winner-caption": "প্রাচীনতম বাংলা জীবনী"
                           },
                           {
-                            "h3": "Vrindavana Dasa Thakura"
+                            "h3": "বৃন্দাবন দাস ঠাকুর"
                           }
                         ]
                       }
@@ -1907,7 +1907,7 @@
                         "result-label": "Gita Govinda"
                       },
                       {
-                        "winner-badge": "12th C."
+                        "winner-badge": "১২শ শতক"
                       }
                     ]
                   },
@@ -1919,10 +1919,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Sanskrit Lyrical Poem"
+                            "winner-caption": "সংস্কৃত গীতিকাব্য"
                           },
                           {
-                            "h3": "Jayadeva"
+                            "h3": "জয়দেব"
                           }
                         ]
                       }
@@ -1938,7 +1938,7 @@
                         "result-label": "Manusmriti"
                       },
                       {
-                        "winner-badge": "Dharmashastra"
+                        "winner-badge": "ধর্মশাস্ত্র"
                       }
                     ]
                   },
@@ -1950,10 +1950,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Ancient Legal Code"
+                            "winner-caption": "প্রাচীন বিধিসংহিতা"
                           },
                           {
-                            "h3": "Manu"
+                            "h3": "মনু"
                           }
                         ]
                       }
@@ -1969,7 +1969,7 @@
                         "result-label": "Charaka Samhita & Sushruta Samhita"
                       },
                       {
-                        "winner-badge": "Medical"
+                        "winner-badge": "চিকিৎসাশাস্ত্র"
                       }
                     ]
                   },
@@ -1981,10 +1981,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Ayurveda & Surgery"
+                            "winner-caption": "আয়ুর্বেদ ও শল্যচিকিৎসা"
                           },
                           {
-                            "h3": "Charaka & Sushruta"
+                            "h3": "চরক ও সুশ্রুত"
                           }
                         ]
                       }
@@ -2000,7 +2000,7 @@
                         "result-label": "Panchatantra & Hitopadesha"
                       },
                       {
-                        "winner-badge": "Fables"
+                        "winner-badge": "নীতিগল্প"
                       }
                     ]
                   },
@@ -2012,10 +2012,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Moral Stories"
+                            "winner-caption": "নৈতিক গল্প"
                           },
                           {
-                            "h3": "Vishnu Sharma & Narayana Pandit"
+                            "h3": "বিষ্ণু শর্মা ও নারায়ণ পণ্ডিত"
                           }
                         ]
                       }
@@ -2031,7 +2031,7 @@
                         "result-label": "Mrichchhakatika"
                       },
                       {
-                        "winner-badge": "Sanskrit Drama"
+                        "winner-badge": "সংস্কৃত নাটক"
                       }
                     ]
                   },
@@ -2043,10 +2043,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "The Little Clay Cart"
+                            "winner-caption": "মৃচ্ছকটিক"
                           },
                           {
-                            "h3": "Shudraka"
+                            "h3": "শূদ্রক"
                           }
                         ]
                       }
@@ -2062,7 +2062,7 @@
                         "result-label": "Kathasaritsagara"
                       },
                       {
-                        "winner-badge": "11th C."
+                        "winner-badge": "১১শ শতক"
                       }
                     ]
                   },
@@ -2074,10 +2074,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Story Anthology"
+                            "winner-caption": "গল্প সংকলন"
                           },
                           {
-                            "h3": "Somadeva"
+                            "h3": "সোমদেব"
                           }
                         ]
                       }
@@ -2093,7 +2093,7 @@
                         "result-label": "Dashakumaracharita"
                       },
                       {
-                        "winner-badge": "Sanskrit Prose"
+                        "winner-badge": "সংস্কৃত গদ্য"
                       }
                     ]
                   },
@@ -2105,10 +2105,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Tales of Ten Princes"
+                            "winner-caption": "দশ রাজপুত্রের কাহিনি"
                           },
                           {
-                            "h3": "Dandin"
+                            "h3": "দণ্ডী"
                           }
                         ]
                       }
@@ -2149,7 +2149,7 @@
                         "result-label": "Arthashastra"
                       },
                       {
-                        "winner-badge": "Mauryan"
+                        "winner-badge": "মৌর্য"
                       }
                     ]
                   },
@@ -2161,10 +2161,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Statecraft & Diplomacy"
+                            "winner-caption": "রাষ্ট্রনীতি ও কূটনীতি"
                           },
                           {
-                            "h3": "Kautilya (Chanakya)"
+                            "h3": "কৌটিল্য (চাণক্য)"
                           }
                         ]
                       }
@@ -2180,7 +2180,7 @@
                         "result-label": "Indica"
                       },
                       {
-                        "winner-badge": "Mauryan"
+                        "winner-badge": "মৌর্য"
                       }
                     ]
                   },
@@ -2192,10 +2192,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Greek Ambassador Account"
+                            "winner-caption": "গ্রিক দূতের বিবরণ"
                           },
                           {
-                            "h3": "Megasthenes"
+                            "h3": "মেগাস্থিনিস"
                           }
                         ]
                       }
@@ -2211,7 +2211,7 @@
                         "result-label": "Rajatarangini"
                       },
                       {
-                        "winner-badge": "12th C."
+                        "winner-badge": "১২শ শতক"
                       }
                     ]
                   },
@@ -2223,10 +2223,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "History of Kashmir"
+                            "winner-caption": "কাশ্মীরের ইতিহাস"
                           },
                           {
-                            "h3": "Kalhana"
+                            "h3": "কলহন"
                           }
                         ]
                       }
@@ -2242,7 +2242,7 @@
                         "result-label": "Harshacharita & Kadambari"
                       },
                       {
-                        "winner-badge": "7th C."
+                        "winner-badge": "৭ম শতক"
                       }
                     ]
                   },
@@ -2254,10 +2254,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Biography & Romance"
+                            "winner-caption": "জীবনী ও প্রণয়কাহিনি"
                           },
                           {
-                            "h3": "Banabhatta"
+                            "h3": "বাণভট্ট"
                           }
                         ]
                       }
@@ -2273,7 +2273,7 @@
                         "result-label": "Mudrarakshasa & Devichandraguptam"
                       },
                       {
-                        "winner-badge": "Gupta"
+                        "winner-badge": "গুপ্ত"
                       }
                     ]
                   },
@@ -2285,10 +2285,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Political Sanskrit Dramas"
+                            "winner-caption": "রাজনৈতিক সংস্কৃত নাটক"
                           },
                           {
-                            "h3": "Vishakhadatta"
+                            "h3": "বিশাখদত্ত"
                           }
                         ]
                       }
@@ -2304,7 +2304,7 @@
                         "result-label": "Ashtadhyayi & Mahabhasya"
                       },
                       {
-                        "winner-badge": "Ancient"
+                        "winner-badge": "প্রাচীন"
                       }
                     ]
                   },
@@ -2316,10 +2316,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Sanskrit Grammar"
+                            "winner-caption": "সংস্কৃত ব্যাকরণ"
                           },
                           {
-                            "h3": "Panini & Patanjali"
+                            "h3": "পাণিনি ও পতঞ্জলি"
                           }
                         ]
                       }
@@ -2335,7 +2335,7 @@
                         "result-label": "Si-Yu-Ki"
                       },
                       {
-                        "winner-badge": "7th C."
+                        "winner-badge": "৭ম শতক"
                       }
                     ]
                   },
@@ -2347,10 +2347,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Chinese Pilgrim Travelogue"
+                            "winner-caption": "চিনা পরিব্রাজকের ভ্রমণকাহিনি"
                           },
                           {
-                            "h3": "Xuanzang (Hiuen Tsang)"
+                            "h3": "হিউয়েন সাঙ (জুয়ানজাং)"
                           }
                         ]
                       }
@@ -2366,7 +2366,7 @@
                         "result-label": "Buddhacharita"
                       },
                       {
-                        "winner-badge": "Kushana"
+                        "winner-badge": "কুষাণ"
                       }
                     ]
                   },
@@ -2378,10 +2378,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Epic Life of Buddha"
+                            "winner-caption": "বুদ্ধের মহাকাব্যিক জীবনী"
                           },
                           {
-                            "h3": "Ashvaghosha"
+                            "h3": "অশ্বঘোষ"
                           }
                         ]
                       }
@@ -2397,7 +2397,7 @@
                         "result-label": "Malavikagnimitra & Meghaduta"
                       },
                       {
-                        "winner-badge": "Gupta"
+                        "winner-badge": "গুপ্ত"
                       }
                     ]
                   },
@@ -2409,10 +2409,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Sanskrit Play & Kavya"
+                            "winner-caption": "সংস্কৃত নাটক ও কাব্য"
                           },
                           {
-                            "h3": "Kalidasa"
+                            "h3": "কালিদাস"
                           }
                         ]
                       }
@@ -2428,7 +2428,7 @@
                         "result-label": "Silappadikaram & Manimekalai"
                       },
                       {
-                        "winner-badge": "Sangam"
+                        "winner-badge": "সঙ্গম"
                       }
                     ]
                   },
@@ -2440,10 +2440,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Tamil Epics"
+                            "winner-caption": "তামিল মহাকাব্য"
                           },
                           {
-                            "h3": "Ilango Adigal & Sattanar"
+                            "h3": "ইলঙ্গো আদিগল ও সত্তনার"
                           }
                         ]
                       }
@@ -2459,7 +2459,7 @@
                         "result-label": "Fo-Kwo-Ki"
                       },
                       {
-                        "winner-badge": "5th C."
+                        "winner-badge": "৫ম শতক"
                       }
                     ]
                   },
@@ -2471,10 +2471,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Chinese Pilgrim Travelogue (Gupta Era)"
+                            "winner-caption": "চিনা পরিব্রাজকের ভ্রমণকাহিনি (গুপ্ত যুগ)"
                           },
                           {
-                            "h3": "Fa-Hien (Faxian)"
+                            "h3": "ফাহিয়েন"
                           }
                         ]
                       }
@@ -2490,7 +2490,7 @@
                         "result-label": "Abhijnanashakuntalam & Vikramorvashiyam"
                       },
                       {
-                        "winner-badge": "Gupta"
+                        "winner-badge": "গুপ্ত"
                       }
                     ]
                   },
@@ -2502,10 +2502,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Classical Sanskrit Dramas"
+                            "winner-caption": "ধ্রুপদী সংস্কৃত নাটক"
                           },
                           {
-                            "h3": "Kalidasa"
+                            "h3": "কালিদাস"
                           }
                         ]
                       }
@@ -2521,7 +2521,7 @@
                         "result-label": "Nagananda, Ratnavali & Priyadarsika"
                       },
                       {
-                        "winner-badge": "7th C."
+                        "winner-badge": "৭ম শতক"
                       }
                     ]
                   },
@@ -2533,10 +2533,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Sanskrit Plays by Emperor"
+                            "winner-caption": "সম্রাট রচিত সংস্কৃত নাটক"
                           },
                           {
-                            "h3": "Harshavardhana"
+                            "h3": "হর্ষবর্ধন"
                           }
                         ]
                       }
@@ -2552,7 +2552,7 @@
                         "result-label": "Uttararamacharita & Malatimadhava"
                       },
                       {
-                        "winner-badge": "8th C."
+                        "winner-badge": "৮ম শতক"
                       }
                     ]
                   },
@@ -2564,10 +2564,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Sanskrit Plays"
+                            "winner-caption": "সংস্কৃত নাটক"
                           },
                           {
-                            "h3": "Bhavabhuti"
+                            "h3": "ভবভূতি"
                           }
                         ]
                       }
@@ -2583,7 +2583,7 @@
                         "result-label": "Kamasutra"
                       },
                       {
-                        "winner-badge": "Ancient"
+                        "winner-badge": "প্রাচীন"
                       }
                     ]
                   },
@@ -2595,10 +2595,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Sanskrit Treatise"
+                            "winner-caption": "সংস্কৃত শাস্ত্রগ্রন্থ"
                           },
                           {
-                            "h3": "Vatsyayana"
+                            "h3": "বাৎস্যায়ন"
                           }
                         ]
                       }
@@ -2614,7 +2614,7 @@
                         "result-label": "Yoga Sutras"
                       },
                       {
-                        "winner-badge": "Ancient"
+                        "winner-badge": "প্রাচীন"
                       }
                     ]
                   },
@@ -2626,10 +2626,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Classical Philosophy"
+                            "winner-caption": "ধ্রুপদী দর্শন"
                           },
                           {
-                            "h3": "Patanjali"
+                            "h3": "পতঞ্জলি"
                           }
                         ]
                       }
@@ -2645,7 +2645,7 @@
                         "result-label": "Milinda Panha"
                       },
                       {
-                        "winner-badge": "Indo-Greek"
+                        "winner-badge": "ইন্দো-গ্রিক"
                       }
                     ]
                   },
@@ -2657,10 +2657,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Buddhist Dialogue"
+                            "winner-caption": "বৌদ্ধ সংলাপ"
                           },
                           {
-                            "h3": "Nagasena"
+                            "h3": "নাগসেন"
                           }
                         ]
                       }
@@ -2676,7 +2676,7 @@
                         "result-label": "Tirukkural"
                       },
                       {
-                        "winner-badge": "Sangam"
+                        "winner-badge": "সঙ্গম"
                       }
                     ]
                   },
@@ -2688,10 +2688,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Classic Tamil Ethics"
+                            "winner-caption": "ধ্রুপদী তামিল নীতিশাস্ত্র"
                           },
                           {
-                            "h3": "Tiruvalluvar"
+                            "h3": "তিরুবল্লুবর"
                           }
                         ]
                       }
@@ -2707,7 +2707,7 @@
                         "result-label": "Tolkappiyam"
                       },
                       {
-                        "winner-badge": "Sangam"
+                        "winner-badge": "সঙ্গম"
                       }
                     ]
                   },
@@ -2719,10 +2719,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Tamil Grammar & Poetics"
+                            "winner-caption": "তামিল ব্যাকরণ ও কাব্যতত্ত্ব"
                           },
                           {
-                            "h3": "Tolkappiyar"
+                            "h3": "তোলকাপ্পিয়ার"
                           }
                         ]
                       }
@@ -2738,7 +2738,7 @@
                         "result-label": "Vikramankadevacharita"
                       },
                       {
-                        "winner-badge": "11th C."
+                        "winner-badge": "১১শ শতক"
                       }
                     ]
                   },
@@ -2750,10 +2750,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Chalukya Royal Biography"
+                            "winner-caption": "চালুক্য রাজজীবনী"
                           },
                           {
-                            "h3": "Bilhana"
+                            "h3": "বিলহন"
                           }
                         ]
                       }
@@ -2769,7 +2769,7 @@
                         "result-label": "Ramacharitam"
                       },
                       {
-                        "winner-badge": "Pala / Bengal"
+                        "winner-badge": "পাল / বাংলা"
                       }
                     ]
                   },
@@ -2781,10 +2781,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Dual-meaning History of Ramapala"
+                            "winner-caption": "রামপালের দ্ব্যর্থক ইতিহাস"
                           },
                           {
-                            "h3": "Sandhyakar Nandi"
+                            "h3": "সন্ধ্যাকর নন্দী"
                           }
                         ]
                       }
@@ -2825,7 +2825,7 @@
                         "result-label": "Kitab-ul-Hind"
                       },
                       {
-                        "winner-badge": "11th C."
+                        "winner-badge": "১১শ শতক"
                       }
                     ]
                   },
@@ -2837,10 +2837,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Indian Sciences & Society"
+                            "winner-caption": "ভারতীয় বিজ্ঞান ও সমাজ"
                           },
                           {
-                            "h3": "Al-Biruni"
+                            "h3": "আল-বিরুনি"
                           }
                         ]
                       }
@@ -2856,7 +2856,7 @@
                         "result-label": "Tabaqat-i-Nasiri"
                       },
                       {
-                        "winner-badge": "Sultanate"
+                        "winner-badge": "সুলতানাত"
                       }
                     ]
                   },
@@ -2868,10 +2868,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Dynastic History"
+                            "winner-caption": "বংশানুক্রমিক ইতিহাস"
                           },
                           {
-                            "h3": "Minhaj-i-Siraj"
+                            "h3": "মিনহাজ-ই-সিরাজ"
                           }
                         ]
                       }
@@ -2887,7 +2887,7 @@
                         "result-label": "Tarikh-i-Firuzshahi"
                       },
                       {
-                        "winner-badge": "Sultanate"
+                        "winner-badge": "সুলতানাত"
                       }
                     ]
                   },
@@ -2899,10 +2899,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Political History"
+                            "winner-caption": "রাজনৈতিক ইতিহাস"
                           },
                           {
-                            "h3": "Ziauddin Barani"
+                            "h3": "জিয়াউদ্দিন বার্নি"
                           }
                         ]
                       }
@@ -2918,7 +2918,7 @@
                         "result-label": "Khazain-ul-Futuh & Tughlaqnama"
                       },
                       {
-                        "winner-badge": "Sultanate"
+                        "winner-badge": "সুলতানাত"
                       }
                     ]
                   },
@@ -2930,10 +2930,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Chronicles"
+                            "winner-caption": "ইতিবৃত্ত"
                           },
                           {
-                            "h3": "Amir Khusrau"
+                            "h3": "আমির খসরু"
                           }
                         ]
                       }
@@ -2949,7 +2949,7 @@
                         "result-label": "Rihla (Safarnama)"
                       },
                       {
-                        "winner-badge": "14th C."
+                        "winner-badge": "১৪শ শতক"
                       }
                     ]
                   },
@@ -2961,10 +2961,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Moroccan Travelogue"
+                            "winner-caption": "মরক্কোীয় ভ্রমণকাহিনি"
                           },
                           {
-                            "h3": "Ibn Battuta"
+                            "h3": "ইবনে বতুতা"
                           }
                         ]
                       }
@@ -2980,7 +2980,7 @@
                         "result-label": "Baburnama (Tuzk-i-Baburi)"
                       },
                       {
-                        "winner-badge": "Mughal"
+                        "winner-badge": "মুঘল"
                       }
                     ]
                   },
@@ -2992,10 +2992,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Chagatai Turkic Memoir"
+                            "winner-caption": "চাগাতাই তুর্কি স্মৃতিকথা"
                           },
                           {
-                            "h3": "Babur"
+                            "h3": "বাবর"
                           }
                         ]
                       }
@@ -3011,7 +3011,7 @@
                         "result-label": "Humayunnama"
                       },
                       {
-                        "winner-badge": "Mughal"
+                        "winner-badge": "মুঘল"
                       }
                     ]
                   },
@@ -3026,7 +3026,7 @@
                             "winner-caption": "স্মৃতিকথা"
                           },
                           {
-                            "h3": "Gulbadan Begum"
+                            "h3": "গুলবদন বেগম"
                           }
                         ]
                       }
@@ -3042,7 +3042,7 @@
                         "result-label": "Akbarnama & Ain-i-Akbari"
                       },
                       {
-                        "winner-badge": "Mughal"
+                        "winner-badge": "মুঘল"
                       }
                     ]
                   },
@@ -3054,10 +3054,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Official Chronicle"
+                            "winner-caption": "রাষ্ট্রীয় ইতিবৃত্ত"
                           },
                           {
-                            "h3": "Abul Fazl"
+                            "h3": "আবুল ফজল"
                           }
                         ]
                       }
@@ -3073,7 +3073,7 @@
                         "result-label": "Tuzk-i-Jahangiri"
                       },
                       {
-                        "winner-badge": "Mughal"
+                        "winner-badge": "মুঘল"
                       }
                     ]
                   },
@@ -3085,10 +3085,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Emperor's Memoir"
+                            "winner-caption": "সম্রাটের স্মৃতিকথা"
                           },
                           {
-                            "h3": "Jahangir"
+                            "h3": "জাহাঙ্গির"
                           }
                         ]
                       }
@@ -3104,7 +3104,7 @@
                         "result-label": "Padshahnama"
                       },
                       {
-                        "winner-badge": "Mughal"
+                        "winner-badge": "মুঘল"
                       }
                     ]
                   },
@@ -3116,10 +3116,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Shah Jahan's Reign"
+                            "winner-caption": "শাহজাহানের রাজত্বকাল"
                           },
                           {
-                            "h3": "Abdul Hamid Lahori"
+                            "h3": "আবদুল হামিদ লাহোরি"
                           }
                         ]
                       }
@@ -3135,7 +3135,7 @@
                         "result-label": "Amuktamalyada"
                       },
                       {
-                        "winner-badge": "Vijayanagara"
+                        "winner-badge": "বিজয়নগর"
                       }
                     ]
                   },
@@ -3147,10 +3147,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Telugu Statecraft"
+                            "winner-caption": "তেলুগু রাষ্ট্রনীতি"
                           },
                           {
-                            "h3": "Krishnadevaraya"
+                            "h3": "কৃষ্ণদেবরায়"
                           }
                         ]
                       }
@@ -3166,7 +3166,7 @@
                         "result-label": "Padmavat & Ramcharitmanas"
                       },
                       {
-                        "winner-badge": "Bhakti/Sufi"
+                        "winner-badge": "ভক্তি / সুফি"
                       }
                     ]
                   },
@@ -3178,10 +3178,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Devotional Epics"
+                            "winner-caption": "ভক্তিমূলক মহাকাব্য"
                           },
                           {
-                            "h3": "Malik M. Jayasi & Tulsidas"
+                            "h3": "মালিক এম. জয়সী ও তুলসীদাস"
                           }
                         ]
                       }
@@ -3197,7 +3197,7 @@
                         "result-label": "Shahnama"
                       },
                       {
-                        "winner-badge": "10th–11th C."
+                        "winner-badge": "১০ম–১১শ শতক"
                       }
                     ]
                   },
@@ -3209,10 +3209,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Persian Epic (Mahmud of Ghazni Era)"
+                            "winner-caption": "ফারসি মহাকাব্য (সুলতান মাহমুদের যুগ)"
                           },
                           {
-                            "h3": "Firdausi"
+                            "h3": "ফিরদৌসী"
                           }
                         ]
                       }
@@ -3228,7 +3228,7 @@
                         "result-label": "Kitab-ul-Yamini"
                       },
                       {
-                        "winner-badge": "11th C."
+                        "winner-badge": "১১শ শতক"
                       }
                     ]
                   },
@@ -3240,10 +3240,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Chronicle of Mahmud of Ghazni"
+                            "winner-caption": "সুলতান মাহমুদের ইতিবৃত্ত"
                           },
                           {
-                            "h3": "Utbi"
+                            "h3": "উতবি"
                           }
                         ]
                       }
@@ -3259,7 +3259,7 @@
                         "result-label": "Tabaqat-i-Akbari"
                       },
                       {
-                        "winner-badge": "Mughal"
+                        "winner-badge": "মুঘল"
                       }
                     ]
                   },
@@ -3271,10 +3271,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Chronicle of Akbar's Reign"
+                            "winner-caption": "আকবরের রাজত্বকালের ইতিবৃত্ত"
                           },
                           {
-                            "h3": "Nizamuddin Ahmad"
+                            "h3": "নিজামুদ্দিন আহমদ"
                           }
                         ]
                       }
@@ -3290,7 +3290,7 @@
                         "result-label": "Tarikh-i-Firishta"
                       },
                       {
-                        "winner-badge": "17th C."
+                        "winner-badge": "১৭শ শতক"
                       }
                     ]
                   },
@@ -3302,10 +3302,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Comprehensive Deccan & Indian History"
+                            "winner-caption": "দাক্ষিণাত্য ও ভারতের সামগ্রিক ইতিহাস"
                           },
                           {
-                            "h3": "Muhammad Qasim Hindu Shah (Firishta)"
+                            "h3": "মুহাম্মদ কাসিম হিন্দু শাহ (ফিরিশতা)"
                           }
                         ]
                       }
@@ -3321,7 +3321,7 @@
                         "result-label": "Majma-ul-Bahrain & Sirr-i-Akbar"
                       },
                       {
-                        "winner-badge": "Mughal"
+                        "winner-badge": "মুঘল"
                       }
                     ]
                   },
@@ -3333,10 +3333,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Comparative Religion & Upanishads"
+                            "winner-caption": "তুলনামূলক ধর্ম ও উপনিষদ"
                           },
                           {
-                            "h3": "Dara Shikoh"
+                            "h3": "দারা শিকোহ"
                           }
                         ]
                       }
@@ -3352,7 +3352,7 @@
                         "result-label": "Matla-us-Sadain (Vijayanagara Account)"
                       },
                       {
-                        "winner-badge": "15th C."
+                        "winner-badge": "১৫শ শতক"
                       }
                     ]
                   },
@@ -3364,10 +3364,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Persian Ambassador Travelogue"
+                            "winner-caption": "পারসিক দূতের ভ্রমণকাহিনি"
                           },
                           {
-                            "h3": "Abdur Razzaq"
+                            "h3": "আবদুর রাজ্জাক"
                           }
                         ]
                       }
@@ -3408,7 +3408,7 @@
                         "result-label": "Poverty and Un-British Rule in India"
                       },
                       {
-                        "winner-badge": "Economics"
+                        "winner-badge": "অর্থনীতি"
                       }
                     ]
                   },
@@ -3420,10 +3420,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Drain of Wealth Theory"
+                            "winner-caption": "সম্পদ নির্গমন তত্ত্ব"
                           },
                           {
-                            "h3": "Dadabhai Naoroji"
+                            "h3": "দাদাভাই নৌরোজি"
                           }
                         ]
                       }
@@ -3439,7 +3439,7 @@
                         "result-label": "The Indian War of Independence, 1857"
                       },
                       {
-                        "winner-badge": "Nationalist"
+                        "winner-badge": "জাতীয়তাবাদী"
                       }
                     ]
                   },
@@ -3451,10 +3451,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "1857 Revolt"
+                            "winner-caption": "১৮৫৭-এর বিদ্রোহ"
                           },
                           {
-                            "h3": "V.D. Savarkar"
+                            "h3": "ভি.ডি. সাভারকর"
                           }
                         ]
                       }
@@ -3470,7 +3470,7 @@
                         "result-label": "Unhappy India"
                       },
                       {
-                        "winner-badge": "Nationalist"
+                        "winner-badge": "জাতীয়তাবাদী"
                       }
                     ]
                   },
@@ -3482,10 +3482,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Political Critique"
+                            "winner-caption": "রাজনৈতিক সমালোচনা"
                           },
                           {
-                            "h3": "Lala Lajpat Rai"
+                            "h3": "লালা লাজপত রায়"
                           }
                         ]
                       }
@@ -3501,7 +3501,7 @@
                         "result-label": "Gita Rahasya & Arctic Home in the Vedas"
                       },
                       {
-                        "winner-badge": "Nationalist"
+                        "winner-badge": "জাতীয়তাবাদী"
                       }
                     ]
                   },
@@ -3513,10 +3513,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Philosophy"
+                            "winner-caption": "দর্শন"
                           },
                           {
-                            "h3": "Bal Gangadhar Tilak"
+                            "h3": "বাল গঙ্গাধর তিলক"
                           }
                         ]
                       }
@@ -3532,7 +3532,7 @@
                         "result-label": "India Wins Freedom"
                       },
                       {
-                        "winner-badge": "Freedom Era"
+                        "winner-badge": "স্বাধীনতা যুগ"
                       }
                     ]
                   },
@@ -3544,10 +3544,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Memoir / History"
+                            "winner-caption": "স্মৃতিকথা / ইতিহাস"
                           },
                           {
-                            "h3": "Maulana Abul Kalam Azad"
+                            "h3": "মৌলানা আবুল কালাম আজাদ"
                           }
                         ]
                       }
@@ -3563,7 +3563,7 @@
                         "result-label": "The Discovery of India"
                       },
                       {
-                        "winner-badge": "Freedom Era"
+                        "winner-badge": "স্বাধীনতা যুগ"
                       }
                     ]
                   },
@@ -3575,10 +3575,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "History"
+                            "winner-caption": "ইতিহাস"
                           },
                           {
-                            "h3": "Jawaharlal Nehru"
+                            "h3": "জওহরলাল নেহরু"
                           }
                         ]
                       }
@@ -3594,7 +3594,7 @@
                         "result-label": "The Indian Struggle"
                       },
                       {
-                        "winner-badge": "Freedom Era"
+                        "winner-badge": "স্বাধীনতা যুগ"
                       }
                     ]
                   },
@@ -3606,10 +3606,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Semi-autobiographical"
+                            "winner-caption": "অর্ধ-আত্মজীবনীমূলক"
                           },
                           {
-                            "h3": "Subhas Chandra Bose"
+                            "h3": "সুভাষচন্দ্র বসু"
                           }
                         ]
                       }
@@ -3625,7 +3625,7 @@
                         "result-label": "Annihilation of Caste"
                       },
                       {
-                        "winner-badge": "Social Reform"
+                        "winner-badge": "সমাজ সংস্কার"
                       }
                     ]
                   },
@@ -3637,10 +3637,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Manifesto"
+                            "winner-caption": "ইশতেহার"
                           },
                           {
-                            "h3": "Dr. B.R. Ambedkar"
+                            "h3": "ড. বি.আর. আম্বেদকর"
                           }
                         ]
                       }
@@ -3656,7 +3656,7 @@
                         "result-label": "Anandamath & Devi Chaudhurani"
                       },
                       {
-                        "winner-badge": "Bengali Classic"
+                        "winner-badge": "বাংলা ধ্রুপদী"
                       }
                     ]
                   },
@@ -3668,7 +3668,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Nationalist Fiction"
+                            "winner-caption": "জাতীয়তাবাদী কথাসাহিত্য"
                           },
                           {
                             "h3": "Bankim Chandra Chattopadhyay"
@@ -3687,7 +3687,7 @@
                         "result-label": "Gitanjali, Gora & Ghare Baire"
                       },
                       {
-                        "winner-badge": "Bengali Classic"
+                        "winner-badge": "বাংলা ধ্রুপদী"
                       }
                     ]
                   },
@@ -3699,10 +3699,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Nobel Laureate Works"
+                            "winner-caption": "নোবেলজয়ী রচনা"
                           },
                           {
-                            "h3": "Rabindranath Tagore"
+                            "h3": "রবীন্দ্রনাথ ঠাকুর"
                           }
                         ]
                       }
@@ -3718,7 +3718,7 @@
                         "result-label": "The Economic History of India"
                       },
                       {
-                        "winner-badge": "1902–04"
+                        "winner-badge": "১৯০২–০৪"
                       }
                     ]
                   },
@@ -3730,10 +3730,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Colonial Economic Critique"
+                            "winner-caption": "ঔপনিবেশিক অর্থনীতির সমালোচনা"
                           },
                           {
-                            "h3": "Ramesh Chandra Dutt"
+                            "h3": "রমেশচন্দ্র দত্ত"
                           }
                         ]
                       }
@@ -3749,7 +3749,7 @@
                         "result-label": "A Nation in Making"
                       },
                       {
-                        "winner-badge": "1925"
+                        "winner-badge": "১৯২৫"
                       }
                     ]
                   },
@@ -3761,10 +3761,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Political Memoir"
+                            "winner-caption": "রাজনৈতিক স্মৃতিকথা"
                           },
                           {
-                            "h3": "Surendranath Banerjee"
+                            "h3": "সুরেন্দ্রনাথ বন্দ্যোপাধ্যায়"
                           }
                         ]
                       }
@@ -3780,7 +3780,7 @@
                         "result-label": "Nil Darpan"
                       },
                       {
-                        "winner-badge": "1860"
+                        "winner-badge": "১৮৬০"
                       }
                     ]
                   },
@@ -3792,10 +3792,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Bengali Play on Indigo Revolt"
+                            "winner-caption": "নীল বিদ্রোহ বিষয়ক বাংলা নাটক"
                           },
                           {
-                            "h3": "Dinabandhu Mitra"
+                            "h3": "দীনবন্ধু মিত্র"
                           }
                         ]
                       }
@@ -3811,7 +3811,7 @@
                         "result-label": "Hind Swaraj"
                       },
                       {
-                        "winner-badge": "1909"
+                        "winner-badge": "১৯০৯"
                       }
                     ]
                   },
@@ -3823,10 +3823,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Political & Civilizational Dialogue"
+                            "winner-caption": "রাজনৈতিক ও সভ্যতামূলক সংলাপ"
                           },
                           {
-                            "h3": "Mahatma Gandhi"
+                            "h3": "মহাত্মা গান্ধী"
                           }
                         ]
                       }
@@ -3842,7 +3842,7 @@
                         "result-label": "Pather Panchali"
                       },
                       {
-                        "winner-badge": "1929"
+                        "winner-badge": "১৯২৯"
                       }
                     ]
                   },
@@ -3854,10 +3854,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Bengali Literary Classic"
+                            "winner-caption": "বাংলা ধ্রুপদী সাহিত্য"
                           },
                           {
-                            "h3": "Bibhutibhushan Bandyopadhyay"
+                            "h3": "বিভূতিভূষণ বন্দ্যোপাধ্যায়"
                           }
                         ]
                       }
@@ -3898,7 +3898,7 @@
                         "result-label": "Harshacharita"
                       },
                       {
-                        "winner-badge": "Author vs Patron"
+                        "winner-badge": "লেখক বনাম পৃষ্ঠপোষক"
                       }
                     ]
                   },
@@ -3910,10 +3910,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Banabhatta wrote Harshacharita"
+                            "winner-caption": "বাণভট্ট Harshacharita লেখেন"
                           },
                           {
-                            "h3": "Harshavardhana wrote Nagananda, Ratnavali & Priyadarsika"
+                            "h3": "হর্ষবর্ধন Nagananda, Ratnavali ও Priyadarsika লেখেন"
                           }
                         ]
                       }
@@ -3929,7 +3929,7 @@
                         "result-label": "Akbarnama & Ain-i-Akbari"
                       },
                       {
-                        "winner-badge": "3 Volumes"
+                        "winner-badge": "৩ খণ্ড"
                       }
                     ]
                   },
@@ -3941,10 +3941,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Abul Fazl"
+                            "winner-caption": "আবুল ফজল"
                           },
                           {
-                            "h3": "Ain-i-Akbari is the third volume of Akbarnama"
+                            "h3": "Ain-i-Akbari হলো Akbarnama-এর তৃতীয় খণ্ড"
                           }
                         ]
                       }
@@ -3957,10 +3957,10 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "First True History"
+                        "result-label": "প্রথম প্রকৃত ইতিহাস"
                       },
                       {
-                        "winner-badge": "12th Century"
+                        "winner-badge": "দ্বাদশ শতক"
                       }
                     ]
                   },
@@ -3972,10 +3972,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Kashmir Chronicle"
+                            "winner-caption": "কাশ্মীরের ইতিবৃত্ত"
                           },
                           {
-                            "h3": "Kalhana's Rajatarangini"
+                            "h3": "কলহনের Rajatarangini"
                           }
                         ]
                       }
