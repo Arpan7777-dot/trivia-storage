@@ -1,11 +1,11 @@
 {
-  "id": "books-authors-and-autobiographies",
+  "id": "books-authors-and-autobiographies-bn",
   "data": {
     "category": "static, literature, history, current-affairs, bengali",
     "title": "বই, লেখক, আত্মজীবনী ও ঐতিহাসিক গ্রন্থ",
     "description": "২০২৫–২০২৬ সালের উল্লেখযোগ্য বই, সাহিত্য পুরস্কার, বিখ্যাত ভারতীয় আত্মজীবনী, পবিত্র মহাকাব্য/পুরাণ এবং প্রাচীন, মধ্যযুগীয় ও আধুনিক ঐতিহাসিক গ্রন্থের সম্মিলিত নোটস।",
     "techStack": "Static GK",
-    "pubDate": "2026-12-25T20:02:00.000+05:30",
+    "pubDate": "2026-12-25T20:10:00.000+05:30",
     "author": "অর্পণ"
   },
   "flashcards": [
@@ -651,7 +651,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Apnapan"
+                        "result-label": "আপনপন"
                       },
                       {
                         "winner-badge": "মে ২০২৬"
@@ -1097,7 +1097,7 @@
                             "winner-caption": "মমতা কালিয়া"
                           },
                           {
-                            "h3": "Jeete Jee Allahabad"
+                            "h3": "জিতে জি এলাহাবাদ"
                           }
                         ]
                       }
@@ -1308,7 +1308,7 @@
                             "winner-caption": "স্মৃতিকথা"
                           },
                           {
-                            "h3": "Atmakatha"
+                            "h3": "আত্মকথা"
                           }
                         ]
                       }
@@ -1656,7 +1656,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Srimad Bhagavad Gita"
+                        "result-label": "শ্রীমদ্ভগবদগীতা"
                       },
                       {
                         "winner-badge": "ইতিহাস / মহাকাব্য"
@@ -1687,7 +1687,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Srimad Bhagavatam (Bhagavata Purana)"
+                        "result-label": "শ্রীমদ্ভাগবত (ভাগবত পুরাণ)"
                       },
                       {
                         "winner-badge": "পুরাণ"
@@ -1718,7 +1718,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Mahabharata"
+                        "result-label": "মহাভারত"
                       },
                       {
                         "winner-badge": "ইতিহাস / মহাকাব্য"
@@ -1749,7 +1749,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Ramayana (Adi Kavya)"
+                        "result-label": "রামায়ণ (আদিকাব্য)"
                       },
                       {
                         "winner-badge": "ইতিহাস / মহাকাব্য"
@@ -1780,7 +1780,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Krittibasi Ramayan"
+                        "result-label": "কৃত্তিবাসী রামায়ণ"
                       },
                       {
                         "winner-badge": "বাংলা মহাকাব্য"
@@ -1811,7 +1811,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Bengali Mahabharata"
+                        "result-label": "বাংলা মহাভারত"
                       },
                       {
                         "winner-badge": "বাংলা মহাকাব্য"
@@ -1842,7 +1842,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Chaitanya Charitamrita"
+                        "result-label": "চৈতন্য চরিতামৃত"
                       },
                       {
                         "winner-badge": "ভক্তি / বাংলা"
@@ -1873,7 +1873,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Chaitanya Bhagavata"
+                        "result-label": "চৈতন্য ভাগবত"
                       },
                       {
                         "winner-badge": "ভক্তি / বাংলা"
@@ -1904,7 +1904,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Gita Govinda"
+                        "result-label": "গীতগোবিন্দ"
                       },
                       {
                         "winner-badge": "১২শ শতক"
@@ -1935,7 +1935,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Manusmriti"
+                        "result-label": "মনুস্মৃতি"
                       },
                       {
                         "winner-badge": "ধর্মশাস্ত্র"
@@ -1966,7 +1966,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Charaka Samhita & Sushruta Samhita"
+                        "result-label": "চরক সংহিতা ও সুশ্রুত সংহিতা"
                       },
                       {
                         "winner-badge": "চিকিৎসাশাস্ত্র"
@@ -1997,7 +1997,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Panchatantra & Hitopadesha"
+                        "result-label": "পঞ্চতন্ত্র ও হিতোপদেশ"
                       },
                       {
                         "winner-badge": "নীতিগল্প"
@@ -2028,7 +2028,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Mrichchhakatika"
+                        "result-label": "মৃচ্ছকটিক"
                       },
                       {
                         "winner-badge": "সংস্কৃত নাটক"
@@ -2059,7 +2059,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Kathasaritsagara"
+                        "result-label": "কথাসরিৎসাগর"
                       },
                       {
                         "winner-badge": "১১শ শতক"
@@ -2090,7 +2090,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Dashakumaracharita"
+                        "result-label": "দশকুমারচরিত"
                       },
                       {
                         "winner-badge": "সংস্কৃত গদ্য"
@@ -2146,7 +2146,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Arthashastra"
+                        "result-label": "অর্থশাস্ত্র"
                       },
                       {
                         "winner-badge": "মৌর্য"
@@ -2177,7 +2177,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Indica"
+                        "result-label": "ইন্ডিকা"
                       },
                       {
                         "winner-badge": "মৌর্য"
@@ -2208,7 +2208,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Rajatarangini"
+                        "result-label": "রাজতরঙ্গিণী"
                       },
                       {
                         "winner-badge": "১২শ শতক"
@@ -2239,7 +2239,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Harshacharita & Kadambari"
+                        "result-label": "হর্ষচরিত ও কাদম্বরী"
                       },
                       {
                         "winner-badge": "৭ম শতক"
@@ -2270,7 +2270,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Mudrarakshasa & Devichandraguptam"
+                        "result-label": "মুদ্রারাক্ষস ও দেবীচন্দ্রগুপ্তম"
                       },
                       {
                         "winner-badge": "গুপ্ত"
@@ -2301,7 +2301,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Ashtadhyayi & Mahabhasya"
+                        "result-label": "অষ্টাধ্যায়ী ও মহাভাষ্য"
                       },
                       {
                         "winner-badge": "প্রাচীন"
@@ -2332,7 +2332,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Si-Yu-Ki"
+                        "result-label": "সি-ইউ-কি"
                       },
                       {
                         "winner-badge": "৭ম শতক"
@@ -2363,7 +2363,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Buddhacharita"
+                        "result-label": "বুদ্ধচরিত"
                       },
                       {
                         "winner-badge": "কুষাণ"
@@ -2394,7 +2394,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Malavikagnimitra & Meghaduta"
+                        "result-label": "মালবিকাগ্নিমিত্র ও মেঘদূত"
                       },
                       {
                         "winner-badge": "গুপ্ত"
@@ -2425,7 +2425,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Silappadikaram & Manimekalai"
+                        "result-label": "শিলপ্পদিকারম ও মণিমেকলাই"
                       },
                       {
                         "winner-badge": "সঙ্গম"
@@ -2456,7 +2456,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Fo-Kwo-Ki"
+                        "result-label": "ফো-কো-কি"
                       },
                       {
                         "winner-badge": "৫ম শতক"
@@ -2487,7 +2487,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Abhijnanashakuntalam & Vikramorvashiyam"
+                        "result-label": "অভিজ্ঞানশকুন্তলম ও বিক্রমোর্্বশীয়ম"
                       },
                       {
                         "winner-badge": "গুপ্ত"
@@ -2518,7 +2518,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Nagananda, Ratnavali & Priyadarsika"
+                        "result-label": "নাগানন্দ, রত্নাবলী ও প্রিয়দর্শিকা"
                       },
                       {
                         "winner-badge": "৭ম শতক"
@@ -2549,7 +2549,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Uttararamacharita & Malatimadhava"
+                        "result-label": "উত্তররামচরিত ও মালতীমাধব"
                       },
                       {
                         "winner-badge": "৮ম শতক"
@@ -2580,7 +2580,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Kamasutra"
+                        "result-label": "কামসূত্র"
                       },
                       {
                         "winner-badge": "প্রাচীন"
@@ -2611,7 +2611,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Yoga Sutras"
+                        "result-label": "যোগসূত্র"
                       },
                       {
                         "winner-badge": "প্রাচীন"
@@ -2642,7 +2642,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Milinda Panha"
+                        "result-label": "মিলিন্দ পঞ্হ"
                       },
                       {
                         "winner-badge": "ইন্দো-গ্রিক"
@@ -2673,7 +2673,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Tirukkural"
+                        "result-label": "তিরুক্কুরল"
                       },
                       {
                         "winner-badge": "সঙ্গম"
@@ -2704,7 +2704,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Tolkappiyam"
+                        "result-label": "তোলকাপ্পিয়ম"
                       },
                       {
                         "winner-badge": "সঙ্গম"
@@ -2735,7 +2735,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Vikramankadevacharita"
+                        "result-label": "বিক্রমাঙ্কদেবচরিত"
                       },
                       {
                         "winner-badge": "১১শ শতক"
@@ -2766,7 +2766,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Ramacharitam"
+                        "result-label": "রামচরিতম"
                       },
                       {
                         "winner-badge": "পাল / বাংলা"
@@ -2822,7 +2822,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Kitab-ul-Hind"
+                        "result-label": "কিতাব-উল-হিন্দ"
                       },
                       {
                         "winner-badge": "১১শ শতক"
@@ -2853,7 +2853,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Tabaqat-i-Nasiri"
+                        "result-label": "তবকত-ই-নাসিরি"
                       },
                       {
                         "winner-badge": "সুলতানাত"
@@ -2884,7 +2884,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Tarikh-i-Firuzshahi"
+                        "result-label": "তারিখ-ই-ফিরোজশাহী"
                       },
                       {
                         "winner-badge": "সুলতানাত"
@@ -2915,7 +2915,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Khazain-ul-Futuh & Tughlaqnama"
+                        "result-label": "খাজাইন-উল-ফুতুহ ও তুঘলকনামা"
                       },
                       {
                         "winner-badge": "সুলতানাত"
@@ -2946,7 +2946,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Rihla (Safarnama)"
+                        "result-label": "রিহলা (সফরনামা)"
                       },
                       {
                         "winner-badge": "১৪শ শতক"
@@ -2977,7 +2977,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Baburnama (Tuzk-i-Baburi)"
+                        "result-label": "বাবরনামা (তুজক-ই-বাবরি)"
                       },
                       {
                         "winner-badge": "মুঘল"
@@ -3008,7 +3008,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Humayunnama"
+                        "result-label": "হুমায়ুননামা"
                       },
                       {
                         "winner-badge": "মুঘল"
@@ -3039,7 +3039,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Akbarnama & Ain-i-Akbari"
+                        "result-label": "আকবরনামা ও আইন-ই-আকবরি"
                       },
                       {
                         "winner-badge": "মুঘল"
@@ -3070,7 +3070,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Tuzk-i-Jahangiri"
+                        "result-label": "তুজক-ই-জাহাঙ্গিরি"
                       },
                       {
                         "winner-badge": "মুঘল"
@@ -3101,7 +3101,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Padshahnama"
+                        "result-label": "পাদশাহনামা"
                       },
                       {
                         "winner-badge": "মুঘল"
@@ -3132,7 +3132,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Amuktamalyada"
+                        "result-label": "আমুক্তমাল্যদা"
                       },
                       {
                         "winner-badge": "বিজয়নগর"
@@ -3163,7 +3163,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Padmavat & Ramcharitmanas"
+                        "result-label": "পদ্মাবত ও রামচরিতমানস"
                       },
                       {
                         "winner-badge": "ভক্তি / সুফি"
@@ -3194,7 +3194,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Shahnama"
+                        "result-label": "শাহনামা"
                       },
                       {
                         "winner-badge": "১০ম–১১শ শতক"
@@ -3225,7 +3225,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Kitab-ul-Yamini"
+                        "result-label": "কিতাব-উল-ইয়ামিনি"
                       },
                       {
                         "winner-badge": "১১শ শতক"
@@ -3256,7 +3256,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Tabaqat-i-Akbari"
+                        "result-label": "তবকত-ই-আকবরি"
                       },
                       {
                         "winner-badge": "মুঘল"
@@ -3287,7 +3287,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Tarikh-i-Firishta"
+                        "result-label": "তারিখ-ই-ফিরিশতা"
                       },
                       {
                         "winner-badge": "১৭শ শতক"
@@ -3318,7 +3318,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Majma-ul-Bahrain & Sirr-i-Akbar"
+                        "result-label": "মজমা-উল-বাহরাইন ও সির-ই-আকবর"
                       },
                       {
                         "winner-badge": "মুঘল"
@@ -3349,7 +3349,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Matla-us-Sadain (Vijayanagara Account)"
+                        "result-label": "মাতলা-উস-সাদাইন (বিজয়নগর বিবরণ)"
                       },
                       {
                         "winner-badge": "১৫শ শতক"
@@ -3653,7 +3653,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Anandamath & Devi Chaudhurani"
+                        "result-label": "আনন্দমঠ ও দেবী চৌধুরাণী"
                       },
                       {
                         "winner-badge": "বাংলা ধ্রুপদী"
@@ -3671,7 +3671,7 @@
                             "winner-caption": "জাতীয়তাবাদী কথাসাহিত্য"
                           },
                           {
-                            "h3": "Bankim Chandra Chattopadhyay"
+                            "h3": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়"
                           }
                         ]
                       }
@@ -3684,7 +3684,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Gitanjali, Gora & Ghare Baire"
+                        "result-label": "গীতাঞ্জলি, গোরা ও ঘরে বাইরে"
                       },
                       {
                         "winner-badge": "বাংলা ধ্রুপদী"
@@ -3777,7 +3777,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Nil Darpan"
+                        "result-label": "নীল দর্পণ"
                       },
                       {
                         "winner-badge": "১৮৬০"
@@ -3808,7 +3808,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Hind Swaraj"
+                        "result-label": "হিন্দ স্বরাজ"
                       },
                       {
                         "winner-badge": "১৯০৯"
@@ -3839,7 +3839,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Pather Panchali"
+                        "result-label": "পথের পাঁচালী"
                       },
                       {
                         "winner-badge": "১৯২৯"
@@ -3895,7 +3895,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Harshacharita"
+                        "result-label": "হর্ষচরিত"
                       },
                       {
                         "winner-badge": "লেখক বনাম পৃষ্ঠপোষক"
@@ -3910,10 +3910,10 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "বাণভট্ট Harshacharita লেখেন"
+                            "winner-caption": "বাণভট্ট হর্ষচরিত লেখেন"
                           },
                           {
-                            "h3": "হর্ষবর্ধন Nagananda, Ratnavali ও Priyadarsika লেখেন"
+                            "h3": "হর্ষবর্ধন নাগানন্দ, রত্নাবলী ও প্রিয়দর্শিকা লেখেন"
                           }
                         ]
                       }
@@ -3926,7 +3926,7 @@
                   {
                     "result-card-top": [
                       {
-                        "result-label": "Akbarnama & Ain-i-Akbari"
+                        "result-label": "আকবরনামা ও আইন-ই-আকবরি"
                       },
                       {
                         "winner-badge": "৩ খণ্ড"
@@ -3944,7 +3944,7 @@
                             "winner-caption": "আবুল ফজল"
                           },
                           {
-                            "h3": "Ain-i-Akbari হলো Akbarnama-এর তৃতীয় খণ্ড"
+                            "h3": "আইন-ই-আকবরি হলো আকবরনামা-এর তৃতীয় খণ্ড"
                           }
                         ]
                       }
@@ -3975,7 +3975,7 @@
                             "winner-caption": "কাশ্মীরের ইতিবৃত্ত"
                           },
                           {
-                            "h3": "কলহনের Rajatarangini"
+                            "h3": "কলহনের রাজতরঙ্গিণী"
                           }
                         ]
                       }
