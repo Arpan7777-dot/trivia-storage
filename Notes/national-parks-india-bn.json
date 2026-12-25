@@ -1,0 +1,954 @@
+{
+  "id": "national-parks-bn",
+  "data": {
+    "category": "static, geography, environment, bengali",
+    "title": "ভারতের গুরুত্বপূর্ণ জাতীয় উদ্যান",
+    "description": "আইনি পটভূমি, রেকর্ড, পশ্চিমবঙ্গের উদ্যান, রাজ্যভিত্তিক তালিকা, বায়োস্ফিয়ার ও ব্যাঘ্র ওভারল্যাপসহ WBPSC / WBCS নোটস।",
+    "techStack": "Static GK",
+    "pubDate": "2026-12-25T20:18:00.000+05:30",
+    "author": "অর্পণ"
+  },
+  "flashcards": [
+    {
+      "id": "national-parks-bn-fc-1",
+      "front": "Wildlife (Protection) Act, 1972",
+      "back": "ভারতের জাতীয় উদ্যানগুলো কোন আইনের আওতায় ঘোষিত?"
+    },
+    {
+      "id": "national-parks-bn-fc-2",
+      "front": "Jim Corbett National Park (১৯৩৬, উত্তরাখণ্ড)",
+      "back": "ভারতের প্রথম ও প্রাচীনতম জাতীয় উদ্যান কোনটি?"
+    },
+    {
+      "id": "national-parks-bn-fc-3",
+      "front": "Hemis National Park (লাদাখ)",
+      "back": "আয়তনের দিক থেকে ভারতের বৃহত্তম জাতীয় উদ্যান কোনটি?"
+    },
+    {
+      "id": "national-parks-bn-fc-4",
+      "front": "South Button Island National Park",
+      "back": "ভারতের ক্ষুদ্রতম জাতীয় উদ্যান কোনটি?"
+    },
+    {
+      "id": "national-parks-bn-fc-5",
+      "front": "Keibul Lamjao National Park (মণিপুর)",
+      "back": "বিশ্বের একমাত্র ভাসমান জাতীয় উদ্যান কোনটি?"
+    },
+    {
+      "id": "national-parks-bn-fc-6",
+      "front": "Sundarbans National Park",
+      "back": "পশ্চিমবঙ্গের কোন জাতীয় উদ্যান UNESCO বিশ্ব ঐতিহ্য ও রামসার সাইট?"
+    },
+    {
+      "id": "national-parks-bn-fc-7",
+      "front": "Gorumara ও Jaldapara",
+      "back": "ডুয়ার্স অঞ্চলে একশৃঙ্গ গন্ডারের জন্য পরিচিত পশ্চিমবঙ্গের দুটি জাতীয় উদ্যান কোনগুলো?"
+    },
+    {
+      "id": "national-parks-bn-fc-8",
+      "front": "Neora Valley ও Singalila",
+      "back": "Red Panda-র জন্য পরিচিত উত্তরবঙ্গের দুটি জাতীয় উদ্যান কোনগুলো?"
+    },
+    {
+      "id": "national-parks-bn-fc-9",
+      "front": "Gir National Park (গুজরাট)",
+      "back": "এশীয় সিংহের একমাত্র প্রাকৃতিক আবাস কোন জাতীয় উদ্যান?"
+    },
+    {
+      "id": "national-parks-bn-fc-10",
+      "front": "Kuno National Park (মধ্যপ্রদেশ)",
+      "back": "ভারতে চিতা পুনর্বাসন প্রকল্পের সাথে যুক্ত জাতীয় উদ্যান কোনটি?"
+    }
+  ],
+  "body": {
+    "study-content": [
+      {
+        "note-section": [
+          {
+            "note-section-header": [
+              {
+                "section-icon": "🌿"
+              },
+              {
+                "div": [
+                  {
+                    "h2": "ভারতের গুরুত্বপূর্ণ জাতীয় উদ্যান"
+                  },
+                  {
+                    "p": "WBPSC Clerkship / WBCS পরীক্ষার জন্য আইনি পটভূমি, রেকর্ড, পশ্চিমবঙ্গ, রাজ্যভিত্তিক উদ্যান, ইউনেস্কো/রামসার ও ব্যাঘ্র প্রকল্পের পূর্ণাঙ্গ নোটস।"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "fact-grid": [
+              {
+                "fact-card": [
+                  {
+                    "fact-label": "আইন"
+                  },
+                  {
+                    "strong": "১৯৭২"
+                  },
+                  {
+                    "small": "Wildlife Protection Act"
+                  }
+                ]
+              },
+              {
+                "fact-card": [
+                  {
+                    "fact-label": "মডিউল"
+                  },
+                  {
+                    "strong": "৬"
+                  },
+                  {
+                    "small": "রেকর্ড থেকে ওভারল্যাপ"
+                  }
+                ]
+              },
+              {
+                "fact-card": [
+                  {
+                    "fact-label": "ফ্ল্যাশকার্ড"
+                  },
+                  {
+                    "strong": "৪৫"
+                  },
+                  {
+                    "small": "ইউনিক আইডি"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "note-section": [
+          {
+            "note-section-header": [
+              {
+                "section-icon": "🏅"
+              },
+              {
+                "div": [
+                  {
+                    "h2": "রেকর্ড ও বিশেষ শ্রেণিভুক্ত উদ্যান"
+                  },
+                  {
+                    "p": "পরীক্ষায় সবচেয়ে বেশি আসা ওয়ান-লাইনার তথ্য।"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "result-grid": [
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Jim Corbett National Park"
+                      },
+                      {
+                        "winner-badge": "প্রথম (১৯৩৬)"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🐅"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "উত্তরাখণ্ড (পূর্বে Hailey NP)"
+                          },
+                          {
+                            "h3": "১৯৭৩-এ Project Tiger শুরু"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Hemis National Park"
+                      },
+                      {
+                        "winner-badge": "বৃহত্তম"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "❄️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "লাদাখ"
+                          },
+                          {
+                            "h3": "তুষার চিতা (Snow Leopard)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "South Button Island National Park"
+                      },
+                      {
+                        "winner-badge": "ক্ষুদ্রতম"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🏝️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "আন্দামান ও নিকোবর"
+                          },
+                          {
+                            "h3": "সামুদ্রিক দ্বীপ উদ্যান"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Keibul Lamjao National Park"
+                      },
+                      {
+                        "winner-badge": "একমাত্র ভাসমান"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🦌"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "মণিপুর (লোকতাক হ্রদ)"
+                          },
+                          {
+                            "h3": "সাঙ্গাই হরিণ ও ফুমদি"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Marine National Park, Gulf of Kachchh"
+                      },
+                      {
+                        "winner-badge": "প্রথম সামুদ্রিক"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🪸"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "গুজরাট"
+                          },
+                          {
+                            "h3": "প্রবাল প্রাচীর ও সামুদ্রিক জীব"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "note-section": [
+          {
+            "note-section-header": [
+              {
+                "section-icon": "🗺️"
+              },
+              {
+                "div": [
+                  {
+                    "h2": "পশ্চিমবঙ্গের জাতীয় উদ্যান"
+                  },
+                  {
+                    "p": "WBPSC পরীক্ষার জন্য সর্বোচ্চ গুরুত্বের ৬টি উদ্যান।"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "result-grid": [
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Sundarbans National Park"
+                      },
+                      {
+                        "winner-badge": "UNESCO ও রামসার"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🌴"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "দক্ষিণ ২৪ পরগনা"
+                          },
+                          {
+                            "h3": "রয়্যাল বেঙ্গল টাইগার ও ম্যানগ্রোভ"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Buxa National Park"
+                      },
+                      {
+                        "winner-badge": "ব্যাঘ্র প্রকল্প"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🐘"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "আলিপুরদুয়ার (ভুটান সীমান্ত)"
+                          },
+                          {
+                            "h3": "এশীয় হাতি ও চিতাবাঘ"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Gorumara National Park"
+                      },
+                      {
+                        "winner-badge": "ডুয়ার্স"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🦏"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "জলপাইগুড়ি (জলঢাকা নদী)"
+                          },
+                          {
+                            "h3": "একশৃঙ্গ গন্ডার"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Jaldapara National Park"
+                      },
+                      {
+                        "winner-badge": "তোর্সা নদী"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🦏"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "আলিপুরদুয়ার"
+                          },
+                          {
+                            "h3": "একশৃঙ্গ গন্ডার ও সাভানা"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Neora Valley National Park"
+                      },
+                      {
+                        "winner-badge": "পূর্ব হিমালয়"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🐼"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "কালিম্পং"
+                          },
+                          {
+                            "h3": "Red Panda"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Singalila National Park"
+                      },
+                      {
+                        "winner-badge": "দার্জিলিং"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🐻"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "সন্দাকফু অঞ্চল"
+                          },
+                          {
+                            "h3": "Red Panda ও হিমালয়ান ব্ল্যাক বিয়ার"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "note-section": [
+          {
+            "note-section-header": [
+              {
+                "section-icon": "📍"
+              },
+              {
+                "div": [
+                  {
+                    "h2": "অতিরিক্ত রাজ্যভিত্তিক গুরুত্বপূর্ণ উদ্যান"
+                  },
+                  {
+                    "p": "উত্তর-পূর্ব, মধ্য, পশ্চিম ও দক্ষিণ ভারতের বাড়তি তালিকা।"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "result-grid": [
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Kaziranga & Manas National Park"
+                      },
+                      {
+                        "winner-badge": "আসাম"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🦏"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "ব্রহ্মপুত্র উপত্যকা"
+                          },
+                          {
+                            "h3": "একশৃঙ্গ গন্ডার ও বাঘ (UNESCO)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Gir National Park"
+                      },
+                      {
+                        "winner-badge": "গুজরাট"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🦁"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "সৌরাষ্ট্র"
+                          },
+                          {
+                            "h3": "এশীয় সিংহের একমাত্র আবাস"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Kanha, Bandhavgarh & Kuno"
+                      },
+                      {
+                        "winner-badge": "মধ্যপ্রদেশ"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🐆"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "ব্যাঘ্র ও চিতা প্রকল্প"
+                          },
+                          {
+                            "h3": "বারসিঙ্গা, বাঘ ও চিতা পুনর্বাসন"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Keoladeo & Desert National Park"
+                      },
+                      {
+                        "winner-badge": "রাজস্থান"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🦅"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "ভরতপুর ও জয়সলমীর"
+                          },
+                          {
+                            "h3": "পরিযায়ী পাখি ও Great Indian Bustard"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Silent Valley & Eravikulam"
+                      },
+                      {
+                        "winner-badge": "কেরল"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🐒"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "পশ্চিমঘাট"
+                          },
+                          {
+                            "h3": "Lion-tailed macaque ও Nilgiri tahr"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Simlipal & Bhitarkanika"
+                      },
+                      {
+                        "winner-badge": "ওড়িশা"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🐊"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "ময়ূরভঞ্জ ও কেন্দ্রাপাড়া"
+                          },
+                          {
+                            "h3": "কালো বাঘ ও লোনা জলের কুমির"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Khangchendzonga National Park"
+                      },
+                      {
+                        "winner-badge": "সিকিম"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "⛰️"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "মিশ্র UNESCO সাইট"
+                          },
+                          {
+                            "h3": "তুষার চিতা ও হিমালয়ী জীববৈচিত্র্য"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Dachigam National Park"
+                      },
+                      {
+                        "winner-badge": "জম্মু ও কাশ্মীর"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🦌"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "শ্রীনগর"
+                          },
+                          {
+                            "h3": "Hangul (কাশ্মীরি হরিণ)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "note-section": [
+          {
+            "note-section-header": [
+              {
+                "section-icon": "🌐"
+              },
+              {
+                "div": [
+                  {
+                    "h2": "রামসার, বায়োস্ফিয়ার রিজার্ভ ও ব্যাঘ্র ওভারল্যাপ"
+                  },
+                  {
+                    "p": "পরীক্ষায় গুলিয়ে যাওয়া যৌথ সংরক্ষণ এলাকা।"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "result-grid": [
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Gulf of Mannar Marine NP"
+                      },
+                      {
+                        "winner-badge": "তামিলনাড়ু"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🌊"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "বায়োস্ফিয়ার রিজার্ভ"
+                          },
+                          {
+                            "h3": "Dugong (Sea Cow) ও প্রবাল"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Nanda Devi & Valley of Flowers"
+                      },
+                      {
+                        "winner-badge": "উত্তরাখণ্ড"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🌸"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "UNESCO বিশ্ব ঐতিহ্য"
+                          },
+                          {
+                            "h3": "আল্পাইন পুষ্প উপত্যকা"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Namdapha National Park"
+                      },
+                      {
+                        "winner-badge": "অরুণাচল প্রদেশ"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🐱"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "পূর্ব হিমালয়"
+                          },
+                          {
+                            "h3": "চারটি বড় বিড়াল প্রজাতির আবাস"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Bandipur–Nagarhole–Mudumalai–Wayanad"
+                      },
+                      {
+                        "winner-badge": "নীলগিরি বলয়"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🐘"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "কর্ণাটক, তামিলনাড়ু ও কেরল"
+                          },
+                          {
+                            "h3": "বৃহত্তম বাঘ ও হাতি করিডর"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "notes-footer": [
+          {
+            "span": "🌿"
+          },
+          {
+            "p": "ভারতের গুরুত্বপূর্ণ জাতীয় উদ্যানের নোটস সমাপ্ত (WBPSC / WBCS ২০২৬)"
+          }
+        ]
+      }
+    ]
+  }
+}
