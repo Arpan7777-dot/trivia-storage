@@ -1,0 +1,339 @@
+{
+  "id": "books-authors-and-autobiographies",
+  "data": {
+    "category": "static, literature, history, current-affairs",
+    "title": "Books, Authors, Autobiographies & Historical Texts",
+    "description": "Combined study notes covering notable 2025–2026 books, major literary awards, famous Indian autobiographies, sacred epics/Puranas, and Ancient, Medieval & Modern historical books.",
+    "techStack": "Static GK",
+    "pubDate": "2026-12-25T19:43:00.000+05:30",
+    "author": "Arpan"
+  },
+  "flashcards": [
+    {
+      "id": "books-authors-and-autobiographies-fc-1",
+      "front": "Ram Nath Kovind",
+      "back": "Who authored the 2026 autobiography 'Triumph of the Indian Republic: My Life, My Struggles'?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-2",
+      "front": "Sonia Gandhi",
+      "back": "Who authored the 2026 memoir 'Belonging: A Journey of Love'?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-3",
+      "front": "Dr. Shashi Tharoor",
+      "back": "Who wrote 'The Sage who Reimagined Hinduism: Sree Narayana Guru' (2026)?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-4",
+      "front": "Sudha Murty",
+      "back": "Who authored 'Tides of Time: Bharat's History through Murals in Parliament' (2026)?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-5",
+      "front": "Amish Tripathi",
+      "back": "Who wrote 'Chola Tigers: The Avengers of Somnath' (2025)?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-6",
+      "front": "Arundhati Roy",
+      "back": "Who authored 'Mother Mary Comes to Me' (2025)?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-7",
+      "front": "Amitabh Kant",
+      "back": "Who wrote 'How India Scaled Mt G20' (2025)?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-8",
+      "front": "Taiwan Travelogue by Yáng Shuāng-zǐ (tr. Lin King)",
+      "back": "Which book won the International Booker Prize 2026?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-9",
+      "front": "Heart Lamp by Banu Mushtaq (tr. Deepa Bhasthi)",
+      "back": "Which Kannada book won the International Booker Prize 2025?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-10",
+      "front": "Flesh by David Szalay",
+      "back": "Which novel won the Booker Prize 2025?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-11",
+      "front": "Anne Carson (Canada)",
+      "back": "Who won the Nobel Prize in Literature 2026?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-12",
+      "front": "Crimson Spring by Navtej Sarna",
+      "back": "Which English book won the Sahitya Akademi Award 2025?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-13",
+      "front": "R. Vairamuthu (Tamil)",
+      "back": "Who received the 60th Jnanpith Award (for 2025)?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-14",
+      "front": "The Story of My Experiments with Truth",
+      "back": "What is the title of Mahatma Gandhi's autobiography?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-15",
+      "front": "An Autobiography (Toward Freedom, 1936)",
+      "back": "What is the title of Jawaharlal Nehru's autobiography?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-16",
+      "front": "An Indian Pilgrim",
+      "back": "What is the title of Subhas Chandra Bose's autobiography?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-17",
+      "front": "Wings of Fire",
+      "back": "What is the autobiography of Dr. A.P.J. Abdul Kalam?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-18",
+      "front": "Atmakatha",
+      "back": "What is the title of Dr. Rajendra Prasad's autobiography?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-19",
+      "front": "Waiting for a Visa",
+      "back": "What is the title of Dr. B.R. Ambedkar's autobiographical work?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-20",
+      "front": "Playing It My Way",
+      "back": "What is the title of Sachin Tendulkar's autobiography?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-21",
+      "front": "A Century Is Not Enough",
+      "back": "What is the title of Sourav Ganguly's autobiography?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-22",
+      "front": "Unbreakable",
+      "back": "What is the title of Mary Kom's autobiography?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-23",
+      "front": "The Race of My Life",
+      "back": "What is the title of Milkha Singh's autobiography?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-24",
+      "front": "The Autobiography of an Unknown Indian (1951)",
+      "back": "What is the title of Nirad C. Chaudhuri's autobiography?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-25",
+      "front": "Salman Rushdie (Booker 1981)",
+      "back": "Who authored 'Midnight's Children'?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-26",
+      "front": "Arundhati Roy (Booker 1997)",
+      "back": "Who authored 'The God of Small Things'?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-27",
+      "front": "Aravind Adiga (Booker 2008)",
+      "back": "Who authored 'The White Tiger'?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-28",
+      "front": "Geetanjali Shree (Int'l Booker 2022)",
+      "back": "Who authored 'Tomb of Sand' (Ret Samadhi)?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-29",
+      "front": "Bankim Chandra Chattopadhyay",
+      "back": "Who wrote 'Anandamath' and 'Devi Chaudhurani'?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-30",
+      "front": "Kazi Nazrul Islam",
+      "back": "Who authored the revolutionary poetry collection 'Agnibeena'?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-31",
+      "front": "Kautilya (Chanakya / Vishnugupta)",
+      "back": "Who authored 'Arthashastra'?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-32",
+      "front": "Megasthenes",
+      "back": "Who wrote the Greek account 'Indica' during the Mauryan period?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-33",
+      "front": "Kalhana",
+      "back": "Who authored 'Rajatarangini', the Sanskrit chronicle of Kashmir?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-34",
+      "front": "Banabhatta",
+      "back": "Who wrote 'Harshacharita' and 'Kadambari'?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-35",
+      "front": "Vishakhadatta",
+      "back": "Who authored the Sanskrit political dramas 'Mudrarakshasa' and 'Devichandraguptam'?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-36",
+      "front": "Panini",
+      "back": "Who composed the Sanskrit grammar treatise 'Ashtadhyayi'?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-37",
+      "front": "Xuanzang (Hiuen Tsang)",
+      "back": "Which Chinese pilgrim authored 'Si-Yu-Ki'?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-38",
+      "front": "Ashvaghosha",
+      "back": "Who wrote the epic life of Buddha, 'Buddhacharita'?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-39",
+      "front": "Al-Biruni",
+      "back": "Who authored 'Kitab-ul-Hind' (Tahqiq-i-Hind)?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-40",
+      "front": "Ziauddin Barani",
+      "back": "Who wrote 'Tarikh-i-Firuzshahi' and 'Fatwa-i-Jahandari'?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-41",
+      "front": "Ibn Battuta",
+      "back": "Which Moroccan traveller authored 'Rihla' (Safarnama)?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-42",
+      "front": "Amir Khusrau",
+      "back": "Who wrote 'Khazain-ul-Futuh' and 'Tughlaqnama'?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-43",
+      "front": "Gulbadan Begum",
+      "back": "Who authored 'Humayunnama'?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-44",
+      "front": "Abul Fazl",
+      "back": "Who wrote 'Akbarnama' and 'Ain-i-Akbari'?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-45",
+      "front": "Babur (originally in Chagatai Turkic)",
+      "back": "Who authored 'Baburnama' (Tuzk-i-Baburi)?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-46",
+      "front": "Dadabhai Naoroji",
+      "back": "Who wrote 'Poverty and Un-British Rule in India'?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-47",
+      "front": "Vinayak Damodar Savarkar",
+      "back": "Who authored 'The Indian War of Independence, 1857'?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-48",
+      "front": "Bal Gangadhar Tilak",
+      "back": "Who wrote 'Gita Rahasya' and 'The Arctic Home in the Vedas'?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-49",
+      "front": "Maulana Abul Kalam Azad",
+      "back": "Who authored 'India Wins Freedom' and 'Ghubar-e-Khatir'?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-50",
+      "front": "Lala Lajpat Rai",
+      "back": "Who wrote 'Unhappy India'?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-51",
+      "front": "Vedavyasa",
+      "back": "Who is traditionally credited with composing the 'Srimad Bhagavad Gita' (part of the Mahabharata) and the 'Srimad Bhagavatam' (Bhagavata Purana)?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-52",
+      "front": "Maharshi Valmiki",
+      "back": "Who composed the Sanskrit epic 'Ramayana' (Adi Kavya)?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-53",
+      "front": "Krishnadasa Kaviraja",
+      "back": "Who authored 'Chaitanya Charitamrita' in Bengali?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-54",
+      "front": "Vrindavana Dasa Thakura",
+      "back": "Who wrote 'Chaitanya Bhagavata', the earliest Bengali biography of Sri Chaitanya?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-55",
+      "front": "Krittibas Ojha",
+      "back": "Who composed the Bengali 'Ramayana' (Krittibasi Ramayan)?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-56",
+      "front": "Kashiram Das",
+      "back": "Who composed the Bengali version of the 'Mahabharata'?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-57",
+      "front": "Jayadeva",
+      "back": "Who wrote the 12th-century Sanskrit lyrical poem 'Gita Govinda'?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-58",
+      "front": "Manu",
+      "back": "Who is traditionally attributed with the ancient Sanskrit legal text 'Manusmriti'?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-59",
+      "front": "Sushruta",
+      "back": "Who authored 'Sushruta Samhita', the ancient Sanskrit treatise on surgery?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-60",
+      "front": "Charaka",
+      "back": "Who authored 'Charaka Samhita', the foundational text of Ayurveda?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-61",
+      "front": "Vishnu Sharma",
+      "back": "Who composed the ancient Indian fable collection 'Panchatantra'?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-62",
+      "front": "Narayana Pandit",
+      "back": "Who authored the Sanskrit fable collection 'Hitopadesha'?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-63",
+      "front": "Shudraka",
+      "back": "Who wrote the Sanskrit drama 'Mrichchhakatika' (The Little Clay Cart)?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-64",
+      "front": "Somadeva",
+      "back": "Who composed 'Kathasaritsagara' (Ocean of the Streams of Story)?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-fc-65",
+      "front": "Dandin",
+      "back": "Who authored the Sanskrit prose romance 'Dashakumaracharita'?"
+    }
+  ],
+  "body": "<main class='study-content'><section class='note-section'><header class='note-section-header'><span class='section-icon'>📚</span><div><h2>Books, Authors, Autobiographies &amp; Historical Texts</h2><p>Combined WBPSC / WBCS study notes covering 2025–2026 releases, literary awards, autobiographies, sacred epics/Puranas, and Ancient, Medieval &amp; Modern historical books.</p></div></header><div class='fact-grid'><article class='fact-card'><span class='fact-label'>Modules</span><strong>7</strong><small>Recent to Sacred Epics</small></article><article class='fact-card'><span class='fact-label'>Updated</span><strong>2026</strong><small>Includes 2025–26 Prizes</small></article><article class='fact-card'><span class='fact-label'>Flashcards</span><strong>65</strong><small>Unique IDs</small></article></div></section><section class='note-section'><header class='note-section-header'><span class='section-icon'>🆕</span><div><h2>Notable Recent Books &amp; Authors (2025–2026)</h2><p>High-yield current affairs releases.</p></div></header><div class='result-grid'><article class='result-card'><div class='result-card-top'><span class='result-label'>Triumph of the Indian Republic</span><span class='winner-badge'>Aug 2026</span></div><div class='winner-info'><span class='winner-icon'>📖</span><div><span class='winner-caption'>Autobiography</span><h3>Ram Nath Kovind</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Belonging: A Journey of Love</span><span class='winner-badge'>Nov 2026</span></div><div class='winner-info'><span class='winner-icon'>📖</span><div><span class='winner-caption'>Memoir</span><h3>Sonia Gandhi</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>The Sage who Reimagined Hinduism</span><span class='winner-badge'>Feb 2026</span></div><div class='winner-info'><span class='winner-icon'>📖</span><div><span class='winner-caption'>Biography / Essay</span><h3>Dr. Shashi Tharoor</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Tides of Time</span><span class='winner-badge'>Apr 2026</span></div><div class='winner-info'><span class='winner-icon'>📖</span><div><span class='winner-caption'>Parliament Murals</span><h3>Sudha Murty</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Apnapan</span><span class='winner-badge'>May 2026</span></div><div class='winner-info'><span class='winner-icon'>📖</span><div><span class='winner-caption'>Non-Fiction</span><h3>Shivraj Singh Chouhan</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>The Second Orbit</span><span class='winner-badge'>June 2026</span></div><div class='winner-info'><span class='winner-icon'>📖</span><div><span class='winner-caption'>Memoir</span><h3>ACM Amar Preet Singh</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Chola Tigers</span><span class='winner-badge'>Sept 2025</span></div><div class='winner-info'><span class='winner-icon'>📖</span><div><span class='winner-caption'>Historical Fiction</span><h3>Amish Tripathi</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Mother Mary Comes to Me</span><span class='winner-badge'>Sept 2025</span></div><div class='winner-info'><span class='winner-icon'>📖</span><div><span class='winner-caption'>Memoir / Prose</span><h3>Arundhati Roy</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Operation Sindoor</span><span class='winner-badge'>Sept 2025</span></div><div class='winner-info'><span class='winner-icon'>📖</span><div><span class='winner-caption'>Military</span><h3>Lt Gen K.J.S. Dhillon (Retd.)</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>M S Swaminathan: The Man Who Fed India</span><span class='winner-badge'>Sept 2025</span></div><div class='winner-info'><span class='winner-icon'>📖</span><div><span class='winner-caption'>Biography</span><h3>Priyambada Jayakumar</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>How India Scaled Mt G20</span><span class='winner-badge'>Jan 2025</span></div><div class='winner-info'><span class='winner-icon'>📖</span><div><span class='winner-caption'>Diplomacy</span><h3>Amitabh Kant</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Wild Fictions</span><span class='winner-badge'>Jan 2025</span></div><div class='winner-info'><span class='winner-icon'>📖</span><div><span class='winner-caption'>Essays</span><h3>Amitav Ghosh</h3></div></div></article></div></section><section class='note-section'><header class='note-section-header'><span class='section-icon'>🏆</span><div><h2>Major Literary Prize-Winning Books (2025–2026)</h2><p>Booker, Nobel, Sahitya Akademi, Jnanpith &amp; Pulitzer winners.</p></div></header><div class='result-grid'><article class='result-card'><div class='result-card-top'><span class='result-label'>International Booker Prize</span><span class='winner-badge'>2026</span></div><div class='winner-info'><span class='winner-icon'>🏅</span><div><span class='winner-caption'>Yáng Shuāng-zǐ (tr. Lin King)</span><h3>Taiwan Travelogue</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>International Booker Prize</span><span class='winner-badge'>2025</span></div><div class='winner-info'><span class='winner-icon'>🏅</span><div><span class='winner-caption'>Banu Mushtaq (tr. Deepa Bhasthi)</span><h3>Heart Lamp</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Booker Prize</span><span class='winner-badge'>2025</span></div><div class='winner-info'><span class='winner-icon'>🏅</span><div><span class='winner-caption'>David Szalay</span><h3>Flesh</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Nobel Prize in Literature</span><span class='winner-badge'>2026</span></div><div class='winner-info'><span class='winner-icon'>🏅</span><div><span class='winner-caption'>Laureate (Canada)</span><h3>Anne Carson</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Sahitya Akademi (English)</span><span class='winner-badge'>2025</span></div><div class='winner-info'><span class='winner-icon'>🏅</span><div><span class='winner-caption'>Navtej Sarna</span><h3>Crimson Spring</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Sahitya Akademi (Hindi)</span><span class='winner-badge'>2025</span></div><div class='winner-info'><span class='winner-icon'>🏅</span><div><span class='winner-caption'>Mamta Kalia</span><h3>Jeete Jee Allahabad</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>60th Jnanpith Award</span><span class='winner-badge'>For 2025</span></div><div class='winner-info'><span class='winner-icon'>🏅</span><div><span class='winner-caption'>Tamil Literature</span><h3>R. Vairamuthu</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Pulitzer Prize (Fiction)</span><span class='winner-badge'>2026</span></div><div class='winner-info'><span class='winner-icon'>🏅</span><div><span class='winner-caption'>Daniel Kraus</span><h3>Angel Down</h3></div></div></article></div></section><section class='note-section'><header class='note-section-header'><span class='section-icon'>✍️</span><div><h2>Famous Indian Autobiographies</h2><p>Freedom fighters, scientists, leaders, sports icons &amp; authors.</p></div></header><div class='result-grid'><article class='result-card'><div class='result-card-top'><span class='result-label'>Mahatma Gandhi</span><span class='winner-badge'>Freedom Fighter</span></div><div class='winner-info'><span class='winner-icon'>🪶</span><div><span class='winner-caption'>Gujarati Original</span><h3>The Story of My Experiments with Truth</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Jawaharlal Nehru</span><span class='winner-badge'>Freedom Fighter</span></div><div class='winner-info'><span class='winner-icon'>🪶</span><div><span class='winner-caption'>1936</span><h3>An Autobiography (Toward Freedom)</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Subhas Chandra Bose</span><span class='winner-badge'>Freedom Fighter</span></div><div class='winner-info'><span class='winner-icon'>🪶</span><div><span class='winner-caption'>Unfinished</span><h3>An Indian Pilgrim</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Dr. Rajendra Prasad</span><span class='winner-badge'>Freedom Fighter</span></div><div class='winner-info'><span class='winner-icon'>🪶</span><div><span class='winner-caption'>Memoir</span><h3>Atmakatha</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Dr. B.R. Ambedkar</span><span class='winner-badge'>Freedom Fighter</span></div><div class='winner-info'><span class='winner-icon'>🪶</span><div><span class='winner-caption'>Autobiographical Notes</span><h3>Waiting for a Visa</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Dr. A.P.J. Abdul Kalam</span><span class='winner-badge'>Scientist &amp; President</span></div><div class='winner-info'><span class='winner-icon'>🪶</span><div><span class='winner-caption'>with Arun Tiwari</span><h3>Wings of Fire</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Verghese Kurien</span><span class='winner-badge'>White Revolution</span></div><div class='winner-info'><span class='winner-icon'>🪶</span><div><span class='winner-caption'>Memoir</span><h3>I Too Had a Dream</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Sachin Tendulkar</span><span class='winner-badge'>Sports</span></div><div class='winner-info'><span class='winner-icon'>🪶</span><div><span class='winner-caption'>Cricket</span><h3>Playing It My Way</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Sourav Ganguly</span><span class='winner-badge'>Sports</span></div><div class='winner-info'><span class='winner-icon'>🪶</span><div><span class='winner-caption'>Cricket</span><h3>A Century Is Not Enough</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Milkha Singh</span><span class='winner-badge'>Sports</span></div><div class='winner-info'><span class='winner-icon'>🪶</span><div><span class='winner-caption'>with Sonia Sanwalka</span><h3>The Race of My Life</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Mary Kom</span><span class='winner-badge'>Sports</span></div><div class='winner-info'><span class='winner-icon'>🪶</span><div><span class='winner-caption'>Boxing</span><h3>Unbreakable</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Saina Nehwal &amp; P.V. Sindhu</span><span class='winner-badge'>Sports</span></div><div class='winner-info'><span class='winner-icon'>🪶</span><div><span class='winner-caption'>Badminton</span><h3>Playing to Win &amp; Shuttler's Flick</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Nirad C. Chaudhuri</span><span class='winner-badge'>Literature</span></div><div class='winner-info'><span class='winner-icon'>🪶</span><div><span class='winner-caption'>1951</span><h3>The Autobiography of an Unknown Indian</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Dev Anand</span><span class='winner-badge'>Cinema</span></div><div class='winner-info'><span class='winner-icon'>🪶</span><div><span class='winner-caption'>2007</span><h3>Romancing with Life</h3></div></div></article></div></section><section class='note-section'><header class='note-section-header'><span class='section-icon'>🕉️</span><div><h2>Sacred Texts, Epics, Puranas &amp; Classical Literature</h2><p>Srimad Bhagavad Gita, Bhagavatam, Ramayana, Mahabharata, Bengali Bhakti classics &amp; scientific/fable treatises.</p></div></header><div class='result-grid'><article class='result-card'><div class='result-card-top'><span class='result-label'>Srimad Bhagavad Gita</span><span class='winner-badge'>Itihasa / Epic</span></div><div class='winner-info'><span class='winner-icon'>📜</span><div><span class='winner-caption'>Part of Mahabharata (Bhishma Parva)</span><h3>Vedavyasa</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Srimad Bhagavatam (Bhagavata Purana)</span><span class='winner-badge'>Purana</span></div><div class='winner-info'><span class='winner-icon'>📜</span><div><span class='winner-caption'>18,000 Verses, Krishna Bhakti</span><h3>Vedavyasa</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Mahabharata</span><span class='winner-badge'>Itihasa / Epic</span></div><div class='winner-info'><span class='winner-icon'>📜</span><div><span class='winner-caption'>Longest Epic Poem</span><h3>Vedavyasa</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Ramayana (Adi Kavya)</span><span class='winner-badge'>Itihasa / Epic</span></div><div class='winner-info'><span class='winner-icon'>📜</span><div><span class='winner-caption'>Sanskrit Epic</span><h3>Maharshi Valmiki</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Krittibasi Ramayan</span><span class='winner-badge'>Bengali Epic</span></div><div class='winner-info'><span class='winner-icon'>📜</span><div><span class='winner-caption'>15th C. Bengali Adaptation</span><h3>Krittibas Ojha</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Bengali Mahabharata</span><span class='winner-badge'>Bengali Epic</span></div><div class='winner-info'><span class='winner-icon'>📜</span><div><span class='winner-caption'>Medieval Bengali Adaptation</span><h3>Kashiram Das</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Chaitanya Charitamrita</span><span class='winner-badge'>Bhakti / Bengali</span></div><div class='winner-info'><span class='winner-icon'>📜</span><div><span class='winner-caption'>Biography of Sri Chaitanya</span><h3>Krishnadasa Kaviraja</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Chaitanya Bhagavata</span><span class='winner-badge'>Bhakti / Bengali</span></div><div class='winner-info'><span class='winner-icon'>📜</span><div><span class='winner-caption'>Earliest Bengali Biography</span><h3>Vrindavana Dasa Thakura</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Gita Govinda</span><span class='winner-badge'>12th C.</span></div><div class='winner-info'><span class='winner-icon'>📜</span><div><span class='winner-caption'>Sanskrit Lyrical Poem</span><h3>Jayadeva</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Manusmriti</span><span class='winner-badge'>Dharmashastra</span></div><div class='winner-info'><span class='winner-icon'>📜</span><div><span class='winner-caption'>Ancient Legal Code</span><h3>Manu</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Charaka Samhita &amp; Sushruta Samhita</span><span class='winner-badge'>Medical</span></div><div class='winner-info'><span class='winner-icon'>📜</span><div><span class='winner-caption'>Ayurveda &amp; Surgery</span><h3>Charaka &amp; Sushruta</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Panchatantra &amp; Hitopadesha</span><span class='winner-badge'>Fables</span></div><div class='winner-info'><span class='winner-icon'>📜</span><div><span class='winner-caption'>Moral Stories</span><h3>Vishnu Sharma &amp; Narayana Pandit</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Mrichchhakatika</span><span class='winner-badge'>Sanskrit Drama</span></div><div class='winner-info'><span class='winner-icon'>📜</span><div><span class='winner-caption'>The Little Clay Cart</span><h3>Shudraka</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Kathasaritsagara</span><span class='winner-badge'>11th C.</span></div><div class='winner-info'><span class='winner-icon'>📜</span><div><span class='winner-caption'>Story Anthology</span><h3>Somadeva</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Dashakumaracharita</span><span class='winner-badge'>Sanskrit Prose</span></div><div class='winner-info'><span class='winner-icon'>📜</span><div><span class='winner-caption'>Tales of Ten Princes</span><h3>Dandin</h3></div></div></article></div></section><section class='note-section'><header class='note-section-header'><span class='section-icon'>🏛️</span><div><h2>Ancient Historical Books &amp; Travelogues</h2><p>Foundational chronicles, dramas, grammar &amp; pilgrim accounts.</p></div></header><div class='result-grid'><article class='result-card'><div class='result-card-top'><span class='result-label'>Arthashastra</span><span class='winner-badge'>Mauryan</span></div><div class='winner-info'><span class='winner-icon'>📜</span><div><span class='winner-caption'>Statecraft &amp; Diplomacy</span><h3>Kautilya (Chanakya)</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Indica</span><span class='winner-badge'>Mauryan</span></div><div class='winner-info'><span class='winner-icon'>📜</span><div><span class='winner-caption'>Greek Ambassador Account</span><h3>Megasthenes</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Rajatarangini</span><span class='winner-badge'>12th C.</span></div><div class='winner-info'><span class='winner-icon'>📜</span><div><span class='winner-caption'>History of Kashmir</span><h3>Kalhana</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Harshacharita &amp; Kadambari</span><span class='winner-badge'>7th C.</span></div><div class='winner-info'><span class='winner-icon'>📜</span><div><span class='winner-caption'>Biography &amp; Romance</span><h3>Banabhatta</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Mudrarakshasa &amp; Devichandraguptam</span><span class='winner-badge'>Gupta</span></div><div class='winner-info'><span class='winner-icon'>📜</span><div><span class='winner-caption'>Political Sanskrit Dramas</span><h3>Vishakhadatta</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Ashtadhyayi &amp; Mahabhasya</span><span class='winner-badge'>Ancient</span></div><div class='winner-info'><span class='winner-icon'>📜</span><div><span class='winner-caption'>Sanskrit Grammar</span><h3>Panini &amp; Patanjali</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Si-Yu-Ki</span><span class='winner-badge'>7th C.</span></div><div class='winner-info'><span class='winner-icon'>📜</span><div><span class='winner-caption'>Chinese Pilgrim Travelogue</span><h3>Xuanzang (Hiuen Tsang)</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Buddhacharita</span><span class='winner-badge'>Kushana</span></div><div class='winner-info'><span class='winner-icon'>📜</span><div><span class='winner-caption'>Epic Life of Buddha</span><h3>Ashvaghosha</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Malavikagnimitra &amp; Meghaduta</span><span class='winner-badge'>Gupta</span></div><div class='winner-info'><span class='winner-icon'>📜</span><div><span class='winner-caption'>Sanskrit Play &amp; Kavya</span><h3>Kalidasa</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Silappadikaram &amp; Manimekalai</span><span class='winner-badge'>Sangam</span></div><div class='winner-info'><span class='winner-icon'>📜</span><div><span class='winner-caption'>Tamil Epics</span><h3>Ilango Adigal &amp; Sattanar</h3></div></div></article></div></section><section class='note-section'><header class='note-section-header'><span class='section-icon'>⚔️</span><div><h2>Medieval Historical Books &amp; Chronicles</h2><p>Delhi Sultanate, Mughal, Vijayanagara &amp; Bhakti/Sufi texts.</p></div></header><div class='result-grid'><article class='result-card'><div class='result-card-top'><span class='result-label'>Kitab-ul-Hind</span><span class='winner-badge'>11th C.</span></div><div class='winner-info'><span class='winner-icon'>🏰</span><div><span class='winner-caption'>Indian Sciences &amp; Society</span><h3>Al-Biruni</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Tabaqat-i-Nasiri</span><span class='winner-badge'>Sultanate</span></div><div class='winner-info'><span class='winner-icon'>🏰</span><div><span class='winner-caption'>Dynastic History</span><h3>Minhaj-i-Siraj</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Tarikh-i-Firuzshahi</span><span class='winner-badge'>Sultanate</span></div><div class='winner-info'><span class='winner-icon'>🏰</span><div><span class='winner-caption'>Political History</span><h3>Ziauddin Barani</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Khazain-ul-Futuh &amp; Tughlaqnama</span><span class='winner-badge'>Sultanate</span></div><div class='winner-info'><span class='winner-icon'>🏰</span><div><span class='winner-caption'>Chronicles</span><h3>Amir Khusrau</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Rihla (Safarnama)</span><span class='winner-badge'>14th C.</span></div><div class='winner-info'><span class='winner-icon'>🏰</span><div><span class='winner-caption'>Moroccan Travelogue</span><h3>Ibn Battuta</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Baburnama (Tuzk-i-Baburi)</span><span class='winner-badge'>Mughal</span></div><div class='winner-info'><span class='winner-icon'>🏰</span><div><span class='winner-caption'>Chagatai Turkic Memoir</span><h3>Babur</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Humayunnama</span><span class='winner-badge'>Mughal</span></div><div class='winner-info'><span class='winner-icon'>🏰</span><div><span class='winner-caption'>Memoir</span><h3>Gulbadan Begum</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Akbarnama &amp; Ain-i-Akbari</span><span class='winner-badge'>Mughal</span></div><div class='winner-info'><span class='winner-icon'>🏰</span><div><span class='winner-caption'>Official Chronicle</span><h3>Abul Fazl</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Tuzk-i-Jahangiri</span><span class='winner-badge'>Mughal</span></div><div class='winner-info'><span class='winner-icon'>🏰</span><div><span class='winner-caption'>Emperor's Memoir</span><h3>Jahangir</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Padshahnama</span><span class='winner-badge'>Mughal</span></div><div class='winner-info'><span class='winner-icon'>🏰</span><div><span class='winner-caption'>Shah Jahan's Reign</span><h3>Abdul Hamid Lahori</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Amuktamalyada</span><span class='winner-badge'>Vijayanagara</span></div><div class='winner-info'><span class='winner-icon'>🏰</span><div><span class='winner-caption'>Telugu Statecraft</span><h3>Krishnadevaraya</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Padmavat &amp; Ramcharitmanas</span><span class='winner-badge'>Bhakti/Sufi</span></div><div class='winner-info'><span class='winner-icon'>🏰</span><div><span class='winner-caption'>Devotional Epics</span><h3>Malik M. Jayasi &amp; Tulsidas</h3></div></div></article></div></section><section class='note-section'><header class='note-section-header'><span class='section-icon'>🇮🇳</span><div><h2>Modern India &amp; Nationalist Historiography</h2><p>Key freedom-era and Bengali classic works.</p></div></header><div class='result-grid'><article class='result-card'><div class='result-card-top'><span class='result-label'>Poverty and Un-British Rule in India</span><span class='winner-badge'>Economics</span></div><div class='winner-info'><span class='winner-icon'>📰</span><div><span class='winner-caption'>Drain of Wealth Theory</span><h3>Dadabhai Naoroji</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>The Indian War of Independence, 1857</span><span class='winner-badge'>Nationalist</span></div><div class='winner-info'><span class='winner-icon'>📰</span><div><span class='winner-caption'>1857 Revolt</span><h3>V.D. Savarkar</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Unhappy India</span><span class='winner-badge'>Nationalist</span></div><div class='winner-info'><span class='winner-icon'>📰</span><div><span class='winner-caption'>Political Critique</span><h3>Lala Lajpat Rai</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Gita Rahasya &amp; Arctic Home in the Vedas</span><span class='winner-badge'>Nationalist</span></div><div class='winner-info'><span class='winner-icon'>📰</span><div><span class='winner-caption'>Philosophy</span><h3>Bal Gangadhar Tilak</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>India Wins Freedom</span><span class='winner-badge'>Freedom Era</span></div><div class='winner-info'><span class='winner-icon'>📰</span><div><span class='winner-caption'>Memoir / History</span><h3>Maulana Abul Kalam Azad</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>The Discovery of India</span><span class='winner-badge'>Freedom Era</span></div><div class='winner-info'><span class='winner-icon'>📰</span><div><span class='winner-caption'>History</span><h3>Jawaharlal Nehru</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>The Indian Struggle</span><span class='winner-badge'>Freedom Era</span></div><div class='winner-info'><span class='winner-icon'>📰</span><div><span class='winner-caption'>Semi-autobiographical</span><h3>Subhas Chandra Bose</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Annihilation of Caste</span><span class='winner-badge'>Social Reform</span></div><div class='winner-info'><span class='winner-icon'>📰</span><div><span class='winner-caption'>Manifesto</span><h3>Dr. B.R. Ambedkar</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Anandamath &amp; Devi Chaudhurani</span><span class='winner-badge'>Bengali Classic</span></div><div class='winner-info'><span class='winner-icon'>📰</span><div><span class='winner-caption'>Nationalist Fiction</span><h3>Bankim Chandra Chattopadhyay</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Gitanjali, Gora &amp; Ghare Baire</span><span class='winner-badge'>Bengali Classic</span></div><div class='winner-info'><span class='winner-icon'>📰</span><div><span class='winner-caption'>Nobel Laureate Works</span><h3>Rabindranath Tagore</h3></div></div></article></div></section><section class='note-section'><header class='note-section-header'><span class='section-icon'>⚠️</span><div><h2>High-Yield Exam Traps</h2><p>Commonly confused authors and works.</p></div></header><div class='result-grid'><article class='result-card'><div class='result-card-top'><span class='result-label'>Harshacharita</span><span class='winner-badge'>Author vs Patron</span></div><div class='winner-info'><span class='winner-icon'>⚠️</span><div><span class='winner-caption'>Banabhatta wrote Harshacharita</span><h3>Harshavardhana wrote Nagananda, Ratnavali &amp; Priyadarsika</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>Akbarnama &amp; Ain-i-Akbari</span><span class='winner-badge'>3 Volumes</span></div><div class='winner-info'><span class='winner-icon'>⚠️</span><div><span class='winner-caption'>Abul Fazl</span><h3>Ain-i-Akbari is the third volume of Akbarnama</h3></div></div></article><article class='result-card'><div class='result-card-top'><span class='result-label'>First True History</span><span class='winner-badge'>12th Century</span></div><div class='winner-info'><span class='winner-icon'>⚠️</span><div><span class='winner-caption'>Kashmir Chronicle</span><h3>Kalhana's Rajatarangini</h3></div></div></article></div></section><footer class='notes-footer'><span>📚</span><p>End of Books, Authors, Autobiographies &amp; Historical Texts Notes (Verified 2026)</p></footer></main>"
+}
