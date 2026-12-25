@@ -1,338 +1,438 @@
 {
-  "id": "books-authors-and-autobiographies",
+  "id": "books-authors-and-autobiographies-bn",
   "data": {
-    "category": "static, literature, history, current-affairs",
-    "title": "Books, Authors, Autobiographies & Historical Texts",
-    "description": "Combined study notes covering notable 2025–2026 books, major literary awards, famous Indian autobiographies, sacred epics/Puranas, and Ancient, Medieval & Modern historical books.",
+    "category": "static, literature, history, current-affairs, bengali",
+    "title": "বই, লেখক, আত্মজীবনী ও ঐতিহাসিক গ্রন্থ",
+    "description": "২০২৫–২০২৬ সালের উল্লেখযোগ্য বই, সাহিত্য পুরস্কার, বিখ্যাত ভারতীয় আত্মজীবনী, পবিত্র মহাকাব্য/পুরাণ এবং প্রাচীন, মধ্যযুগীয় ও আধুনিক ঐতিহাসিক গ্রন্থের সম্মিলিত নোটস।",
     "techStack": "Static GK",
-    "pubDate": "2026-12-25T19:53:00.000+05:30",
+    "pubDate": "2026-12-25T19:58:00.000+05:30",
     "author": "Arpan"
   },
   "flashcards": [
     {
-      "id": "books-authors-and-autobiographies-fc-1",
-      "front": "Ram Nath Kovind",
-      "back": "Who authored the 2026 autobiography 'Triumph of the Indian Republic: My Life, My Struggles'?"
+      "id": "books-authors-and-autobiographies-bn-fc-1",
+      "front": "রামনাথ কোবিন্দ",
+      "back": "২০২৬ সালের আত্মজীবনী 'Triumph of the Indian Republic: My Life, My Struggles'-এর লেখক কে?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-2",
-      "front": "Sonia Gandhi",
-      "back": "Who authored the 2026 memoir 'Belonging: A Journey of Love'?"
+      "id": "books-authors-and-autobiographies-bn-fc-2",
+      "front": "সোনিয়া গান্ধী",
+      "back": "২০২৬ সালের স্মৃতিকথা 'Belonging: A Journey of Love'-এর লেখক কে?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-3",
-      "front": "Dr. Shashi Tharoor",
-      "back": "Who wrote 'The Sage who Reimagined Hinduism: Sree Narayana Guru' (2026)?"
+      "id": "books-authors-and-autobiographies-bn-fc-3",
+      "front": "ড. শশী থারুর",
+      "back": "'The Sage who Reimagined Hinduism: Sree Narayana Guru' (২০২৬) বইটির লেখক কে?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-4",
-      "front": "Sudha Murty",
-      "back": "Who authored 'Tides of Time: Bharat's History through Murals in Parliament' (2026)?"
+      "id": "books-authors-and-autobiographies-bn-fc-4",
+      "front": "সুধা মূর্তি",
+      "back": "'Tides of Time: Bharat's History through Murals in Parliament' (২০২৬) বইটির লেখক কে?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-5",
-      "front": "Amish Tripathi",
-      "back": "Who wrote 'Chola Tigers: The Avengers of Somnath' (2025)?"
+      "id": "books-authors-and-autobiographies-bn-fc-5",
+      "front": "অমীশ ত্রিপাঠী",
+      "back": "'Chola Tigers: The Avengers of Somnath' (২০২৫) বইটির লেখক কে?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-6",
-      "front": "Arundhati Roy",
-      "back": "Who authored 'Mother Mary Comes to Me' (2025)?"
+      "id": "books-authors-and-autobiographies-bn-fc-6",
+      "front": "অরুন্ধতী রায়",
+      "back": "'Mother Mary Comes to Me' (২০২৫) বইটির লেখক কে?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-7",
-      "front": "Amitabh Kant",
-      "back": "Who wrote 'How India Scaled Mt G20' (2025)?"
+      "id": "books-authors-and-autobiographies-bn-fc-7",
+      "front": "অমিতাভ কান্ত",
+      "back": "'How India Scaled Mt G20' (২০২৫) বইটির লেখক কে?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-8",
-      "front": "Taiwan Travelogue by Yáng Shuāng-zǐ (tr. Lin King)",
-      "back": "Which book won the International Booker Prize 2026?"
+      "id": "books-authors-and-autobiographies-bn-fc-8",
+      "front": "Taiwan Travelogue — ইয়াং শুয়াং-জি (অনু. লিন কিং)",
+      "back": "কোন বইটি ২০২৬ সালের ইন্টারন্যাশনাল বুকার পুরস্কার জিতেছে?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-9",
-      "front": "Heart Lamp by Banu Mushtaq (tr. Deepa Bhasthi)",
-      "back": "Which Kannada book won the International Booker Prize 2025?"
+      "id": "books-authors-and-autobiographies-bn-fc-9",
+      "front": "Heart Lamp — বানু মুশতাক (অনু. দীপা ভাস্তি)",
+      "back": "কোন কন্নড় বইটি ২০২৫ সালের ইন্টারন্যাশনাল বুকার পুরস্কার জিতেছে?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-10",
-      "front": "Flesh by David Szalay",
-      "back": "Which novel won the Booker Prize 2025?"
+      "id": "books-authors-and-autobiographies-bn-fc-10",
+      "front": "Flesh — ডেভিড সালায়",
+      "back": "কোন উপন্যাসটি ২০২৫ সালের বুকার পুরস্কার জিতেছে?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-11",
-      "front": "Anne Carson (Canada)",
-      "back": "Who won the Nobel Prize in Literature 2026?"
+      "id": "books-authors-and-autobiographies-bn-fc-11",
+      "front": "অ্যান কার্সন (কানাডা)",
+      "back": "২০২৬ সালে সাহিত্যে নোবেল পুরস্কার কে পেয়েছেন?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-12",
-      "front": "Crimson Spring by Navtej Sarna",
-      "back": "Which English book won the Sahitya Akademi Award 2025?"
+      "id": "books-authors-and-autobiographies-bn-fc-12",
+      "front": "Crimson Spring — নবতেজ সারনা",
+      "back": "কোন ইংরেজি বইটি ২০২৫ সালের সাহিত্য আকাদেমি পুরস্কার পেয়েছে?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-13",
-      "front": "R. Vairamuthu (Tamil)",
-      "back": "Who received the 60th Jnanpith Award (for 2025)?"
+      "id": "books-authors-and-autobiographies-bn-fc-13",
+      "front": "আর. বৈরামুথু (তামিল)",
+      "back": "৬০তম জ্ঞানপীঠ পুরস্কার (২০২৫-এর জন্য) কে পেয়েছেন?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-14",
-      "front": "The Story of My Experiments with Truth",
-      "back": "What is the title of Mahatma Gandhi's autobiography?"
+      "id": "books-authors-and-autobiographies-bn-fc-14",
+      "front": "দ্য স্টোরি অফ মাই এক্সপেরিমেন্টস উইথ ট্রুথ",
+      "back": "মহাত্মা গান্ধীর আত্মজীবনীর নাম কী?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-15",
-      "front": "An Autobiography (Toward Freedom, 1936)",
-      "back": "What is the title of Jawaharlal Nehru's autobiography?"
+      "id": "books-authors-and-autobiographies-bn-fc-15",
+      "front": "অ্যান অটোবায়োগ্রাফি (টুওয়ার্ড ফ্রিডম, ১৯৩৬)",
+      "back": "জওহরলাল নেহরুর আত্মজীবনীর নাম কী?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-16",
-      "front": "An Indian Pilgrim",
-      "back": "What is the title of Subhas Chandra Bose's autobiography?"
+      "id": "books-authors-and-autobiographies-bn-fc-16",
+      "front": "অ্যান ইন্ডিয়ান পিলগ্রিম",
+      "back": "সুভাষচন্দ্র বসুর আত্মজীবনীর নাম কী?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-17",
-      "front": "Wings of Fire",
-      "back": "What is the autobiography of Dr. A.P.J. Abdul Kalam?"
+      "id": "books-authors-and-autobiographies-bn-fc-17",
+      "front": "উইংস অফ ফায়ার",
+      "back": "ড. এ.পি.জে. আব্দুল কালামের আত্মজীবনীর নাম কী?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-18",
-      "front": "Atmakatha",
-      "back": "What is the title of Dr. Rajendra Prasad's autobiography?"
+      "id": "books-authors-and-autobiographies-bn-fc-18",
+      "front": "আত্মকথা",
+      "back": "ড. রাজেন্দ্র প্রসাদের আত্মজীবনীর নাম কী?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-19",
-      "front": "Waiting for a Visa",
-      "back": "What is the title of Dr. B.R. Ambedkar's autobiographical work?"
+      "id": "books-authors-and-autobiographies-bn-fc-19",
+      "front": "ওয়েটিং ফর আ ভিসা",
+      "back": "ড. বি.আর. আম্বেদকরের আত্মজীবনীমূলক রচনার নাম কী?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-20",
-      "front": "Playing It My Way",
-      "back": "What is the title of Sachin Tendulkar's autobiography?"
+      "id": "books-authors-and-autobiographies-bn-fc-20",
+      "front": "প্লেইং ইট মাই ওয়ে",
+      "back": "শচীন তেন্ডুলকরের আত্মজীবনীর নাম কী?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-21",
-      "front": "A Century Is Not Enough",
-      "back": "What is the title of Sourav Ganguly's autobiography?"
+      "id": "books-authors-and-autobiographies-bn-fc-21",
+      "front": "আ সেঞ্চুরি ইজ নট এনাফ",
+      "back": "সৌরভ গঙ্গোপাধ্যায়ের আত্মজীবনীর নাম কী?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-22",
-      "front": "Unbreakable",
-      "back": "What is the title of Mary Kom's autobiography?"
+      "id": "books-authors-and-autobiographies-bn-fc-22",
+      "front": "আনব্রেকেবল",
+      "back": "মেরি কমের আত্মজীবনীর নাম কী?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-23",
-      "front": "The Race of My Life",
-      "back": "What is the title of Milkha Singh's autobiography?"
+      "id": "books-authors-and-autobiographies-bn-fc-23",
+      "front": "দ্য রেস অফ মাই লাইফ",
+      "back": "মিলখা সিংয়ের আত্মজীবনীর নাম কী?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-24",
-      "front": "The Autobiography of an Unknown Indian (1951)",
-      "back": "What is the title of Nirad C. Chaudhuri's autobiography?"
+      "id": "books-authors-and-autobiographies-bn-fc-24",
+      "front": "দ্য অটোবায়োগ্রাফি অফ অ্যান আননোন ইন্ডিয়ান (১৯৫১)",
+      "back": "নীরদ সি. চৌধুরীর আত্মজীবনীর নাম কী?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-25",
-      "front": "Salman Rushdie (Booker 1981)",
-      "back": "Who authored 'Midnight's Children'?"
+      "id": "books-authors-and-autobiographies-bn-fc-25",
+      "front": "সালমান রুশদি (বুকার ১৯৮১)",
+      "back": "'মিডনাইটস চিলড্রেন' কার লেখা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-26",
-      "front": "Arundhati Roy (Booker 1997)",
-      "back": "Who authored 'The God of Small Things'?"
+      "id": "books-authors-and-autobiographies-bn-fc-26",
+      "front": "অরুন্ধতী রায় (বুকার ১৯৯৭)",
+      "back": "'দ্য গড অফ স্মল থিংস' কার লেখা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-27",
-      "front": "Aravind Adiga (Booker 2008)",
-      "back": "Who authored 'The White Tiger'?"
+      "id": "books-authors-and-autobiographies-bn-fc-27",
+      "front": "অরবিন্দ আদিগা (বুকার ২০০৮)",
+      "back": "'দ্য হোয়াইট টাইগার' কার লেখা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-28",
-      "front": "Geetanjali Shree (Int'l Booker 2022)",
-      "back": "Who authored 'Tomb of Sand' (Ret Samadhi)?"
+      "id": "books-authors-and-autobiographies-bn-fc-28",
+      "front": "গীতাঞ্জলি শ্রী (ইন্টারন্যাশনাল বুকার ২০২২)",
+      "back": "'টম্ব অফ স্যান্ড' (রেত সমাধি) কার লেখা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-29",
-      "front": "Bankim Chandra Chattopadhyay",
-      "back": "Who wrote 'Anandamath' and 'Devi Chaudhurani'?"
+      "id": "books-authors-and-autobiographies-bn-fc-29",
+      "front": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+      "back": "'আনন্দমঠ' ও 'দেবী চৌধুরাণী' কার লেখা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-30",
-      "front": "Kazi Nazrul Islam",
-      "back": "Who authored the revolutionary poetry collection 'Agnibeena'?"
+      "id": "books-authors-and-autobiographies-bn-fc-30",
+      "front": "কাজী নজরুল ইসলাম",
+      "back": "বিপ্লবী কাব্যগ্রন্থ 'অগ্নিবীণা' কার লেখা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-31",
-      "front": "Kautilya (Chanakya / Vishnugupta)",
-      "back": "Who authored 'Arthashastra'?"
+      "id": "books-authors-and-autobiographies-bn-fc-31",
+      "front": "কৌটিল্য (চাণক্য / বিষ্ণুগুপ্ত)",
+      "back": "'অর্থশাস্ত্র' কার লেখা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-32",
-      "front": "Megasthenes",
-      "back": "Who wrote the Greek account 'Indica' during the Mauryan period?"
+      "id": "books-authors-and-autobiographies-bn-fc-32",
+      "front": "মেগাস্থিনিস",
+      "back": "মৌর্য যুগের গ্রিক বিবরণ 'ইন্ডিকা' কার লেখা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-33",
-      "front": "Kalhana",
-      "back": "Who authored 'Rajatarangini', the Sanskrit chronicle of Kashmir?"
+      "id": "books-authors-and-autobiographies-bn-fc-33",
+      "front": "কলহন",
+      "back": "কাশ্মীরের সংস্কৃত ইতিহাসগ্রন্থ 'রাজতরঙ্গিণী' কার লেখা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-34",
-      "front": "Banabhatta",
-      "back": "Who wrote 'Harshacharita' and 'Kadambari'?"
+      "id": "books-authors-and-autobiographies-bn-fc-34",
+      "front": "বাণভট্ট",
+      "back": "'হর্ষচরিত' ও 'কাদম্বরী' কার লেখা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-35",
-      "front": "Vishakhadatta",
-      "back": "Who authored the Sanskrit political dramas 'Mudrarakshasa' and 'Devichandraguptam'?"
+      "id": "books-authors-and-autobiographies-bn-fc-35",
+      "front": "বিশাখদত্ত",
+      "back": "সংস্কৃত রাজনৈতিক নাটক 'মুদ্রারাক্ষস' ও 'দেবীচন্দ্রগুপ্তম' কার লেখা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-36",
-      "front": "Panini",
-      "back": "Who composed the Sanskrit grammar treatise 'Ashtadhyayi'?"
+      "id": "books-authors-and-autobiographies-bn-fc-36",
+      "front": "পাণিনি",
+      "back": "সংস্কৃত ব্যাকরণগ্রন্থ 'অষ্টাধ্যায়ী' কার রচনা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-37",
-      "front": "Xuanzang (Hiuen Tsang)",
-      "back": "Which Chinese pilgrim authored 'Si-Yu-Ki'?"
+      "id": "books-authors-and-autobiographies-bn-fc-37",
+      "front": "হিউয়েন সাঙ (জুয়ানজাং)",
+      "back": "কোন চিনা পরিব্রাজক 'সি-ইউ-কি' রচনা করেন?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-38",
-      "front": "Ashvaghosha",
-      "back": "Who wrote the epic life of Buddha, 'Buddhacharita'?"
+      "id": "books-authors-and-autobiographies-bn-fc-38",
+      "front": "অশ্বঘোষ",
+      "back": "বুদ্ধের মহাকাব্যিক জীবনী 'বুদ্ধচরিত' কার লেখা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-39",
-      "front": "Al-Biruni",
-      "back": "Who authored 'Kitab-ul-Hind' (Tahqiq-i-Hind)?"
+      "id": "books-authors-and-autobiographies-bn-fc-39",
+      "front": "আল-বিরুনি",
+      "back": "'কিতাব-উল-হিন্দ' (তহকিক-ই-হিন্দ) কার লেখা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-40",
-      "front": "Ziauddin Barani",
-      "back": "Who wrote 'Tarikh-i-Firuzshahi' and 'Fatwa-i-Jahandari'?"
+      "id": "books-authors-and-autobiographies-bn-fc-40",
+      "front": "জিয়াউদ্দিন বার্নি",
+      "back": "'তারিখ-ই-ফিরোজশাহী' ও 'ফতোয়া-ই-জাহান্দারি' কার লেখা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-41",
-      "front": "Ibn Battuta",
-      "back": "Which Moroccan traveller authored 'Rihla' (Safarnama)?"
+      "id": "books-authors-and-autobiographies-bn-fc-41",
+      "front": "ইবনে বতুতা",
+      "back": "কোন মরক্কোীয় পরিব্রাজক 'রিহলা' (সফরনামা) রচনা করেন?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-42",
-      "front": "Amir Khusrau",
-      "back": "Who wrote 'Khazain-ul-Futuh' and 'Tughlaqnama'?"
+      "id": "books-authors-and-autobiographies-bn-fc-42",
+      "front": "আমির খসরু",
+      "back": "'খাজাইন-উল-ফুতুহ' ও 'তুঘলকনামা' কার লেখা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-43",
-      "front": "Gulbadan Begum",
-      "back": "Who authored 'Humayunnama'?"
+      "id": "books-authors-and-autobiographies-bn-fc-43",
+      "front": "গুলবদন বেগম",
+      "back": "'হুমায়ুননামা' কার লেখা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-44",
-      "front": "Abul Fazl",
-      "back": "Who wrote 'Akbarnama' and 'Ain-i-Akbari'?"
+      "id": "books-authors-and-autobiographies-bn-fc-44",
+      "front": "আবুল ফজল",
+      "back": "'আকবরনামা' ও 'আইন-ই-আকবরি' কার লেখা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-45",
-      "front": "Babur (originally in Chagatai Turkic)",
-      "back": "Who authored 'Baburnama' (Tuzk-i-Baburi)?"
+      "id": "books-authors-and-autobiographies-bn-fc-45",
+      "front": "বাবর (মূলত চাগাতাই তুর্কি ভাষায়)",
+      "back": "'বাবরনামা' (তুজক-ই-বাবরি) কার লেখা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-46",
-      "front": "Dadabhai Naoroji",
-      "back": "Who wrote 'Poverty and Un-British Rule in India'?"
+      "id": "books-authors-and-autobiographies-bn-fc-46",
+      "front": "দাদাভাই নৌরোজি",
+      "back": "'পভার্টি অ্যান্ড আন-ব্রিটিশ রুল ইন ইন্ডিয়া' কার লেখা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-47",
-      "front": "Vinayak Damodar Savarkar",
-      "back": "Who authored 'The Indian War of Independence, 1857'?"
+      "id": "books-authors-and-autobiographies-bn-fc-47",
+      "front": "বিনায়ক দামোদর সাভারকর",
+      "back": "'দ্য ইন্ডিয়ান ওয়ার অফ ইন্ডিপেন্ডেন্স, ১৮৫৭' কার লেখা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-48",
-      "front": "Bal Gangadhar Tilak",
-      "back": "Who wrote 'Gita Rahasya' and 'The Arctic Home in the Vedas'?"
+      "id": "books-authors-and-autobiographies-bn-fc-48",
+      "front": "বাল গঙ্গাধর তিলক",
+      "back": "'গীতা রহস্য' ও 'দ্য আর্কটিক হোম ইন দ্য ভেদাস' কার লেখা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-49",
-      "front": "Maulana Abul Kalam Azad",
-      "back": "Who authored 'India Wins Freedom' and 'Ghubar-e-Khatir'?"
+      "id": "books-authors-and-autobiographies-bn-fc-49",
+      "front": "মৌলানা আবুল কালাম আজাদ",
+      "back": "'ইন্ডিয়া উইন্স ফ্রিডম' ও 'গুবার-ই-খাতির' কার লেখা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-50",
-      "front": "Lala Lajpat Rai",
-      "back": "Who wrote 'Unhappy India'?"
+      "id": "books-authors-and-autobiographies-bn-fc-50",
+      "front": "লালা লাজপত রায়",
+      "back": "'আনহ্যাপি ইন্ডিয়া' কার লেখা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-51",
-      "front": "Vedavyasa",
-      "back": "Who is traditionally credited with composing the 'Srimad Bhagavad Gita' (part of the Mahabharata) and the 'Srimad Bhagavatam' (Bhagavata Purana)?"
+      "id": "books-authors-and-autobiographies-bn-fc-51",
+      "front": "বেদব্যাস",
+      "back": "'শ্রীমদ্ভগবদগীতা' ও 'শ্রীমদ্ভাগবত' (ভাগবত পুরাণ) কার রচনা বলে প্রচলিত?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-52",
-      "front": "Maharshi Valmiki",
-      "back": "Who composed the Sanskrit epic 'Ramayana' (Adi Kavya)?"
+      "id": "books-authors-and-autobiographies-bn-fc-52",
+      "front": "মহর্ষি বাল্মীকি",
+      "back": "সংস্কৃত মহাকাব্য 'রামায়ণ' (আদিকাব্য) কার রচনা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-53",
-      "front": "Krishnadasa Kaviraja",
-      "back": "Who authored 'Chaitanya Charitamrita' in Bengali?"
+      "id": "books-authors-and-autobiographies-bn-fc-53",
+      "front": "কৃষ্ণদাস কবিরাজ",
+      "back": "বাংলায় 'চৈতন্য চরিতামৃত' কার লেখা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-54",
-      "front": "Vrindavana Dasa Thakura",
-      "back": "Who wrote 'Chaitanya Bhagavata', the earliest Bengali biography of Sri Chaitanya?"
+      "id": "books-authors-and-autobiographies-bn-fc-54",
+      "front": "বৃন্দাবন দাস ঠাকুর",
+      "back": "শ্রীচৈতন্যের প্রাচীনতম বাংলা জীবনী 'চৈতন্য ভাগবত' কার লেখা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-55",
-      "front": "Krittibas Ojha",
-      "back": "Who composed the Bengali 'Ramayana' (Krittibasi Ramayan)?"
+      "id": "books-authors-and-autobiographies-bn-fc-55",
+      "front": "কৃত্তিবাস ওঝা",
+      "back": "বাংলা 'রামায়ণ' (কৃত্তিবাসী রামায়ণ) কার রচনা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-56",
-      "front": "Kashiram Das",
-      "back": "Who composed the Bengali version of the 'Mahabharata'?"
+      "id": "books-authors-and-autobiographies-bn-fc-56",
+      "front": "কাশীরাম দাস",
+      "back": "'মহাভারত'-এর বাংলা রূপান্তর কার রচনা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-57",
-      "front": "Jayadeva",
-      "back": "Who wrote the 12th-century Sanskrit lyrical poem 'Gita Govinda'?"
+      "id": "books-authors-and-autobiographies-bn-fc-57",
+      "front": "জয়দেব",
+      "back": "দ্বাদশ শতকের সংস্কৃত গীতিকাব্য 'গীতগোবিন্দ' কার লেখা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-58",
-      "front": "Manu",
-      "back": "Who is traditionally attributed with the ancient Sanskrit legal text 'Manusmriti'?"
+      "id": "books-authors-and-autobiographies-bn-fc-58",
+      "front": "মনু",
+      "back": "প্রাচীন সংস্কৃত ধর্মশাস্ত্র 'মনুস্মৃতি' কার রচনা বলে প্রচলিত?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-59",
-      "front": "Sushruta",
-      "back": "Who authored 'Sushruta Samhita', the ancient Sanskrit treatise on surgery?"
+      "id": "books-authors-and-autobiographies-bn-fc-59",
+      "front": "সুশ্রুত",
+      "back": "শল্যচিকিৎসা বিষয়ক প্রাচীন সংস্কৃত গ্রন্থ 'সুশ্রুত সংহিতা' কার লেখা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-60",
-      "front": "Charaka",
-      "back": "Who authored 'Charaka Samhita', the foundational text of Ayurveda?"
+      "id": "books-authors-and-autobiographies-bn-fc-60",
+      "front": "চরক",
+      "back": "আয়ুর্বেদের ভিত্তিগ্রন্থ 'চরক সংহিতা' কার লেখা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-61",
-      "front": "Vishnu Sharma",
-      "back": "Who composed the ancient Indian fable collection 'Panchatantra'?"
+      "id": "books-authors-and-autobiographies-bn-fc-61",
+      "front": "বিষ্ণু শর্মা",
+      "back": "প্রাচীন ভারতীয় নীতিগল্প সংকলন 'পঞ্চতন্ত্র' কার রচনা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-62",
-      "front": "Narayana Pandit",
-      "back": "Who authored the Sanskrit fable collection 'Hitopadesha'?"
+      "id": "books-authors-and-autobiographies-bn-fc-62",
+      "front": "নারায়ণ পণ্ডিত",
+      "back": "সংস্কৃত নীতিগল্প সংকলন 'হিতোপদেশ' কার লেখা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-63",
-      "front": "Shudraka",
-      "back": "Who wrote the Sanskrit drama 'Mrichchhakatika' (The Little Clay Cart)?"
+      "id": "books-authors-and-autobiographies-bn-fc-63",
+      "front": "শূদ্রক",
+      "back": "সংস্কৃত নাটক 'মৃচ্ছকটিক' কার লেখা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-64",
-      "front": "Somadeva",
-      "back": "Who composed 'Kathasaritsagara' (Ocean of the Streams of Story)?"
+      "id": "books-authors-and-autobiographies-bn-fc-64",
+      "front": "সোমদেব",
+      "back": "'কথাসরিৎসাগর' কার রচনা?"
     },
     {
-      "id": "books-authors-and-autobiographies-fc-65",
-      "front": "Dandin",
-      "back": "Who authored the Sanskrit prose romance 'Dashakumaracharita'?"
+      "id": "books-authors-and-autobiographies-bn-fc-65",
+      "front": "দণ্ডী",
+      "back": "সংস্কৃত গদ্যকাব্য 'দশকুমারচরিত' কার লেখা?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-bn-fc-66",
+      "front": "ফাহিয়েন",
+      "back": "দ্বিতীয় চন্দ্রগুপ্তের সময়ে 'ফো-কো-কি' গ্রন্থটি কোন চিনা বৌদ্ধ পরিব্রাজক লেখেন?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-bn-fc-67",
+      "front": "কালিদাস",
+      "back": "'অভিজ্ঞানশকুন্তলম' ও 'বিক্রমোর্্বশীয়ম' নাটক দুটি কার লেখা?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-bn-fc-68",
+      "front": "বাৎস্যায়ন",
+      "back": "প্রাচীন সংস্কৃত গ্রন্থ 'কামসূত্র' কার লেখা?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-bn-fc-69",
+      "front": "হর্ষবর্ধন",
+      "back": "কোন শাসক 'নাগানন্দ', 'রত্নাবলী' ও 'প্রিয়দর্শিকা' নাটক রচনা করেন?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-bn-fc-70",
+      "front": "ভবভূতি",
+      "back": "'উত্তররামচরিত' ও 'মালতীমাধব' নাটক দুটি কার রচনা?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-bn-fc-71",
+      "front": "তিরুবল্লুবর",
+      "back": "প্রাচীন তামিল গ্রন্থ 'তিরুক্কুরল' কার লেখা?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-bn-fc-72",
+      "front": "তোলকাপ্পিয়ার",
+      "back": "তামিল ব্যাকরণ ও কাব্যতত্ত্বের প্রাচীনতম গ্রন্থ 'তোলকাপ্পিয়ম' কার লেখা?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-bn-fc-73",
+      "front": "বিলহন",
+      "back": "চালুক্য রাজা ষষ্ঠ বিক্রমাদিত্যের জীবনী 'বিক্রমাঙ্কদেবচরিত' কার লেখা?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-bn-fc-74",
+      "front": "সন্ধ্যাকর নন্দী",
+      "back": "বাংলার পাল রাজা রামপালের দ্ব্যর্থক ইতিহাসগ্রন্থ 'রামচরিতম' কার রচনা?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-bn-fc-75",
+      "front": "নাগসেন",
+      "back": "'মিলিন্দ পঞ্হ' কার লেখা?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-bn-fc-76",
+      "front": "পতঞ্জলি",
+      "back": "'যোগসূত্র' কে সংকলন করেন?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-bn-fc-77",
+      "front": "ফিরদৌসী",
+      "back": "গজনির সুলতান মাহমুদের সময়ে ফারসি মহাকাব্য 'শাহনামা' কার রচনা?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-bn-fc-78",
+      "front": "উতবি",
+      "back": "সুলতান মাহমুদের ইতিহাসগ্রন্থ 'কিতাব-উল-ইয়ামিনি' কার লেখা?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-bn-fc-79",
+      "front": "আবদুর রাজ্জাক",
+      "back": "দ্বিতীয় দেবরায়ের সময়ে বিজয়নগরের বিস্তারিত বিবরণ কোন পারসিক দূত লেখেন?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-bn-fc-80",
+      "front": "দারা শিকোহ",
+      "back": "'মজমা-উল-বাহরাইন' কার লেখা এবং তিনি উপনিষদকে 'সির-ই-আকবর' নামে অনুবাদ করেন?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-bn-fc-81",
+      "front": "নিজামুদ্দিন আহমদ",
+      "back": "মুঘল ইতিহাসগ্রন্থ 'তবকত-ই-আকবরি' কার লেখা?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-bn-fc-82",
+      "front": "মুহাম্মদ কাসিম হিন্দু শাহ (ফিরিশতা)",
+      "back": "'তারিখ-ই-ফিরিশতা' কার লেখা?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-bn-fc-83",
+      "front": "রমেশচন্দ্র দত্ত",
+      "back": "'দ্য ইকোনমিক হিস্ট্রি অফ ইন্ডিয়া' (১৯০২–০৪) কার লেখা?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-bn-fc-84",
+      "front": "সুরেন্দ্রনাথ বন্দ্যোপাধ্যায়",
+      "back": "'আ নেশন ইন মেকিং' স্মৃতিকথাটি কার লেখা?"
+    },
+    {
+      "id": "books-authors-and-autobiographies-bn-fc-85",
+      "front": "দীনবন্ধু মিত্র",
+      "back": "নীল বিদ্রোহের পটভূমিতে ১৮৬০ সালে রচিত বাংলা নাটক 'নীল দর্পণ' কার লেখা?"
     }
   ],
   "body": {
@@ -347,10 +447,10 @@
               {
                 "div": [
                   {
-                    "h2": "Books, Authors, Autobiographies & Historical Texts"
+                    "h2": "বই, লেখক, আত্মজীবনী ও ঐতিহাসিক গ্রন্থ"
                   },
                   {
-                    "p": "Combined WBPSC / WBCS study notes covering 2025–2026 releases, literary awards, autobiographies, sacred epics/Puranas, and Ancient, Medieval & Modern historical books."
+                    "p": "২০২৫–২০২৬ সালের বই, সাহিত্য পুরস্কার, আত্মজীবনী, পবিত্র মহাকাব্য/পুরাণ এবং প্রাচীন, মধ্যযুগীয় ও আধুনিক ঐতিহাসিক গ্রন্থের সম্মিলিত WBPSC / WBCS নোটস।"
                   }
                 ]
               }
@@ -361,39 +461,39 @@
               {
                 "fact-card": [
                   {
-                    "fact-label": "Modules"
+                    "fact-label": "মডিউল"
                   },
                   {
-                    "strong": "7"
+                    "strong": "৭"
                   },
                   {
-                    "small": "Recent to Sacred Epics"
+                    "small": "সাম্প্রতিক থেকে মহাকাব্য"
                   }
                 ]
               },
               {
                 "fact-card": [
                   {
-                    "fact-label": "Updated"
+                    "fact-label": "আপডেট"
                   },
                   {
-                    "strong": "2026"
+                    "strong": "২০২৬"
                   },
                   {
-                    "small": "Includes 2025–26 Prizes"
+                    "small": "২০২৫–২৬ পুরস্কারসহ"
                   }
                 ]
               },
               {
                 "fact-card": [
                   {
-                    "fact-label": "Flashcards"
+                    "fact-label": "ফ্ল্যাশকার্ড"
                   },
                   {
-                    "strong": "65"
+                    "strong": "৮৫"
                   },
                   {
-                    "small": "Unique IDs"
+                    "small": "ইউনিক আইডি"
                   }
                 ]
               }
@@ -411,10 +511,10 @@
               {
                 "div": [
                   {
-                    "h2": "Notable Recent Books & Authors (2025–2026)"
+                    "h2": "সাম্প্রতিক উল্লেখযোগ্য বই ও লেখক (২০২৫–২০২৬)"
                   },
                   {
-                    "p": "High-yield current affairs releases."
+                    "p": "পরীক্ষার জন্য গুরুত্বপূর্ণ সাম্প্রতিক প্রকাশনা।"
                   }
                 ]
               }
@@ -442,7 +542,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Autobiography"
+                            "winner-caption": "আত্মজীবনী"
                           },
                           {
                             "h3": "Ram Nath Kovind"
@@ -473,7 +573,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Memoir"
+                            "winner-caption": "স্মৃতিকথা"
                           },
                           {
                             "h3": "Sonia Gandhi"
@@ -504,7 +604,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Biography / Essay"
+                            "winner-caption": "জীবনী / প্রবন্ধ"
                           },
                           {
                             "h3": "Dr. Shashi Tharoor"
@@ -535,7 +635,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Parliament Murals"
+                            "winner-caption": "সংসদ ভবনের ম্যুরাল"
                           },
                           {
                             "h3": "Sudha Murty"
@@ -566,7 +666,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Non-Fiction"
+                            "winner-caption": "নন-ফিকশন"
                           },
                           {
                             "h3": "Shivraj Singh Chouhan"
@@ -597,7 +697,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Memoir"
+                            "winner-caption": "স্মৃতিকথা"
                           },
                           {
                             "h3": "ACM Amar Preet Singh"
@@ -628,7 +728,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Historical Fiction"
+                            "winner-caption": "ঐতিহাসিক উপন্যাস"
                           },
                           {
                             "h3": "Amish Tripathi"
@@ -659,7 +759,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Memoir / Prose"
+                            "winner-caption": "স্মৃতিকথা / গদ্য"
                           },
                           {
                             "h3": "Arundhati Roy"
@@ -690,7 +790,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Military"
+                            "winner-caption": "সামরিক"
                           },
                           {
                             "h3": "Lt Gen K.J.S. Dhillon (Retd.)"
@@ -721,7 +821,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Biography"
+                            "winner-caption": "জীবনী"
                           },
                           {
                             "h3": "Priyambada Jayakumar"
@@ -752,7 +852,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Diplomacy"
+                            "winner-caption": "কূটনীতি"
                           },
                           {
                             "h3": "Amitabh Kant"
@@ -783,7 +883,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Essays"
+                            "winner-caption": "প্রবন্ধ"
                           },
                           {
                             "h3": "Amitav Ghosh"
@@ -808,10 +908,10 @@
               {
                 "div": [
                   {
-                    "h2": "Major Literary Prize-Winning Books (2025–2026)"
+                    "h2": "প্রধান সাহিত্য পুরস্কারপ্রাপ্ত বই (২০২৫–২০২৬)"
                   },
                   {
-                    "p": "Booker, Nobel, Sahitya Akademi, Jnanpith & Pulitzer winners."
+                    "p": "বুকার, নোবেল, সাহিত্য আকাদেমি, জ্ঞানপীঠ ও পুলিৎজার বিজয়ী।"
                   }
                 ]
               }
@@ -827,7 +927,7 @@
                         "result-label": "International Booker Prize"
                       },
                       {
-                        "winner-badge": "2026"
+                        "winner-badge": "২০২৬"
                       }
                     ]
                   },
@@ -920,7 +1020,7 @@
                         "result-label": "Nobel Prize in Literature"
                       },
                       {
-                        "winner-badge": "2026"
+                        "winner-badge": "২০২৬"
                       }
                     ]
                   },
@@ -1044,7 +1144,7 @@
                         "result-label": "Pulitzer Prize (Fiction)"
                       },
                       {
-                        "winner-badge": "2026"
+                        "winner-badge": "২০২৬"
                       }
                     ]
                   },
@@ -1081,10 +1181,10 @@
               {
                 "div": [
                   {
-                    "h2": "Famous Indian Autobiographies"
+                    "h2": "বিখ্যাত ভারতীয় আত্মজীবনী"
                   },
                   {
-                    "p": "Freedom fighters, scientists, leaders, sports icons & authors."
+                    "p": "মুক্তিসংগ্রামী, বিজ্ঞানী, নেতা, ক্রীড়াবিদ ও সাহিত্যিক।"
                   }
                 ]
               }
@@ -1205,7 +1305,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Memoir"
+                            "winner-caption": "স্মৃতিকথা"
                           },
                           {
                             "h3": "Atmakatha"
@@ -1298,7 +1398,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Memoir"
+                            "winner-caption": "স্মৃতিকথা"
                           },
                           {
                             "h3": "I Too Had a Dream"
@@ -1540,10 +1640,10 @@
               {
                 "div": [
                   {
-                    "h2": "Sacred Texts, Epics, Puranas & Classical Literature"
+                    "h2": "পবিত্র গ্রন্থ, মহাকাব্য, পুরাণ ও ধ্রুপদী সাহিত্য"
                   },
                   {
-                    "p": "Srimad Bhagavad Gita, Bhagavatam, Ramayana, Mahabharata, Bengali Bhakti classics & scientific/fable treatises."
+                    "p": "শ্রীমদ্ভগবদগীতা, ভাগবত, রামায়ণ, মহাভারত, বাংলা ভক্তি সাহিত্য ও শাস্ত্র/নীতিগল্প।"
                   }
                 ]
               }
@@ -2030,10 +2130,10 @@
               {
                 "div": [
                   {
-                    "h2": "Ancient Historical Books & Travelogues"
+                    "h2": "প্রাচীন ঐতিহাসিক গ্রন্থ ও ভ্রমণকাহিনি"
                   },
                   {
-                    "p": "Foundational chronicles, dramas, grammar & pilgrim accounts."
+                    "p": "ইতিবৃত্ত, নাটক, ব্যাকরণ ও তীর্থযাত্রীর বিবরণ।"
                   }
                 ]
               }
@@ -2350,6 +2450,347 @@
                     ]
                   }
                 ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Fo-Kwo-Ki"
+                      },
+                      {
+                        "winner-badge": "5th C."
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "📜"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Chinese Pilgrim Travelogue (Gupta Era)"
+                          },
+                          {
+                            "h3": "Fa-Hien (Faxian)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Abhijnanashakuntalam & Vikramorvashiyam"
+                      },
+                      {
+                        "winner-badge": "Gupta"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "📜"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Classical Sanskrit Dramas"
+                          },
+                          {
+                            "h3": "Kalidasa"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Nagananda, Ratnavali & Priyadarsika"
+                      },
+                      {
+                        "winner-badge": "7th C."
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "📜"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Sanskrit Plays by Emperor"
+                          },
+                          {
+                            "h3": "Harshavardhana"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Uttararamacharita & Malatimadhava"
+                      },
+                      {
+                        "winner-badge": "8th C."
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "📜"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Sanskrit Plays"
+                          },
+                          {
+                            "h3": "Bhavabhuti"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Kamasutra"
+                      },
+                      {
+                        "winner-badge": "Ancient"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "📜"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Sanskrit Treatise"
+                          },
+                          {
+                            "h3": "Vatsyayana"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Yoga Sutras"
+                      },
+                      {
+                        "winner-badge": "Ancient"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "📜"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Classical Philosophy"
+                          },
+                          {
+                            "h3": "Patanjali"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Milinda Panha"
+                      },
+                      {
+                        "winner-badge": "Indo-Greek"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "📜"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Buddhist Dialogue"
+                          },
+                          {
+                            "h3": "Nagasena"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Tirukkural"
+                      },
+                      {
+                        "winner-badge": "Sangam"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "📜"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Classic Tamil Ethics"
+                          },
+                          {
+                            "h3": "Tiruvalluvar"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Tolkappiyam"
+                      },
+                      {
+                        "winner-badge": "Sangam"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "📜"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Tamil Grammar & Poetics"
+                          },
+                          {
+                            "h3": "Tolkappiyar"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Vikramankadevacharita"
+                      },
+                      {
+                        "winner-badge": "11th C."
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "📜"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Chalukya Royal Biography"
+                          },
+                          {
+                            "h3": "Bilhana"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Ramacharitam"
+                      },
+                      {
+                        "winner-badge": "Pala / Bengal"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "📜"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Dual-meaning History of Ramapala"
+                          },
+                          {
+                            "h3": "Sandhyakar Nandi"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -2365,10 +2806,10 @@
               {
                 "div": [
                   {
-                    "h2": "Medieval Historical Books & Chronicles"
+                    "h2": "মধ্যযুগীয় ঐতিহাসিক গ্রন্থ ও ইতিবৃত্ত"
                   },
                   {
-                    "p": "Delhi Sultanate, Mughal, Vijayanagara & Bhakti/Sufi texts."
+                    "p": "দিল্লি সুলতানাত, মুঘল, বিজয়নগর ও ভক্তি/সুফি গ্রন্থ।"
                   }
                 ]
               }
@@ -2582,7 +3023,7 @@
                       {
                         "div": [
                           {
-                            "winner-caption": "Memoir"
+                            "winner-caption": "স্মৃতিকথা"
                           },
                           {
                             "h3": "Gulbadan Begum"
@@ -2747,6 +3188,192 @@
                     ]
                   }
                 ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Shahnama"
+                      },
+                      {
+                        "winner-badge": "10th–11th C."
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🏰"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Persian Epic (Mahmud of Ghazni Era)"
+                          },
+                          {
+                            "h3": "Firdausi"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Kitab-ul-Yamini"
+                      },
+                      {
+                        "winner-badge": "11th C."
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🏰"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Chronicle of Mahmud of Ghazni"
+                          },
+                          {
+                            "h3": "Utbi"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Tabaqat-i-Akbari"
+                      },
+                      {
+                        "winner-badge": "Mughal"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🏰"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Chronicle of Akbar's Reign"
+                          },
+                          {
+                            "h3": "Nizamuddin Ahmad"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Tarikh-i-Firishta"
+                      },
+                      {
+                        "winner-badge": "17th C."
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🏰"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Comprehensive Deccan & Indian History"
+                          },
+                          {
+                            "h3": "Muhammad Qasim Hindu Shah (Firishta)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Majma-ul-Bahrain & Sirr-i-Akbar"
+                      },
+                      {
+                        "winner-badge": "Mughal"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🏰"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Comparative Religion & Upanishads"
+                          },
+                          {
+                            "h3": "Dara Shikoh"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Matla-us-Sadain (Vijayanagara Account)"
+                      },
+                      {
+                        "winner-badge": "15th C."
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "🏰"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Persian Ambassador Travelogue"
+                          },
+                          {
+                            "h3": "Abdur Razzaq"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -2762,10 +3389,10 @@
               {
                 "div": [
                   {
-                    "h2": "Modern India & Nationalist Historiography"
+                    "h2": "আধুনিক ভারত ও জাতীয়তাবাদী ইতিহাসচর্চা"
                   },
                   {
-                    "p": "Key freedom-era and Bengali classic works."
+                    "p": "স্বাধীনতা সংগ্রাম ও বাংলা ধ্রুপদী রচনা।"
                   }
                 ]
               }
@@ -3082,6 +3709,161 @@
                     ]
                   }
                 ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "The Economic History of India"
+                      },
+                      {
+                        "winner-badge": "1902–04"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "📰"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Colonial Economic Critique"
+                          },
+                          {
+                            "h3": "Ramesh Chandra Dutt"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "A Nation in Making"
+                      },
+                      {
+                        "winner-badge": "1925"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "📰"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Political Memoir"
+                          },
+                          {
+                            "h3": "Surendranath Banerjee"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Nil Darpan"
+                      },
+                      {
+                        "winner-badge": "1860"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "📰"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Bengali Play on Indigo Revolt"
+                          },
+                          {
+                            "h3": "Dinabandhu Mitra"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Hind Swaraj"
+                      },
+                      {
+                        "winner-badge": "1909"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "📰"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Political & Civilizational Dialogue"
+                          },
+                          {
+                            "h3": "Mahatma Gandhi"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "result-card": [
+                  {
+                    "result-card-top": [
+                      {
+                        "result-label": "Pather Panchali"
+                      },
+                      {
+                        "winner-badge": "1929"
+                      }
+                    ]
+                  },
+                  {
+                    "winner-info": [
+                      {
+                        "winner-icon": "📰"
+                      },
+                      {
+                        "div": [
+                          {
+                            "winner-caption": "Bengali Literary Classic"
+                          },
+                          {
+                            "h3": "Bibhutibhushan Bandyopadhyay"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -3097,10 +3879,10 @@
               {
                 "div": [
                   {
-                    "h2": "High-Yield Exam Traps"
+                    "h2": "পরীক্ষার সাধারণ বিভ্রান্তি"
                   },
                   {
-                    "p": "Commonly confused authors and works."
+                    "p": "লেখক ও গ্রন্থ নিয়ে প্রচলিত বিভ্রান্তি।"
                   }
                 ]
               }
@@ -3211,7 +3993,7 @@
             "span": "📚"
           },
           {
-            "p": "End of Books, Authors, Autobiographies & Historical Texts Notes (Verified 2026)"
+            "p": "বই, লেখক, আত্মজীবনী ও ঐতিহাসিক গ্রন্থের নোটস সমাপ্ত (যাচাইকৃত ২০২৬)"
           }
         ]
       }
