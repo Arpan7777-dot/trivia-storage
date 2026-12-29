@@ -2078,5 +2078,480 @@
     "id": "gi-tags-of-india-fc-43",
     "front": "Manipur (Chak-Hao), Nagaland (Naga Mircha), Sikkim (Large Cardamom), and Tripura (Queen Pineapple)",
     "back": "Match Chak-Hao Black Rice, Naga Mircha, Large Cardamom, and Queen Pineapple to their states."
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-1",
+    "front": "রামনাথ কোবিন্দ",
+    "back": "২০২৬ সালের আত্মজীবনী 'Triumph of the Indian Republic: My Life, My Struggles'-এর লেখক কে?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-2",
+    "front": "সোনিয়া গান্ধী",
+    "back": "২০২৬ সালের স্মৃতিকথা 'Belonging: A Journey of Love'-এর লেখক কে?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-3",
+    "front": "ড. শশী থারুর",
+    "back": "'The Sage who Reimagined Hinduism: Sree Narayana Guru' (২০২৬) বইটির লেখক কে?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-4",
+    "front": "সুধা মূর্তি",
+    "back": "'Tides of Time: Bharat's History through Murals in Parliament' (২০২৬) বইটির লেখক কে?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-5",
+    "front": "অমীশ ত্রিপাঠী",
+    "back": "'Chola Tigers: The Avengers of Somnath' (২০২৫) বইটির লেখক কে?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-6",
+    "front": "অরুন্ধতী রায়",
+    "back": "'Mother Mary Comes to Me' (২০২৫) বইটির লেখক কে?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-7",
+    "front": "অমিতাভ কান্ত",
+    "back": "'How India Scaled Mt G20' (২০২৫) বইটির লেখক কে?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-8",
+    "front": "Taiwan Travelogue — ইয়াং শুয়াং-জি (অনু. লিন কিং)",
+    "back": "কোন বইটি ২০২৬ সালের ইন্টারন্যাশনাল বুকার পুরস্কার জিতেছে?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-9",
+    "front": "Heart Lamp — বানু মুশতাক (অনু. দীপা ভাস্তি)",
+    "back": "কোন কন্নড় বইটি ২০২৫ সালের ইন্টারন্যাশনাল বুকার পুরস্কার জিতেছে?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-10",
+    "front": "Flesh — ডেভিড সালায়",
+    "back": "কোন উপন্যাসটি ২০২৫ সালের বুকার পুরস্কার জিতেছে?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-11",
+    "front": "অ্যান কার্সন (কানাডা)",
+    "back": "২০২৬ সালে সাহিত্যে নোবেল পুরস্কার কে পেয়েছেন?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-12",
+    "front": "Crimson Spring — নবতেজ সারনা",
+    "back": "কোন ইংরেজি বইটি ২০২৫ সালের সাহিত্য আকাদেমি পুরস্কার পেয়েছে?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-13",
+    "front": "আর. বৈরামুথু (তামিল)",
+    "back": "৬০তম জ্ঞানপীঠ পুরস্কার (২০২৫-এর জন্য) কে পেয়েছেন?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-14",
+    "front": "দ্য স্টোরি অফ মাই এক্সপেরিমেন্টস উইথ ট্রুথ",
+    "back": "মহাত্মা গান্ধীর আত্মজীবনীর নাম কী?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-15",
+    "front": "অ্যান অটোবায়োগ্রাফি (টুওয়ার্ড ফ্রিডম, ১৯৩৬)",
+    "back": "জওহরলাল নেহরুর আত্মজীবনীর নাম কী?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-16",
+    "front": "অ্যান ইন্ডিয়ান পিলগ্রিম",
+    "back": "সুভাষচন্দ্র বসুর আত্মজীবনীর নাম কী?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-17",
+    "front": "উইংস অফ ফায়ার",
+    "back": "ড. এ.পি.জে. আব্দুল কালামের আত্মজীবনীর নাম কী?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-18",
+    "front": "আত্মকথা",
+    "back": "ড. রাজেন্দ্র প্রসাদের আত্মজীবনীর নাম কী?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-19",
+    "front": "ওয়েটিং ফর আ ভিসা",
+    "back": "ড. বি.আর. আম্বেদকরের আত্মজীবনীমূলক রচনার নাম কী?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-20",
+    "front": "প্লেইং ইট মাই ওয়ে",
+    "back": "শচীন তেন্ডুলকরের আত্মজীবনীর নাম কী?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-21",
+    "front": "আ সেঞ্চুরি ইজ নট এনাফ",
+    "back": "সৌরভ গঙ্গোপাধ্যায়ের আত্মজীবনীর নাম কী?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-22",
+    "front": "আনব্রেকেবল",
+    "back": "মেরি কমের আত্মজীবনীর নাম কী?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-23",
+    "front": "দ্য রেস অফ মাই লাইফ",
+    "back": "মিলখা সিংয়ের আত্মজীবনীর নাম কী?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-24",
+    "front": "দ্য অটোবায়োগ্রাফি অফ অ্যান আননোন ইন্ডিয়ান (১৯৫১)",
+    "back": "নীরদ সি. চৌধুরীর আত্মজীবনীর নাম কী?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-25",
+    "front": "সালমান রুশদি (বুকার ১৯৮১)",
+    "back": "'মিডনাইটস চিলড্রেন' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-26",
+    "front": "অরুন্ধতী রায় (বুকার ১৯৯৭)",
+    "back": "'দ্য গড অফ স্মল থিংস' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-27",
+    "front": "অরবিন্দ আদিগা (বুকার ২০০৮)",
+    "back": "'দ্য হোয়াইট টাইগার' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-28",
+    "front": "গীতাঞ্জলি শ্রী (ইন্টারন্যাশনাল বুকার ২০২২)",
+    "back": "'টম্ব অফ স্যান্ড' (রেত সমাধি) কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-29",
+    "front": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+    "back": "'আনন্দমঠ' ও 'দেবী চৌধুরাণী' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-30",
+    "front": "কাজী নজরুল ইসলাম",
+    "back": "বিপ্লবী কাব্যগ্রন্থ 'অগ্নিবীণা' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-31",
+    "front": "কৌটিল্য (চাণক্য / বিষ্ণুগুপ্ত)",
+    "back": "'অর্থশাস্ত্র' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-32",
+    "front": "মেগাস্থিনিস",
+    "back": "মৌর্য যুগের গ্রিক বিবরণ 'ইন্ডিকা' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-33",
+    "front": "কলহন",
+    "back": "কাশ্মীরের সংস্কৃত ইতিহাসগ্রন্থ 'রাজতরঙ্গিণী' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-34",
+    "front": "বাণভট্ট",
+    "back": "'হর্ষচরিত' ও 'কাদম্বরী' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-35",
+    "front": "বিশাখদত্ত",
+    "back": "সংস্কৃত রাজনৈতিক নাটক 'মুদ্রারাক্ষস' ও 'দেবীচন্দ্রগুপ্তম' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-36",
+    "front": "পাণিনি",
+    "back": "সংস্কৃত ব্যাকরণগ্রন্থ 'অষ্টাধ্যায়ী' কার রচনা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-37",
+    "front": "হিউয়েন সাঙ (জুয়ানজাং)",
+    "back": "কোন চিনা পরিব্রাজক 'সি-ইউ-কি' রচনা করেন?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-38",
+    "front": "অশ্বঘোষ",
+    "back": "বুদ্ধের মহাকাব্যিক জীবনী 'বুদ্ধচরিত' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-39",
+    "front": "আল-বিরুনি",
+    "back": "'কিতাব-উল-হিন্দ' (তহকিক-ই-হিন্দ) কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-40",
+    "front": "জিয়াউদ্দিন বার্নি",
+    "back": "'তারিখ-ই-ফিরোজশাহী' ও 'ফতোয়া-ই-জাহান্দারি' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-41",
+    "front": "ইবনে বতুতা",
+    "back": "কোন মরক্কোীয় পরিব্রাজক 'রিহলা' (সফরনামা) রচনা করেন?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-42",
+    "front": "আমির খসরু",
+    "back": "'খাজাইন-উল-ফুতুহ' ও 'তুঘলকনামা' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-43",
+    "front": "গুলবদন বেগম",
+    "back": "'হুমায়ুননামা' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-44",
+    "front": "আবুল ফজল",
+    "back": "'আকবরনামা' ও 'আইন-ই-আকবরি' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-45",
+    "front": "বাবর (মূলত চাগাতাই তুর্কি ভাষায়)",
+    "back": "'বাবরনামা' (তুজক-ই-বাবরি) কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-46",
+    "front": "দাদাভাই নৌরোজি",
+    "back": "'পভার্টি অ্যান্ড আন-ব্রিটিশ রুল ইন ইন্ডিয়া' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-47",
+    "front": "বিনায়ক দামোদর সাভারকর",
+    "back": "'দ্য ইন্ডিয়ান ওয়ার অফ ইন্ডিপেন্ডেন্স, ১৮৫৭' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-48",
+    "front": "বাল গঙ্গাধর তিলক",
+    "back": "'গীতা রহস্য' ও 'দ্য আর্কটিক হোম ইন দ্য ভেদাস' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-49",
+    "front": "মৌলানা আবুল কালাম আজাদ",
+    "back": "'ইন্ডিয়া উইন্স ফ্রিডম' ও 'গুবার-ই-খাতির' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-50",
+    "front": "লালা লাজপত রায়",
+    "back": "'আনহ্যাপি ইন্ডিয়া' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-51",
+    "front": "বেদব্যাস",
+    "back": "'শ্রীমদ্ভগবদগীতা' ও 'শ্রীমদ্ভাগবত' (ভাগবত পুরাণ) কার রচনা বলে প্রচলিত?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-52",
+    "front": "মহর্ষি বাল্মীকি",
+    "back": "সংস্কৃত মহাকাব্য 'রামায়ণ' (আদিকাব্য) কার রচনা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-53",
+    "front": "কৃষ্ণদাস কবিরাজ",
+    "back": "বাংলায় 'চৈতন্য চরিতামৃত' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-54",
+    "front": "বৃন্দাবন দাস ঠাকুর",
+    "back": "শ্রীচৈতন্যের প্রাচীনতম বাংলা জীবনী 'চৈতন্য ভাগবত' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-55",
+    "front": "কৃত্তিবাস ওঝা",
+    "back": "বাংলা 'রামায়ণ' (কৃত্তিবাসী রামায়ণ) কার রচনা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-56",
+    "front": "কাশীরাম দাস",
+    "back": "'মহাভারত'-এর বাংলা রূপান্তর কার রচনা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-57",
+    "front": "জয়দেব",
+    "back": "দ্বাদশ শতকের সংস্কৃত গীতিকাব্য 'গীতগোবিন্দ' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-58",
+    "front": "মনু",
+    "back": "প্রাচীন সংস্কৃত ধর্মশাস্ত্র 'মনুস্মৃতি' কার রচনা বলে প্রচলিত?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-59",
+    "front": "সুশ্রুত",
+    "back": "শল্যচিকিৎসা বিষয়ক প্রাচীন সংস্কৃত গ্রন্থ 'সুশ্রুত সংহিতা' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-60",
+    "front": "চরক",
+    "back": "আয়ুর্বেদের ভিত্তিগ্রন্থ 'চরক সংহিতা' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-61",
+    "front": "বিষ্ণু শর্মা",
+    "back": "প্রাচীন ভারতীয় নীতিগল্প সংকলন 'পঞ্চতন্ত্র' কার রচনা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-62",
+    "front": "নারায়ণ পণ্ডিত",
+    "back": "সংস্কৃত নীতিগল্প সংকলন 'হিতোপদেশ' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-63",
+    "front": "শূদ্রক",
+    "back": "সংস্কৃত নাটক 'মৃচ্ছকটিক' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-64",
+    "front": "সোমদেব",
+    "back": "'কথাসরিৎসাগর' কার রচনা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-65",
+    "front": "দণ্ডী",
+    "back": "সংস্কৃত গদ্যকাব্য 'দশকুমারচরিত' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-66",
+    "front": "ফাহিয়েন",
+    "back": "দ্বিতীয় চন্দ্রগুপ্তের সময়ে 'ফো-কো-কি' গ্রন্থটি কোন চিনা বৌদ্ধ পরিব্রাজক লেখেন?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-67",
+    "front": "কালিদাস",
+    "back": "'অভিজ্ঞানশকুন্তলম' ও 'বিক্রমোর্্বশীয়ম' নাটক দুটি কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-68",
+    "front": "বাৎস্যায়ন",
+    "back": "প্রাচীন সংস্কৃত গ্রন্থ 'কামসূত্র' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-69",
+    "front": "হর্ষবর্ধন",
+    "back": "কোন শাসক 'নাগানন্দ', 'রত্নাবলী' ও 'প্রিয়দর্শিকা' নাটক রচনা করেন?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-70",
+    "front": "ভবভূতি",
+    "back": "'উত্তররামচরিত' ও 'মালতীমাধব' নাটক দুটি কার রচনা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-71",
+    "front": "তিরুবল্লুবর",
+    "back": "প্রাচীন তামিল গ্রন্থ 'তিরুক্কুরল' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-72",
+    "front": "তোলকাপ্পিয়ার",
+    "back": "তামিল ব্যাকরণ ও কাব্যতত্ত্বের প্রাচীনতম গ্রন্থ 'তোলকাপ্পিয়ম' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-73",
+    "front": "বিলহন",
+    "back": "চালুক্য রাজা ষষ্ঠ বিক্রমাদিত্যের জীবনী 'বিক্রমাঙ্কদেবচরিত' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-74",
+    "front": "সন্ধ্যাকর নন্দী",
+    "back": "বাংলার পাল রাজা রামপালের দ্ব্যর্থক ইতিহাসগ্রন্থ 'রামচরিতম' কার রচনা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-75",
+    "front": "নাগসেন",
+    "back": "'মিলিন্দ পঞ্হ' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-76",
+    "front": "পতঞ্জলি",
+    "back": "'যোগসূত্র' কে সংকলন করেন?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-77",
+    "front": "ফিরদৌসী",
+    "back": "গজনির সুলতান মাহমুদের সময়ে ফারসি মহাকাব্য 'শাহনামা' কার রচনা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-78",
+    "front": "উতবি",
+    "back": "সুলতান মাহমুদের ইতিহাসগ্রন্থ 'কিতাব-উল-ইয়ামিনি' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-79",
+    "front": "আবদুর রাজ্জাক",
+    "back": "দ্বিতীয় দেবরায়ের সময়ে বিজয়নগরের বিস্তারিত বিবরণ কোন পারসিক দূত লেখেন?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-80",
+    "front": "দারা শিকোহ",
+    "back": "'মজমা-উল-বাহরাইন' কার লেখা এবং তিনি উপনিষদকে 'সির-ই-আকবর' নামে অনুবাদ করেন?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-81",
+    "front": "নিজামুদ্দিন আহমদ",
+    "back": "মুঘল ইতিহাসগ্রন্থ 'তবকত-ই-আকবরি' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-82",
+    "front": "মুহাম্মদ কাসিম হিন্দু শাহ (ফিরিশতা)",
+    "back": "'তারিখ-ই-ফিরিশতা' কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-83",
+    "front": "রমেশচন্দ্র দত্ত",
+    "back": "'দ্য ইকোনমিক হিস্ট্রি অফ ইন্ডিয়া' (১৯০২–০৪) কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-84",
+    "front": "সুরেন্দ্রনাথ বন্দ্যোপাধ্যায়",
+    "back": "'আ নেশন ইন মেকিং' স্মৃতিকথাটি কার লেখা?"
+  },
+  {
+    "id": "books-authors-and-autobiographies-bn-fc-85",
+    "front": "দীনবন্ধু মিত্র",
+    "back": "নীল বিদ্রোহের পটভূমিতে ১৮৬০ সালে রচিত বাংলা নাটক 'নীল দর্পণ' কার লেখা?"
+  },
+  {
+    "id": "national-parks-bn-fc-1",
+    "front": "Wildlife (Protection) Act, 1972",
+    "back": "ভারতের জাতীয় উদ্যানগুলো কোন আইনের আওতায় ঘোষিত?"
+  },
+  {
+    "id": "national-parks-bn-fc-2",
+    "front": "Jim Corbett National Park (১৯৩৬, উত্তরাখণ্ড)",
+    "back": "ভারতের প্রথম ও প্রাচীনতম জাতীয় উদ্যান কোনটি?"
+  },
+  {
+    "id": "national-parks-bn-fc-3",
+    "front": "Hemis National Park (লাদাখ)",
+    "back": "আয়তনের দিক থেকে ভারতের বৃহত্তম জাতীয় উদ্যান কোনটি?"
+  },
+  {
+    "id": "national-parks-bn-fc-4",
+    "front": "South Button Island National Park",
+    "back": "ভারতের ক্ষুদ্রতম জাতীয় উদ্যান কোনটি?"
+  },
+  {
+    "id": "national-parks-bn-fc-5",
+    "front": "Keibul Lamjao National Park (মণিপুর)",
+    "back": "বিশ্বের একমাত্র ভাসমান জাতীয় উদ্যান কোনটি?"
+  },
+  {
+    "id": "national-parks-bn-fc-6",
+    "front": "Sundarbans National Park",
+    "back": "পশ্চিমবঙ্গের কোন জাতীয় উদ্যান UNESCO বিশ্ব ঐতিহ্য ও রামসার সাইট?"
+  },
+  {
+    "id": "national-parks-bn-fc-7",
+    "front": "Gorumara ও Jaldapara",
+    "back": "ডুয়ার্স অঞ্চলে একশৃঙ্গ গন্ডারের জন্য পরিচিত পশ্চিমবঙ্গের দুটি জাতীয় উদ্যান কোনগুলো?"
+  },
+  {
+    "id": "national-parks-bn-fc-8",
+    "front": "Neora Valley ও Singalila",
+    "back": "Red Panda-র জন্য পরিচিত উত্তরবঙ্গের দুটি জাতীয় উদ্যান কোনগুলো?"
+  },
+  {
+    "id": "national-parks-bn-fc-9",
+    "front": "Gir National Park (গুজরাট)",
+    "back": "এশীয় সিংহের একমাত্র প্রাকৃতিক আবাস কোন জাতীয় উদ্যান?"
+  },
+  {
+    "id": "national-parks-bn-fc-10",
+    "front": "Kuno National Park (মধ্যপ্রদেশ)",
+    "back": "ভারতে চিতা পুনর্বাসন প্রকল্পের সাথে যুক্ত জাতীয় উদ্যান কোনটি?"
   }
 ]
